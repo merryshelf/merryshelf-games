@@ -15,6 +15,10 @@
 
 Everything runs at **[merryshelf.com](https://merryshelf.com/)** on computers, tablets and phones.
 
+## Source code
+
+The code, pictures and sounds of all six games are in [`source`](source/), with a short guide to running them on your own computer.
+
 ## Translations
 
 The texts of the ten newest languages are in [`translations`](translations/). In Tiny Wonder Toy Shop only the web pages are translated: the game itself speaks English, because it teaches English words.

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0a10" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Shardcrown: Warhex</title>
+<script src="/lib/i18n.js?1ea73160" data-game="shardcrown" data-v="dc71a269"></script>
+<meta name="description" content="A fantasy auto-battler: recruit heroes, place them on the hex board and march on the Hollow King.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Shardcrown: Warhex">
+<meta property="og:description" content="A fantasy auto-battler: recruit heroes, place them on the hex board and march on the Hollow King.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://merryshelf.com/img/og/shardcrown.jpg">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="hud.css" />
+  <link rel="stylesheet" href="run.css" />
+  <script src="/lib/festive.js?7"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.js",
+        "three/addons/": "./vendor/three/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="loading">
+    <div class="load-crown"></div>
+    <div class="load-title" data-en>SHARDCROWN</div>
+    <div class="load-sub" data-en>Warhex</div>
+    <div class="load-bar"><i></i></div>
+    <div class="load-msg">Loading</div>
+    <div class="load-tip"></div>
+  </div>
+  <script>$t.page()</script>
+  <noscript>Shardcrown needs JavaScript and WebGL.</noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

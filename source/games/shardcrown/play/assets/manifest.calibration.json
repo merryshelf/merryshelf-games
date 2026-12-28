@@ -1,0 +1,64 @@
+{
+  "$schema": "./manifest.schema.json",
+  "version": 1,
+  "$comment": "Calibration variant: the terrain is a plate rendered by tools/blender/shardcrown_setup.py (--rig terrain --calibration). Open index.html?manifest=assets/manifest.calibration.json and press G: the in-game hex overlay must sit exactly on the rendered lines.",
+  "projection": {
+    "cameraPitchDeg": 45,
+    "pixelsPerUnit": 128,
+    "hexRadius": 1.0,
+    "hexOrientation": "pointy",
+    "board": {
+      "cols": 7,
+      "rows": 8
+    }
+  },
+  "terrain": {
+    "type": "image",
+    "src": "assets/terrain/calibration_plate.png",
+    "orthoScale": 20,
+    "widthPx": 2560,
+    "heightPx": 1440
+  },
+  "defaults": {
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "anchor": [
+      128,
+      224
+    ],
+    "fps": 12,
+    "facing": "right"
+  },
+  "units": {
+    "brannoc": {
+      "type": "placeholder"
+    },
+    "lysa": {
+      "type": "placeholder"
+    },
+    "kael": {
+      "type": "placeholder"
+    },
+    "grokka": {
+      "type": "placeholder"
+    },
+    "oldbark": {
+      "type": "placeholder"
+    },
+    "dagna": {
+      "type": "placeholder"
+    },
+    "vexmora": {
+      "type": "placeholder"
+    },
+    "maelis": {
+      "type": "placeholder"
+    },
+    "husk": {
+      "type": "placeholder"
+    }
+  },
+  "vfx": {
+    "textures": {}
+  }
+}

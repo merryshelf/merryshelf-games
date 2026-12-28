@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Whale Bus</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="You’re a whale. You’re also the bus. Fly through the clouds, give everyone a lift home, and fill the sky with the song you make together.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Whale Bus">
+<meta property="og:description" content="You’re a whale. You’re also the bus. Fly through the clouds and give everyone a lift home.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://merryshelf.com/img/og/whale-bus.jpg">
+<meta name="theme-color" content="#3fa2ea">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="lib/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="js/main.js">
+<link rel="modulepreload" href="lib/three.module.min.js">
+<link rel="modulepreload" href="lib/three.core.min.js">
+<link rel="modulepreload" href="js/kit.js">
+<link rel="modulepreload" href="js/sky.js">
+<link rel="modulepreload" href="js/fx.js">
+<link rel="modulepreload" href="js/whale.js">
+<link rel="modulepreload" href="js/pals.js">
+<link rel="modulepreload" href="js/isles.js">
+<link rel="modulepreload" href="js/sound.js">
+<link rel="modulepreload" href="js/ui.js">
+<link rel="stylesheet" href="game.css">
+<script src="/lib/i18n.js?1ea73160" data-game="whale-bus" data-v="594e0134"></script>
+<script src="/lib/festive.js?7"></script>
+</head>
+<body data-mode="load">
+<canvas id="view" tabindex="0" aria-label="The sky. Drag to steer the whale, tap to spout."></canvas>
+
+<div id="marks"></div>
+<div id="stick" aria-hidden="true"><i></i></div>
+<div id="say" aria-hidden="true"><img alt=""><p></p><small></small><i></i></div>
+
+<div id="hud" inert>
+  <div class="top">
+    <div class="btns">
+      <a id="leave" class="round" data-home href="/games/whale-bus/" aria-label="Leave the game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+      <button id="sound" class="round" type="button" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.200v5.600h3.600L12.500 19V5L7.600 9.200z"/><path class="w" d="M16 8.500a5 5 0 0 1 0 7M18.500 6a8.500 8.500 0 0 1 0 12"/><path class="x" d="M16.500 9.500l5 5M21.500 9.500l-5 5"/></svg></button>
+    </div>
+    <button id="book" class="pill" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.500h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM14.500 7.500v10" /></svg><span id="count">0 of 10</span><span class="vh"> friends home. Open the ticket book</span></button>
+  </div>
+  <button id="spout" type="button" aria-label="Spout"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/><circle id="arc" cx="50" cy="50" r="45" pathLength="100"/></svg><svg class="pic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 40V25"/><path d="M32 25c0-9-6-13-12-13s-9 5-8 10"/><path d="M32 25c0-9 6-13 12-13s9 5 8 10"/><path class="body" d="M10 48c4-9 13-12 22-12s18 3 22 12z"/></svg></button>
+</div>
+
+<div id="sign" aria-hidden="true"><b>52</b><span></span></div>
+<p id="tip" role="status"></p>
+<div id="lines" aria-hidden="true"></div>
+<p id="live" class="vh" aria-live="polite"></p>
+
+<section id="title">
+  <div class="logo"><h1 aria-label="Whale Bus"><span class="a" aria-hidden="true">Whale</span><span class="b" aria-hidden="true">Bus</span></h1>
+  <p>You’re a whale. You’re also the bus.</p></div>
+  <div class="go"><button id="play" class="main" type="button" disabled>Play</button><div id="bar" role="progressbar" aria-label="Loading"><i></i></div></div>
+  <a class="home" data-home data-en href="/">Merryshelf</a>
+  <p id="sorry" hidden>This browser couldn’t draw the sky. Please try the latest Safari, Chrome, Edge or Firefox.</p>
+</section>
+
+<section id="end" inert aria-labelledby="endh">
+  <h2 id="endh">Someone heard.</h2>
+  <p>Well sung, Number 52. You can keep flying as long as you like.</p>
+  <div class="row"><button id="stay" class="main" type="button">Keep flying</button><button id="send" class="sub" type="button">Send it to someone</button></div>
+</section>
+<button id="singbtn" class="main" type="button" hidden>Sing!</button>
+
+<div id="tickets" hidden>
+  <div role="dialog" aria-modal="true" aria-labelledby="th">
+    <header><h2 id="th">Tickets, please!</h2><button id="close" class="round" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <p>Everyone you take home gives you a present. Tap one to put it on or take it off.</p>
+    <ul id="list"></ul>
+    <footer><button id="again" type="button">Start again</button></footer>
+  </div>
+</div>
+<div id="wipe" aria-hidden="true"><i></i><b></b></div>
+<noscript><p class="nojs">This game is drawn by JavaScript. Please switch it on in your browser to play.</p></noscript>
+<script>$t.page()</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

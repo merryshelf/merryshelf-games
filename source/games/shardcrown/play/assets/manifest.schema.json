@@ -1,0 +1,471 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "shardcrown/manifest.schema.json",
+  "title": "Shardcrown asset manifest",
+  "description": "Contract between Blender exports and the AssetLoader. File paths are relative to index.html (the game root). Missing or failing entries fall back to Canvas placeholders.",
+  "type": "object",
+  "required": [
+    "version",
+    "units"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "projection": {
+      "type": "object",
+      "properties": {
+        "cameraPitchDeg": {
+          "type": "number",
+          "description": "Blender camera rotation X in degrees (45 = the standard Warhex view)."
+        },
+        "pixelsPerUnit": {
+          "type": "number",
+          "description": "Render pixels per Blender metre (128)."
+        },
+        "hexRadius": {
+          "type": "number",
+          "description": "Hex centre-to-corner distance in metres (1.0)."
+        },
+        "hexOrientation": {
+          "enum": [
+            "pointy"
+          ]
+        },
+        "board": {
+          "type": "object",
+          "properties": {
+            "cols": {
+              "type": "integer"
+            },
+            "rows": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    },
+    "terrain": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "fields"
+          ],
+          "description": "Rendered battlefields, one per act (tools/blender/battlefields.py + fields_export.py).",
+          "properties": {
+            "type": {
+              "const": "plates"
+            },
+            "fields": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "required": [
+                  "base",
+                  "size"
+                ],
+                "properties": {
+                  "base": {
+                    "type": "string",
+                    "description": "Colour plate, rendered from above the 45 degree board camera."
+                  },
+                  "glow": {
+                    "type": "string",
+                    "description": "Emissive plate (lava, fungi, ice); its brightness is animated."
+                  },
+                  "size": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "description": "World width and depth the plate covers, in hex-radius units."
+                  },
+                  "lum": {
+                    "type": "number",
+                    "description": "Mean luminance of the board area. Spell glows and battle dimming adapt to it."
+                  },
+                  "fog": {
+                    "type": "string"
+                  },
+                  "fogAmount": {
+                    "type": "number"
+                  },
+                  "tint": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "description": "Light tint applied to units."
+                  },
+                  "shade": {
+                    "type": "string",
+                    "description": "Colour that drifting cloud shadows multiply in."
+                  },
+                  "clouds": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "fires": {
+                    "type": "array",
+                    "description": "[x, height, z, size, kind]: live flames placed on the plate."
+                  },
+                  "smokes": {
+                    "type": "array",
+                    "description": "[x, height, z, size]."
+                  },
+                  "motes": {
+                    "type": "array",
+                    "description": "[kind, density]: pollen, firefly, spore, ember, ash, snow."
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "const": "procedural"
+            }
+          },
+          "required": [
+            "type"
+          ]
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "src"
+          ],
+          "properties": {
+            "type": {
+              "const": "image"
+            },
+            "src": {
+              "type": "string"
+            },
+            "orthoScale": {
+              "type": "number",
+              "description": "Blender ortho scale of the plate camera (20). widthPx / orthoScale must equal pixelsPerUnit."
+            },
+            "widthPx": {
+              "type": "integer"
+            },
+            "heightPx": {
+              "type": "integer"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "src"
+          ],
+          "properties": {
+            "type": {
+              "const": "glb"
+            },
+            "src": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "defaults": {
+      "$ref": "#/$defs/frameDefaults"
+    },
+    "units": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/unit"
+      }
+    },
+    "vfx": {
+      "type": "object",
+      "properties": {
+        "textures": {
+          "type": "object",
+          "description": "Overrides for generated VFX textures: glow, spark, smoke, ring, rune, star, arrow, shadow, hex.",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "src"
+            ]
+          }
+        }
+      }
+    },
+    "examples": {
+      "description": "Ignored by the loader."
+    }
+  },
+  "$defs": {
+    "frameDefaults": {
+      "type": "object",
+      "properties": {
+        "frameWidth": {
+          "type": "integer"
+        },
+        "frameHeight": {
+          "type": "integer"
+        },
+        "anchor": {
+          "$ref": "#/$defs/px"
+        },
+        "fps": {
+          "type": "number"
+        },
+        "facing": {
+          "enum": [
+            "left",
+            "right"
+          ]
+        }
+      }
+    },
+    "px": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Pixel coordinate inside one frame, origin top-left."
+    },
+    "animation": {
+      "type": "object",
+      "properties": {
+        "row": {
+          "type": "integer",
+          "description": "Sheet row (sprite sheets only)."
+        },
+        "frames": {
+          "type": "integer"
+        },
+        "fps": {
+          "type": "number"
+        },
+        "loop": {
+          "type": "boolean"
+        },
+        "holdLast": {
+          "type": "boolean"
+        },
+        "events": {
+          "type": "object",
+          "description": "Named frame indices. attack needs 'hit', skill needs 'cast'; combo rows define their own (release, loose, call...). The engine re-times the clip so these frames land exactly on simulation events.",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "wind": {
+          "type": "integer",
+          "description": "Last frame of the wind-up. It is held until the strike, however long the hero takes to attack."
+        }
+      }
+    },
+    "comboCue": {
+      "type": "object",
+      "required": [
+        "anim"
+      ],
+      "properties": {
+        "anim": {
+          "type": "string",
+          "description": "Animation to play when the Oathbond script emits this cue."
+        },
+        "syncEvent": {
+          "type": "string",
+          "description": "Event frame that must land on the cue's impact time (cue.lead seconds after the cue)."
+        },
+        "vfxFrames": {
+          "type": "object",
+          "description": "VFX names fired when the animation reaches the given frame.",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "placeholder",
+            "spritesheet",
+            "glb"
+          ]
+        },
+        "src": {
+          "type": "string"
+        },
+        "portrait": {
+          "type": "string"
+        },
+        "frameWidth": {
+          "type": "integer"
+        },
+        "frameHeight": {
+          "type": "integer"
+        },
+        "anchor": {
+          "$ref": "#/$defs/px"
+        },
+        "scale": {
+          "type": "number"
+        },
+        "facing": {
+          "enum": [
+            "left",
+            "right"
+          ]
+        },
+        "hpBarHeight": {
+          "type": "number",
+          "description": "Metres above the feet for the HP bar."
+        },
+        "sockets": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/px"
+          }
+        },
+        "clips": {
+          "type": "object",
+          "description": "glb only: engine animation name -> glTF clip name.",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "animations": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/animation"
+          }
+        },
+        "comboCues": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/comboCue"
+          }
+        },
+        "frames": {
+          "type": "object",
+          "description": "Trimmed atlas (spritesheet only): animation name -> one [x, y, w, h, ox, oy] per frame: the frame's rectangle in the image, then where that rectangle sits inside the logical frameWidth x frameHeight cell. Overrides row/frames for that animation.",
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 6,
+              "maxItems": 6
+            }
+          }
+        },
+        "baked": {
+          "type": "object",
+          "description": "Provenance written by tools/blender/pack.py (tool, orthoScale, renderFrame, atlas); the loader ignores it."
+        },
+        "lite": {
+          "type": "string",
+          "description": "The same atlas at 5/8 size, loaded on phones."
+        },
+        "size": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "Atlas size in pixels that the frame rectangles refer to."
+        },
+        "views": {
+          "type": "object",
+          "description": "The hero seen from the side and from the back, one atlas each. `src` of the unit is the front.",
+          "properties": {
+            "side": {
+              "$ref": "#/$defs/view"
+            },
+            "back": {
+              "$ref": "#/$defs/view"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "view": {
+      "type": "object",
+      "required": [
+        "src",
+        "frames"
+      ],
+      "properties": {
+        "src": {
+          "type": "string"
+        },
+        "lite": {
+          "type": "string",
+          "description": "The same atlas at 5/8 size, loaded on phones."
+        },
+        "size": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "Atlas size in pixels that the frame rectangles refer to."
+        },
+        "sockets": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/px"
+          }
+        },
+        "frames": {
+          "type": "object",
+          "description": "Trimmed atlas (spritesheet only): animation name -> one [x, y, w, h, ox, oy] per frame: the frame's rectangle in the image, then where that rectangle sits inside the logical frameWidth x frameHeight cell. Overrides row/frames for that animation.",
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 6,
+              "maxItems": 6
+            }
+          }
+        }
+      }
+    }
+  }
+}

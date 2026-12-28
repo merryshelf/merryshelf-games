@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Little Light Village</title>
+<meta name="description" content="Fly as a little light through a snowy Christmas village. Wake the lamps, go inside every house and look closely at anything.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Little Light Village">
+<meta property="og:description" content="Fly as a little light through a snowy Christmas village. Wake the lamps, go inside every house and look closely at anything.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://merryshelf.com/img/og/little-light.jpg">
+<meta name="theme-color" content="#0b1230">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/lib/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="game.css">
+<script src="/lib/i18n.js?1ea73160" data-game="little-light" data-v="1e98b067"></script>
+<script src="/lib/festive.js?7"></script>
+</head>
+<body data-mode="title">
+<canvas id="view" tabindex="0" aria-label="The village. Drag to look around, tap anything to look at it closely."></canvas>
+
+<div id="hud" inert>
+  <div class="top">
+    <div id="meter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l2.3 7.1 7.4.1-5.9 4.5 2.2 7.1-6-4.3-6 4.3 2.2-7.1L2.3 9l7.4-.1z"/></svg><p><b id="num">0 of 24 lights</b> <span id="goal">to wake the tree</span><small id="stars" hidden></small></p></div>
+    <div class="btns">
+      <button id="all" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6.5v6.5H4zM13.5 4H20v6.5h-6.5zM4 13.5h6.5V20H4zM13.5 13.5H20V20h-6.5z"/></svg><span>See everything</span></button>
+      <button id="sound" class="round" type="button" aria-label="Sound off" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><path d="M4 9.2v5.6h3.6L12.5 19V5L7.6 9.200z"/><path class="w" d="M16 8.500a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="x" d="M16.5 9.500l5 5M21.5 9.500l-5 5"/></svg></button>
+      <a class="round" data-home href="/games/little-light/" aria-label="Leave the game"><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    </div>
+  </div>
+  <button id="chip" type="button" hidden><span id="chipname"></span><b>Look closer</b></button>
+  <div id="stick" aria-hidden="true"><i id="nub"></i></div>
+  <div id="lift"><button id="rise" class="round" type="button" aria-label="Fly up"><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><path d="M5 14.500l7-7 7 7"/></svg></button><button id="sink" class="round" type="button" aria-label="Fly down"><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><path d="M5 9.500l7 7 7-7"/></svg></button></div>
+</div>
+
+<section id="card" hidden aria-labelledby="title2">
+  <h2 id="title2" tabindex="-1"></h2>
+  <p id="line"></p>
+  <div class="row"><button id="go" class="main" type="button" hidden>Go inside</button><button id="back" class="sub" type="button">Fly on</button><span class="step"><button id="prev" class="round" type="button" aria-label="Previous thing"><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><path d="M14.5 5l-7 7 7 7"/></svg></button><button id="next" class="round" type="button" aria-label="Next thing"><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><path d="M9.5 5l7 7-7 7"/></svg></button></span></div>
+  <p id="hint"></p>
+</section>
+
+<p id="toast" role="status"></p>
+
+<section id="title">
+  <a class="home" data-home data-en href="/">Merryshelf</a>
+  <div><h1>Little Light Village</h1>
+  <p>The village is dark. You are the little light that wakes it. Fly anywhere, go inside every house and look at anything you like.</p>
+  <button id="start" class="main" type="button">Play</button>
+  <p id="sorry" hidden>This browser couldn’t draw the village. Please try the latest Safari, Chrome, Edge or Firefox.</p></div>
+</section>
+
+<section id="merry" inert aria-labelledby="mc">
+  <h2 id="mc">Merry Christmas</h2>
+  <p>May you be someone’s little light.</p>
+  <div class="row"><button id="stay" class="main" type="button">Keep exploring</button><button id="leave" class="sub" type="button">See the whole globe</button><button id="send" class="sub" type="button">Send it to someone</button></div>
+</section>
+
+<div id="album" hidden>
+  <div role="dialog" aria-modal="true" aria-labelledby="at">
+    <header><h2 id="at">Everything in the village</h2><button id="close" class="round" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <p>Tap a picture to go there and look at it.</p>
+    <div id="tiles"></div>
+    <footer><button id="again" type="button">Start again</button></footer>
+  </div>
+</div>
+<noscript><p style="position:fixed;inset:0;z-index:9;display:grid;place-items:center;margin:0;padding:24px;background:#0b1230">This game is drawn by JavaScript. Please switch it on in your browser to play.</p></noscript>
+<script>$t.page()</script>
+<script type="module" src="game.js"></script>
+</body>
+</html>
