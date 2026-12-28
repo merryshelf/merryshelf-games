@@ -1,0 +1,9 @@
+Sapi;Babi;Domba;Bebek;Kucing;Anjing;Katak;Tikus;Singa;Anak ayam;Kelinci;Siput;Jerapah;Gajah;Harimau;Monyet;Panda;Beruang;Beruang kutub;Koala;Kungkang;Kapibara;Flamingo;Nuri;Burung hantu;Paus;Gurita;Kura-kura;Penguin;Dinosaurus;Unicorn
+Siapa yang lehernya panjang?;Jerapah;Siapa yang telinganya besar dan hidungnya panjang?;Gajah;Siapa yang punya delapan lengan?;Gurita;Siapa yang punya tempurung keras?;Kura-kura;Siapa yang hidup di laut?;Paus;Siapa yang bisa terbang?;Nuri;Kelinci suka makan apa?;Wortel
+Drum;Silofon;Piano;Gitar;Kotak musik;Balok;Kotak bentuk;Cincin;Beruang susun;Sempoa;Krayon;Bola dunia;Teleskop;Teko;Mesin kasir;Boneka;Rumah boneka;Rumah;Istana;Lumbung;Garasi;Gunung;Ksatria;Viking;Penyihir;Robot;Bola;Bola sepak;Layang-layang;Ember;Gasing;Kelinci lompat;Kuda goyang;Kado;Bola kejutan;Mesin mainan;Bola salju;Bintang;Stoples;Wortel;Tomat;Stroberi;Keju;Burger;Es krim;Sundae;Donat;Kue mangkuk;Kue ulang tahun
+keras;pelan;cepat;lambat;besar;kecil;di atas;di bawah;tolong;terima kasih;halo;memantul;berputar;terbang;menggali;Apa isinya?;manis;dingin;bulat;nyam
+Mobil pemadam kebakaran;Kereta;Mobil robot;Di mana jerapahnya?;Di mana truk hijaunya?;Siapa yang lehernya panjang?;Tiga bebek!;Kamu sudah dekat sekali!
+Mobil;Mobil balap;Mobil polisi;Taksi;Truk;Jip;Traktor;Ekskavator;Sepeda motor;Skuter;Sepeda roda tiga;Gerobak;Kapal;Perahu layar;Kapal selam;Helikopter;Pesawat;Roket
+merah;oranye;kuning;hijau;biru;ungu;merah muda;hijau toska;cokelat;hitam;putih;abu-abu;lingkaran;persegi;segitiga;sedang;kepala;mata;telinga;hidung;lengan;kaki;telapak kaki;perut;sayap;ekor
+Balon udara;Robot pesawat;Robot pemadam kebakaran;Robot ekskavator
+Apa yang berbunyi tin, tin?;Mobil;Apa yang berbunyi tut, tut?;Kereta;Apa yang berbunyi brum, brum?;Sepeda motor;Apa yang rodanya dua?;Skuter;Apa yang rodanya tiga?;Sepeda roda tiga;Apa yang rodanya empat?;Apa yang menggali lubang besar?;Ekskavator;Apa yang terbang ke bulan?;Roket

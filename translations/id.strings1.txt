@@ -1,0 +1,624 @@
+0|Di malam terpanjang tahun ini,
+1|setitik cahaya kecil jatuh dari langit.
+2|Ia menemukan sebuah desa yang menanti dalam gelap.
+3|Selamat/Natal
+4|Jadilah cahaya kecil bagi seseorang.
+5|Sebentar…
+6|Browser ini tidak bisa menggambar filmnya. Coba Safari, Chrome, Edge, atau Firefox versi terbaru.
+7|Menyiapkan adegan…
+8|Putar
+9|Jeda
+10|Tonton lagi
+11|Memuat musik…
+12|Musiknya gagal dimuat. Periksa koneksimu.
+13|Coba lagi
+14|Cahaya Kecil
+15|Film Natal kecil untukmu
+16|Tautan disalin
+17|Salin tautan ini: {0}
+18|Matikan
+19|Nyalakan
+20|Matikan kejutan Natal
+21|Nyalakan kejutan Natal
+22|Keenamnya sudah ditemukan. Selamat Natal!
+23|Sudah ditemukan: {0} dari 6.
+24|Temukan keenamnya untuk menyalakan rangkaian lampu.
+25|Ular Pulau
+26|Skor
+27|Rekor
+28|Selamat datang di pulau
+29|Ketuk kiri atau kanan untuk berbelok. Ularnya menghindari tembok sendiri.
+30|Mulai main
+31|Mode santai: ular berbelok sendiri dari tembok dan ekornya.
+32|NYAM!
+33|Nyam nyam nyam!
+34|Hap!
+35|Mmm, enak!
+36|Lagi, dong!
+37|Cegukan!
+38|Lezat!
+39|Duk! Pagarnya menang.
+40|Pagarnya muncul entah dari mana!
+41|Selesai main di pantai. Kamu menabrak pagar!
+42|Aduh! Pagar itu keras.
+43|Kamu mencoba memakan ekormu sendiri!
+44|Ular lawan ular. Ularnya kalah.
+45|Ups... itu tadi ekormu.
+46|Kamu memakan dirimu sendiri. Dasar pemula.
+47|3D tidak tersedia
+48|Perangkat ini tidak bisa menjalankan WebGL.
+49|😅 Fiuh! Lolos!
+50|😬 Wah, nyaris!
+51|🙈 Hampir saja!
+52|😎 Gesit!
+53|HEEEK!
+54|Skormu {0} — rekor baru!
+55|Skormu {0}.
+56|Main lagi
+57|❄️ Hari bersalju!
+58|Hari bersalju! Sekarang kamu jadi permen tongkat.
+59|Rahasia Natal {0} dari {1}
+60|Desa Cahaya Kecil
+61|Desa. Geser untuk melihat sekeliling, ketuk apa saja untuk melihatnya dari dekat.
+62|0 dari 24 cahaya
+63|untuk membangunkan pohon
+64|Lihat semuanya
+65|Suara mati
+66|Keluar dari game
+67|Lihat lebih dekat
+68|Terbang naik
+69|Terbang turun
+70|Masuk
+71|Terbang lagi
+72|Benda sebelumnya
+73|Benda berikutnya
+74|Desa ini gelap. Kamulah cahaya kecil yang membangunkannya. Terbanglah ke mana saja, masuki setiap rumah, dan lihat apa pun yang kamu suka.
+75|Main
+76|Browser ini tidak bisa menggambar desanya. Coba Safari, Chrome, Edge, atau Firefox versi terbaru.
+77|Selamat Natal
+78|Lanjut menjelajah
+79|Lihat seluruh bola saljunya
+80|Kirim ke seseorang
+81|Semua yang ada di desa
+82|Tutup
+83|Ketuk gambar untuk terbang ke sana dan melihatnya.
+84|Mulai dari awal
+85|Toko roti
+86|Setiap jam ada yang manis keluar dari oven.
+87|Rumah kue jahe sedang didinginkan di meja. Si tukang roti melirikmu.
+88|Rumah pembuat mainan
+89|Lampu di jendela ini selalu paling akhir padam.
+90|Kuda goyangnya sudah kering. Beruangnya menunggu diberi nama.
+91|Rumah musik
+92|Suara pianonya terdengar dari alun-alun.
+93|Latihan sebelum malam besar. Gramofonnya hafal bagian yang sulit.
+94|Rumah buku
+95|Semua dinding di dalamnya terbuat dari cerita.
+96|Dua kursi, satu perapian, dan seekor kucing yang belum membaca apa-apa.
+97|Rumah mengantuk
+98|Terbanglah pelan-pelan. Ada yang sedang bermimpi.
+99|Dua anak pura-pura tidur. Kaus kakinya sudah digantung lebih awal, siapa tahu.
+100|Rumah Nenek
+101|Wol merah, wol hijau, dan teh untuk siapa pun yang mengetuk.
+102|Syalnya hampir jadi. Sudah lebih panjang dari kucingnya.
+103|Rumah pelukis
+104|Lihat bercak cat di ambang pintunya.
+105|Lukisan desa ini juga, dengan lampu-lampu yang sudah menyala.
+106|Kantor pos
+107|Semua surat berangkat malam ini.
+108|Surat ke utara di sebelah kiri. Surat dari utara di dalam karung.
+109|Meja panjang
+110|Kursinya satu lebih banyak dari tamunya.
+111|Makan malam sudah siap. Tempat terbaik ada di dekat puding.
+112|Rumah pengamat bintang
+113|Orang yang melihatmu jatuh tinggal di sini.
+114|Sudah dicatatnya: satu cahaya kecil, menuju ke sini.
+115|Pohon besar
+116|Dua puluh lima meter dahan gelap, menunggu cahaya.
+117|Kamu sudah mengelilinginya sampai puncak. Seluruh desa bisa melihatnya dari setiap jendela.
+118|Bintang
+119|Kuningan dingin, di puncak pohon.
+120|Di sinilah tempat si cahaya kecil.
+121|Hadiah di bawah pohon
+122|Ada dua puluh enam. Jangan mengintip sebelum pagi.
+123|Kios cokelat panas
+124|Lima cangkir hangat di atas meja.
+125|Manusia salju
+126|Ia melambai kalau kamu mendekat.
+127|Menara jam
+128|Loncengnya berbunyi saat kamu membangunkannya.
+129|Sudah bangun, dan tepat waktu.
+130|Lampu jalan
+131|Ada enam belas di desa ini.
+132|Rusa jantan dan anaknya
+133|Mendekatlah, mereka akan menoleh.
+134|Kolam beku
+135|Bangunkan kolamnya dan para peseluncur akan muncul.
+136|Para peseluncur sudah keluar. Mereka di sini semalaman.
+137|Kereta malam
+138|Kereta ini mengelilingi seluruh desa.
+139|Kereta luncur
+140|Diparkir di belakang menara jam. Berangkat kalau pohon besar sudah menyala.
+141|Sedang di jalan, dengan karung penuh.
+142|Pinus bersalju
+143|Salah satu pohon di hutan sekeliling desa.
+144|Bulan
+145|Malam ini purnama.
+146|Cahaya utara
+147|Makin terang setelah pohonnya menyala.
+148|Bola salju
+149|Seluruh desa ini ada di dalam bola kaca, di ambang jendela.
+150|Lilin
+151|Menyala di ambang jendela, tepat di samping bola salju.
+152|Hadiah di ambang jendela
+153|Ini untuk orang-orang di luar bola kaca.
+155|Ia menyisakan biskuit jahe terakhir untukmu.
+157|Ia yang membawa tangganya. Tidak ada yang berterima kasih.
+159|Ia sudah menghitung lampunya. Enam belas, katanya.
+161|Topinya baru. Tolong perhatikan topinya.
+163|Ia menyenandungkan lagu yang sama sejak Senin.
+165|Hidungnya sudah mati rasa.
+167|Ia membuat kue. Wangi kayu manisnya tercium.
+169|Ia ingin kereta api. Yang sungguhan.
+171|Ia menulis surat yang sangat panjang ke utara.
+173|Ia sudah membuat tiga manusia salju. Ini yang terbaik.
+175|Dialah yang pertama melihatmu.
+177|Ia tidak kedinginan. Setiap menit ia bilang begitu.
+179|Ia tahu isi kotak biru itu.
+181|Ia masinis kereta setiap hari Minggu.
+183|Ia menyanyikan nada tinggi.
+185|Ia menyanyikan nada rendah.
+187|Dialah yang mengikat semua pita.
+189|Ia mengecat daun jendela hijau, lalu merah.
+191|Ia menyimpan cokelat panasnya untuk nanti.
+193|Sarung tangannya hilang sebelah. Ada di pagar.
+195|Ia memperbaiki jam dengan sendok.
+197|Umurnya seratus satu setengah tahun.
+199|Ia datang demi puding.
+201|Ia belum tidur padahal sudah lewat jamnya.
+203|Ia bilang ke semua orang bahwa bintangnya akan menyala.
+205|Ia menyembunyikan bola salju di balik punggung.
+207|Ia sedang mencari sarung tangan Tove.
+209|Berikutnya gilirannya naik kereta luncur, semoga.
+211|Ia berlatih menari seminggu penuh.
+213|Ia mengira kamu kunang-kunang.
+215|Ia mengira kamu bulan yang sangat kecil.
+217|Ia sudah mematikan ovennya. Sepertinya.
+219|Ia hafal semua lagu Natal, kecuali satu.
+221|Ia melambai. Balas lambaiannya.
+223|Ia meluncur mundur saat tidak ada yang melihat.
+225|Malam ini ia baru jatuh dua kali.
+227|Ia lebih cepat dari Timo. Tanya saja.
+229|Ia meluncur mengikuti irama lonceng.
+231|Ia menunggu tariannya dimulai.
+233|Dialah yang memasang bintang itu di atas, bertahun-tahun lalu.
+234|Bisakah kamu menemukan bintang mungilnya?
+235|Keluar
+236|Geser untuk memutar. Ketuk sesuatu untuk mendekat.
+237|Geser untuk melihat sekeliling. Cubit atau gulir untuk zoom.
+238|Geser untuk memutarnya. Cubit atau gulir untuk zoom.
+239|Semua cahaya di desa sudah menyala. Terima kasih.
+240|Pohon besarnya sudah siap. Terbanglah ke sana!
+241|Nah, begitu. Ketuk apa saja untuk melihatnya dari dekat.
+242|Sudah separuh. Desanya mulai bangun.
+243|{0} dari {1} cahaya
+244|sudah bangun
+245|Terbang ke pohon!
+246|{0} dari 10 bintang mungil
+247|Rahasia Natal {0} dari {1}.
+248|Terang sekali hidungnya! Sekarang tak ada yang tersesat di salju.
+249|Sepuluh bintang mungil lengkap. Jejakmu kini jadi pelangi.
+250|Bintang mungil! Tinggal {0} lagi.
+251|Pohon besar butuh {0} cahaya. Kamu punya {1}.
+252|setelah pohonnya
+253|gelap
+254|masih gelap
+255|Ketuk langit untuk menyalakan kembang api. Santa sebentar lagi berangkat.
+256|Bangunkan desa Natal yang mungil
+257|Padamkan semua cahaya?
+258|Selamat datang kembali.
+259|Dorong tuasnya untuk terbang. Dekati lampu untuk menyalakannya.
+260|Terbang dengan W A S D dan geser untuk melihat. Dekati lampu untuk menyalakannya.
+261|Lanjutkan
+262|Rumah
+263|Alun-alun
+264|Lebih jauh
+265|Langit
+266|Di luar kaca
+267|Teman Gips
+268|Meja prakarya
+269|Langkah
+270|Pecah
+271|Debu
+272|Warnai
+273|Temanku dan koleksi
+274|Temanku
+275|Cahaya malam
+276|Suara
+277|Kit baru
+278|Musik
+279|Efek suara
+280|Perbesar
+281|Perkecil
+282|Set warna
+283|Tiup debunya
+284|Kejutkan aku
+285|Selesai
+286|Alat
+287|Warna
+288|Nama
+289|Nama lain
+290|Warnai lagi
+291|Foto
+292|Teman yang sudah jadi akan menunggumu di sini.
+293|Kit
+294|Mulai yang baru?
+295|Simpan dulu ke Temanku
+296|Mulai tanpa menyimpan
+297|Lanjut mewarnai
+298|Simpan foto
+299|Memuat
+300|Menyiapkan meja prakarya
+301|Coba lagi
+302|Putih
+303|Hitam
+304|Abu-abu pucat
+305|Abu-abu tua
+306|Abu-abu
+307|Cokelat tua
+308|Cokelat
+309|Krem
+310|Cokelat muda
+311|merah muda
+312|merah
+313|oranye
+314|kuning
+315|hijau limau
+316|hijau
+317|hijau toska
+318|biru
+319|ungu
+320|{0} pucat
+321|{0} terang
+322|{0} tua
+323|Teman
+324|Gips
+325|Gali teman kejutan
+326|Buka aku
+327|Urungkan
+328|Ulangi
+329|Pola
+330|Stempel
+331|Ukuran
+332|Menyala dalam gelap. Coba di bawah cahaya lampu
+333|Warnai kedua sisi
+334|Dua sisi sekaligus
+335|Satu sisi saja
+336|Tetap di dalam bagian
+337|Cat hanya mengenai bagian tempat kamu mulai
+338|Cat bisa ke mana saja
+339|Set warna: {0}
+340|Warnamu sendiri
+341|{0} warna
+342|T. rex
+343|Rexi
+344|Hap
+345|Mungil
+346|Duke
+347|Anak anjing
+348|Biskuit
+349|Wafel
+350|Bruno
+351|Acar
+352|Babi kecil
+353|Trufel
+354|Pangsit
+355|Persik
+356|Hamlet
+357|Kelinci
+358|Semanggi
+359|Marshmallow
+360|Randa
+361|Kunyah
+362|Anak kucing
+363|Mochi
+364|Merica
+365|Kumis
+366|Tahu
+367|Boneka beruang
+368|Barnabi
+369|Kancing
+370|Mapel
+371|Rubah
+372|Karat
+373|Hazel
+374|Bara
+375|Juni
+376|Penguin
+377|Goyang
+378|Kerikil
+379|Flip
+380|Iglo
+381|Burung hantu
+382|Huhu
+383|Zaitun
+384|Archie
+385|Luna
+386|Gajah
+387|Kacang
+388|Elli
+389|Gusti
+390|Tulip
+391|Kura-kura
+392|Sheldon
+393|Lumut
+394|Lamban
+395|Kelp
+396|Anak naga
+397|Abu
+398|Tunas
+399|Coreng
+400|Zefir
+401|Terus
+402|Sekali lagi
+403|Ternyata {0}! Kamu sudah menemukan semua dua belas
+404|Ternyata {0}!
+405|Sapu debunya dengan kuas lembut
+406|{0}. Tekan Enter untuk mewarnai
+407|Menjemput temanmu
+408|Membawa kit berikutnya
+409|Ketuk kotaknya untuk membuka
+410|Ketuk gipsnya untuk memecahkannya
+411|Klik gipsnya untuk memecahkannya
+412|Pilih warna, lalu ketuk bagian untuk mewarnainya
+413|Pilih warna dan mulai mewarnai
+414|Geser di samping temanmu untuk memutarnya. Cubit untuk zoom
+415|Beri nama {0} ini
+416|Rakmu penuh. Hapus satu teman supaya yang ini bisa disimpan
+417|Sudah ada di rakmu. Ketuk {0} ini!
+418|Yang belum ada di rakmu: {0}.
+419|Rakmu penuh. Hapus satu teman supaya ada tempat
+420|Kit itu gagal dimuat. Periksa koneksimu dan coba lagi
+421|Belum ditemukan
+422|Buka kit {0} lagi
+423|Semua 12 ditemukan
+424|{0} dari {1} ditemukan
+425|{0} si {1}
+426|Diwarnai sebelum bisa diwarnai ulang
+427|Hapus
+428|Hapus selamanya
+429|Foto {0} si {1}
+430|Tekan dan tahan gambarnya untuk menyimpan
+431|Klik kanan gambarnya untuk menyimpan
+432|Foto disimpan
+433|Sebentar, lalu coba lagi
+434|Tidak bisa menyimpan di sini. Tekan dan tahan, atau klik kanan gambarnya
+435|Lampunya gagal dimuat. Coba lagi
+436|Gambarnya hilang. Muat ulang untuk melanjutkan dari yang tadi
+437|Mengaduk gips
+438|Menata kuas
+439|Meja prakarya gagal dimuat. Periksa koneksimu dan coba lagi.
+440|Rusa kutub! Lihat hidungnya menyala.
+441|Isi bagian
+442|Kuas
+443|Spons
+444|Penghapus
+445|Ketuk bagian untuk mengisinya
+446|Geser di atas temanmu untuk mewarnai
+447|Tepuk atau geser untuk memberi cat dengan spons
+448|Ketuk untuk memberi stempel
+449|Geser untuk menghapus cat
+450|Polos
+451|Gradasi
+452|Totol
+453|Garis
+454|Bintik
+455|Kotak-kotak
+456|Bintang
+457|Hati
+458|Bunga
+459|Titik
+460|Cincin
+461|Bulan
+462|Tapak
+463|Kilau
+464|Kepingan salju
+465|Pohon
+466|Kecil
+467|Sedang
+468|Besar
+469|Matte
+470|Mengilap
+471|Metalik
+472|Gliter
+473|Menyala dalam gelap
+474|Klasik
+475|Alam liar
+476|Pastel
+477|Hutan
+478|Samudra
+479|Senja
+480|Permen
+481|Musim gugur
+482|Permata
+483|Galaksi
+484|Natal
+485|Holly
+486|Noel
+487|Blitzen
+488|Dinosaurus
+489|kaki
+490|badan
+491|ekor
+492|kepala
+493|telinga
+494|telapak
+495|pipi
+496|moncong
+497|gigi
+498|hidung
+499|kumis
+500|sayap
+501|totol
+502|duri
+503|tanduk
+504|cakar
+505|pelat punggung
+506|perut
+507|moncong
+508|rahang
+509|kuku
+510|belalai
+511|mulut
+512|kaus kaki
+513|dada
+514|kaki
+515|belang
+516|kalung
+517|lonceng
+518|kayu
+519|bulu
+520|wajah
+521|paruh
+522|syal
+523|kuku kaki
+524|lidah
+525|lengan
+526|tempurung
+527|keping tempurung
+528|rambut
+529|bagian dalam telinga
+530|ujung ekor
+531|ujung kayu
+532|garis syal
+533|cincin belalai
+534|selaput sayap
+535|jambul telinga
+536|bantalan telapak
+537|bantalan jari
+538|tanda nama
+539|dasi kupu-kupu
+540|Bus Paus
+541|Langit. Geser untuk mengarahkan paus, ketuk untuk menyembur.
+542|0 dari 10
+543|teman sudah pulang. Buka buku tiket
+544|Sembur
+545|Bus
+546|Paus
+547|Kamu seekor paus. Kamu juga busnya.
+548|Browser ini tidak bisa menggambar langitnya. Coba Safari, Chrome, Edge, atau Firefox versi terbaru.
+549|Ada yang mendengar.
+550|Nyanyian yang bagus, Nomor 52. Kamu boleh terus terbang selama kamu mau.
+551|Terus terbang
+552|Bernyanyi!
+553|Tiketnya, ya!
+554|Setiap teman yang kamu antar pulang memberimu hadiah. Ketuk untuk memakai atau melepasnya.
+555|Ya, mulai dari awal
+556|Suara nyala
+557|Suara mati
+558|{0} dari 10
+559|sudah pulang
+560|BUS PAUS
+561|Terus jalan
+562|Mama Bebek
+563|Apa kamu melihat Titik, anakku? Dia kecil sekali dan kuning sekali.
+564|Ikuti <b>bintangnya</b>
+565|Tolong antar aku ke {0}!
+566|Ini busnya? Syukurlah.
+567|Satu tiket, ya!
+568|Tekan tombol besar untuk <b>menyembur!</b>
+569|Tekan <b>Spasi</b> untuk menyembur!
+570|Lagi! Lagi!
+571|Huiiii!
+572|Bus terbaik di dunia.
+573|Terima kasih, Nomor 52!
+574|Kamu mengantar Santa pulang!
+575|Kamu dapat {0}
+576|Seluruh langit <b>bermekaran!</b>
+577|Titik kecilku! Terima kasih, Nomor 52.
+578|Semua sudah pulang.
+579|Maka paus melakukan yang dilakukannya setiap malam.
+580|Ia bernyanyi.
+581|Tak pernah ada yang menjawab.
+582|Tapi malam ini ia punya band.
+583|Geser di mana saja untuk <b>mengarahkan</b>
+584|<b>Tombol panah</b> atau <b>geser</b> untuk mengarahkan
+585|Memakai {0}
+586|Pakai {0}
+587|Di bus menuju {0}
+588|Menunggu di {0}
+589|Penuh bintang! <b>Semburan super!</b>
+590|Antar {0} ke {1}
+591|Jemput {0} di {1}
+592|D/ahulu kala|ada seekor|paus kecil.
+593|Ia bernyanyi terus,|tapi lagunya begitu tinggi|sampai tak pernah ada|yang menjawab.
+594|Maka paus itu jadi bus.|Karena di dalam bus|selalu ada seseorang|untuk diajak bicara.
+595|(Bersambung)
+596|FINIS
+597|WAKTU LOMBA
+598|3 tahun
+599|2 menit
+600|KE UTARA
+601|Puncak Es Krim
+602|Bukit Madu
+603|Mata Air Cangkir
+604|Pojok Dongeng
+605|Pulau Gerimis
+606|Bukit Wol
+607|Garis Finis
+608|Teluk Balon
+609|Sarang Besar
+610|Bulan
+611|Halte Utara
+612|syal belang
+613|kalung aster
+614|jeruk
+615|lentera keju
+616|kacamata baca
+617|topi hujan
+618|topi pompom
+619|bendera juara
+620|balon
+621|ban bebek
+622|topi Santa
+623|Pip
+624|Aku meleleh! Ke Puncak Es Krim, ya!
+625|Brrr, sejuknya!
+626|Aku tak butuh syal lagi. Untukmu saja!
+627|Kata perutku, ke Bukit Madu.
+628|Tapakku lengket! Hari terbaik!
+629|Kalung bunga aster. Aku cuma makan satu kelopaknya.
+630|Yuzu
+631|Waktunya mandi. Tak usah buru-buru.
+632|Ahhhhhhh.
+633|Sebuah jeruk. Ditaruh di kepala.
+634|Remah
+635|Bulan terbuat dari keju. Aku mau memastikannya.
+636|TERNYATA keju!
+637|Kusimpan sepotong untukmu!
+638|Profesor Bulu
+639|Ssst. Buku pinjamanku terlambat seratus tahun.
+640|Dendanya dihapus!
+641|Kacamata cadanganku. Untuk membaca awan.
+642|Kubangan
+643|Terlalu cerah. Ada hujan, tidak?
+644|Cuaca buruk yang indah!
+645|Topi hujan, kalau-kalau cerah.
+646|Aku mau SEMUA benangnya.
+647|Meong-gumkan!
+648|Aku merajut topi. Lalu kududuki.
+649|Wus
+650|Sudah tiga tahun aku ikut lomba ini. Jangan bilang siapa-siapa soal bus ini.
+651|AKU MENANG! AKU MENANG!
+652|Benderaku. Kamu juga pantas mendapatkannya.
+653|Kata semua orang aku terlalu berat untuk terbang.
+654|LIHAT AKUUUU!
+655|Balon! Pegang erat-erat.
+656|Titik
+657|Aku cuma berkedip, lalu Mama hilang.
+658|Mama! Aku naik PAUS!
+659|Ban renangku untukmu.
+660|Santa
+661|Ho ho… aduh. Kereta luncurnya pergi tanpaku!
+662|Selamat Natal, semuanya!
+663|Topi seperti punyaku. Kamu pantas memakainya.

@@ -1,0 +1,9 @@
+Vaca;Porco;Ovelha;Pato;Gato;Cachorro;Sapo;Rato;Leão;Pintinho;Coelhinho;Caracol;Girafa;Elefante;Tigre;Macaco;Panda;Urso;Urso-polar;Coala;Bicho-preguiça;Capivara;Flamingo;Papagaio;Coruja;Baleia;Polvo;Tartaruga;Pinguim;Dinossauro;Unicórnio
+Quem tem o pescoço comprido?;A girafa;Quem tem orelhas grandes e um nariz comprido?;O elefante;Quem tem oito braços?;O polvo;Quem tem um casco duro?;A tartaruga;Quem vive no mar?;A baleia;Quem sabe voar?;O papagaio;O que os coelhinhos gostam de comer?;Uma cenoura
+Tambor;Xilofone;Piano;Violão;Caixinha de música;Blocos;Caixa de formas;Argolas;Ursos de encaixe;Ábaco;Giz de cera;Globo terrestre;Telescópio;Bule;Caixa registradora;Boneca;Casa de bonecas;Casa;Castelo;Celeiro;Garagem;Montanha;Cavaleiro;Viking;Mago;Robô;Bola;Bola de futebol;Pipa;Balde;Pião;Coelhinho pula-pula;Cavalinho de balanço;Presente;Bola surpresa;Máquina de brinquedos;Globo de neve;Estrela;Pote;Cenoura;Tomate;Morango;Queijo;Hambúrguer;Sorvete;Taça de sorvete;Rosquinha;Cupcake;Bolo de aniversário
+alto;silencioso;rápido;devagar;grande;pequeno;em cima;embaixo;por favor;obrigado;oi;quicar;girar;voar;cavar;O que tem dentro?;doce;frio;redondo;nham
+Caminhão de bombeiros;Trem;Robô carro;Onde está a girafa?;Onde está o caminhão verde?;Quem tem o pescoço comprido?;Três patos!;Você está bem perto!
+Carro;Carro de corrida;Carro de polícia;Táxi;Caminhão;Jipe;Trator;Escavadeira;Moto;Lambreta;Triciclo;Carrinho;Barco;Veleiro;Submarino;Helicóptero;Avião;Foguete
+vermelho;laranja;amarelo;verde;azul;roxo;rosa;verde-água;marrom;preto;branco;cinza;círculo;quadrado;triângulo;médio;cabeça;olhos;orelha;nariz;braço;perna;pé;barriga;asa;cauda
+Balão de ar quente;Robô avião;Robô caminhão de bombeiros;Robô escavadeira
+O que faz bi, bi?;Um carro;O que faz tchu, tchu?;Um trem;O que faz vrum, vrum?;Uma moto;O que tem duas rodas?;Uma lambreta;O que tem três rodas?;Um triciclo;O que tem quatro rodas?;O que cava buracos grandes?;Uma escavadeira;O que voa até a Lua?;Um foguete

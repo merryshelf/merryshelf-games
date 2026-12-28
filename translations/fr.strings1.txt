@@ -1,0 +1,619 @@
+0|Durant la plus longue nuit de l’année,
+1|une petite lumière tomba du ciel.
+2|Elle trouva un village qui attendait dans le noir.
+3|Joyeux/Noël
+4|Sois la petite lumière de quelqu’un.
+5|Un instant…
+6|Ce navigateur n’a pas pu dessiner le film. Essaie la dernière version de Safari, Chrome, Edge ou Firefox.
+7|Mise en place du décor…
+8|Lire
+9|Pause
+10|Revoir
+11|Chargement de la musique…
+12|La musique ne s’est pas chargée. Vérifie ta connexion.
+13|Réessayer
+14|La Petite Lumière
+15|Un petit film de Noël pour toi
+16|Lien copié
+17|Copie ce lien~: {0}
+18|Désactiver
+19|Activer
+20|Désactiver les surprises de Noël
+21|Activer les surprises de Noël
+22|Tu as trouvé les six. Joyeux Noël~!
+23|Tu en as trouvé {0} sur 6.
+24|Trouve les six pour allumer la guirlande.
+25|Le serpent de l’île
+26|Score
+27|Record
+28|Bienvenue sur l’île
+29|Touche à gauche ou à droite pour tourner. Le serpent évite les murs pour toi.
+30|Commencer
+31|Mode tranquille~: le serpent s’écarte tout seul des murs et de sa queue.
+32|MIAM~!
+33|Miam miam miam~!
+34|Croc~!
+35|Mmm, un régal~!
+36|Encore~!
+37|Hips~!
+38|Délicieux~!
+39|Boum~! La clôture a gagné.
+40|D’où elle sort, cette clôture~?
+41|Fini la plage. Tu as heurté la clôture~!
+42|Aïe~! Ça fait mal, une clôture.
+43|Tu as voulu manger ta propre queue~!
+44|Serpent contre serpent. Le serpent a perdu.
+45|Oups… c’était ta queue.
+46|Tu t’es mangé tout seul. Erreur de débutant.
+47|3D indisponible
+48|Cet appareil ne prend pas en charge WebGL.
+49|😅 Ouf~! Esquivé~!
+50|😬 Oh là, c’était juste~!
+51|🙈 Presque~!
+52|😎 La classe~!
+53|BURP~!
+54|Tu as marqué {0}~: nouveau record~!
+55|Tu as marqué {0}.
+56|Rejouer
+57|❄️ Jour de neige~!
+58|Jour de neige~! Te voilà en sucre d’orge.
+59|Secret de Noël {0} sur {1}
+60|Le village de la petite lumière
+61|Le village. Fais glisser pour regarder autour de toi, touche ce que tu veux voir de près.
+62|0 lumière sur 24
+63|pour réveiller le sapin
+64|Tout voir
+65|Couper le son
+66|Quitter le jeu
+67|Voir de près
+68|Monter
+69|Descendre
+70|Entrer
+71|Reprendre le vol
+72|Précédent
+73|Suivant
+74|Le village est dans le noir. Tu es la petite lumière qui le réveille. Vole où tu veux, entre dans toutes les maisons et regarde tout ce qui te plaît.
+75|Jouer
+76|Ce navigateur n’a pas pu dessiner le village. Essaie la dernière version de Safari, Chrome, Edge ou Firefox.
+77|Joyeux Noël
+78|Continuer à explorer
+79|Voir toute la boule
+80|L’envoyer à quelqu’un
+81|Tout ce qu’il y a au village
+82|Fermer
+83|Touche une image pour y aller et la regarder.
+84|Recommencer
+85|La boulangerie
+86|Toutes les heures, une douceur sort du four.
+87|Une maison en pain d’épices refroidit sur la table. Le boulanger t’a à l’œil.
+88|Chez le fabricant de jouets
+89|La lumière de cette fenêtre est toujours la dernière à s’éteindre.
+90|Le cheval à bascule est sec. L’ours attend qu’on lui donne un nom.
+91|La maison de la musique
+92|On entend le piano depuis la place.
+93|On répète avant le grand soir. Le gramophone connaît les passages difficiles.
+94|La maison des livres
+95|À l’intérieur, tous les murs sont faits d’histoires.
+96|Deux fauteuils, un feu et un chat qui n’a rien lu du tout.
+97|La maison endormie
+98|Vole doucement. Quelqu’un rêve.
+99|Deux enfants font semblant de dormir. Les chaussettes sont déjà accrochées, au cas où.
+100|La maison de grand-mère
+101|De la laine rouge, de la laine verte, et du thé pour qui frappe à la porte.
+102|L’écharpe est presque finie. Elle est plus longue que le chat.
+103|La maison du peintre
+104|Regarde la peinture sur le pas de la porte.
+105|Un tableau de ce village, avec les lampes déjà allumées.
+106|La poste
+107|Toutes les lettres partent ce soir.
+108|Les lettres pour le Nord à gauche. Celles qui viennent du Nord dans le sac.
+109|La grande table
+110|Il y a une chaise de plus que d’invités.
+111|Le dîner est prêt. Les meilleures places sont près du dessert.
+112|La maison de l’astronome
+113|C’est ici qu’habite la personne qui t’a vue tomber.
+114|Elle a tout noté~: une petite lumière, qui vient par ici.
+115|Le grand sapin
+116|Vingt-cinq mètres de branches sombres, dans l’attente d’une lumière.
+117|Tu en as fait tout le tour jusqu’en haut. Le village le voit de toutes ses fenêtres.
+118|L’étoile
+119|Du laiton froid, tout en haut du sapin.
+120|C’est ici, la place de la petite lumière.
+121|Les cadeaux sous le sapin
+122|Il y en a vingt-six. Interdit de regarder avant demain matin.
+123|Le stand de chocolat
+124|Cinq tasses bien chaudes sur le comptoir.
+125|Le bonhomme de neige
+126|Il te salue quand tu t’approches.
+127|La tour de l’horloge
+128|La cloche sonne quand tu la réveilles.
+129|Bien réveillée, et pile à l’heure.
+130|Un réverbère
+131|Il y en a seize dans le village.
+132|Le cerf et son faon
+133|Approche-toi et ils lèvent la tête.
+134|L’étang gelé
+135|Réveille-le et les patineurs arrivent.
+136|Les patineurs sont là. Ils resteront toute la nuit.
+137|Le train de nuit
+138|Il fait tout le tour du village.
+139|Le traîneau
+140|Garé derrière la tour de l’horloge. Il part quand le grand sapin s’allume.
+141|En route, avec un sac bien plein.
+142|Un pin enneigé
+143|Un des arbres de la forêt qui entoure le village.
+144|La lune
+145|Pleine, ce soir.
+146|L’aurore boréale
+147|Elle brille plus fort une fois le sapin allumé.
+148|La boule à neige
+149|Tout le village vit dans une boule de verre, sur le rebord d’une fenêtre.
+150|La bougie
+151|Elle brûle sur le rebord de la fenêtre, juste à côté de la boule.
+152|Les cadeaux au bord de la fenêtre
+153|Ceux-là sont pour les gens qui vivent hors de la boule.
+155|Elle t’a gardé le dernier biscuit au gingembre.
+157|Il a porté l’échelle. Personne ne l’a remercié.
+159|Elle a compté les lampes. Seize, dit-elle.
+161|Son chapeau est neuf. Remarque son chapeau, s’il te plaît.
+163|Elle fredonne la même chanson depuis lundi.
+164|Félix
+165|Il ne sent plus son nez.
+167|Elle fait des gâteaux. Ça sent la cannelle.
+169|Il a demandé un train. Un vrai.
+170|Inès
+171|Elle a écrit une très longue lettre au Nord.
+172|Jonas
+173|Il a fait trois bonshommes de neige. Celui-ci est le plus beau.
+175|C’est elle qui t’a vue en premier.
+176|Lévi
+177|Il n’a pas froid. Il le dit toutes les minutes.
+179|Elle sait ce qu’il y a dans la boîte bleue.
+181|Il conduit le train le dimanche.
+183|Elle chante les notes aiguës.
+185|Il chante les notes graves.
+187|Quinn a noué tous les rubans.
+189|Elle a peint les volets en vert, puis en rouge.
+191|Il garde son chocolat pour plus tard.
+193|Elle a perdu une moufle. Elle est sur la clôture.
+195|Il a réparé l’horloge avec une cuillère.
+197|Elle a cent un ans et demi.
+199|Il est venu pour le dessert.
+201|Elle devrait être au lit depuis longtemps.
+202|Zénon
+203|Il dit à tout le monde que l’étoile va s’allumer.
+205|Elle cache une boule de neige derrière son dos.
+207|Il cherche la moufle de Tove.
+209|Elle espère être la prochaine sur le traîneau.
+211|Il a répété sa danse toute la semaine.
+213|Elle te prend pour une luciole.
+215|Il te prend pour une toute petite lune.
+217|Elle a éteint les fours. Enfin, elle croit.
+219|Kit connaît tous les chants de Noël sauf un.
+221|Elle t’a fait signe. Réponds-lui.
+223|Il patine à reculons quand personne ne regarde.
+225|Elle n’est tombée que deux fois ce soir.
+227|Il est plus rapide que Timo. Demande-lui.
+229|Wren patine au rythme des cloches.
+231|Il attend que le bal commence.
+233|C’est elle qui a posé l’étoile là-haut, il y a des années.
+234|Vois-tu la toute petite étoile~?
+235|Sortir
+236|Fais glisser pour tourner. Touche quelque chose pour t’approcher.
+237|Fais glisser pour regarder autour. Pince ou fais défiler pour zoomer.
+238|Fais glisser pour le tourner. Pince ou fais défiler pour zoomer.
+239|Toutes les lumières du village sont allumées. Merci.
+240|Le grand sapin est prêt. Vole jusqu’à lui~!
+241|C’est ça. Touche ce que tu veux pour le voir de près.
+242|La moitié est faite. Le village se réveille.
+243|{0} lumières sur {1}
+244|allumées
+245|Vole jusqu’au sapin~!
+246|{0} petites étoiles sur 10
+247|Secret de Noël {0} sur {1}.
+248|Quel nez brillant~! Plus personne ne se perdra dans la neige.
+249|Les dix petites étoiles. Ta traînée est maintenant un arc-en-ciel.
+250|Une petite étoile~! Encore {0} à trouver.
+251|Il faut {0} lumières au grand sapin. Tu en as {1}.
+252|après le sapin
+253|dans le noir
+254|encore dans le noir
+255|Touche le ciel pour lancer un feu d’artifice. Le père Noël va partir.
+256|Réveille un tout petit village de Noël
+257|Éteindre toutes les lumières~?
+258|Te revoilà.
+259|Pousse le joystick pour voler. Approche-toi d’une lampe pour l’allumer.
+260|Vole avec W A S D et fais glisser pour regarder. Approche-toi d’une lampe pour l’allumer.
+261|Continuer
+262|Maisons
+263|La place
+264|Plus loin
+265|Le ciel
+266|Hors de la boule
+267|Copains de plâtre
+268|Table de bricolage
+269|Étapes
+270|Casser
+271|Nettoyer
+272|Peindre
+273|Mes copains et ma collection
+274|Mes copains
+275|Lumière du soir
+276|Son
+277|Autre boîte
+278|Musique
+279|Effets sonores
+280|Zoom avant
+281|Zoom arrière
+282|Palettes
+283|Souffler la poussière
+284|Surprends-moi
+285|Terminé
+286|Outils
+287|Couleurs
+288|Nom
+289|Un autre nom
+290|Peindre plus
+291|Photo
+292|Les copains que tu termines t’attendront ici.
+293|Boîtes
+294|Commencer autre chose~?
+295|Garder d’abord celui-ci
+296|Commencer sans garder
+297|Continuer à peindre
+298|Enregistrer la photo
+299|Chargement
+300|Préparation de la table
+301|Réessayer
+302|Blanc
+303|Noir
+304|Gris clair
+305|Gris foncé
+306|Gris
+307|Marron foncé
+308|Marron
+309|Crème
+310|Beige
+311|rose
+312|rouge
+313|orange
+314|jaune
+315|vert citron
+316|vert
+317|turquoise
+318|bleu
+319|violet
+320|{0} pâle
+321|{0} clair
+322|{0} foncé
+323|Copains
+324|de plâtre
+325|Découvre un copain surprise
+326|Ouvre-moi
+327|Annuler
+328|Rétablir
+329|Motif
+330|Tampon
+331|Taille
+332|Phosphorescent. Essaie à la lumière de la lampe
+333|Peindre les deux côtés
+334|Les deux côtés à la fois
+335|Un côté à la fois
+336|Rester dans la zone
+337|La peinture reste dans la zone où tu commences
+338|La peinture va partout
+339|Palette~: {0}
+340|Ta propre couleur
+341|Palette {0}
+342|T. rex
+344|Croqueur
+345|Minus
+346|Duc
+347|Chiot
+348|Biscuit
+349|Gaufre
+350|Scout
+351|Cornichon
+352|Petit cochon
+353|Truffe
+354|Ravioli
+355|Pêche
+356|Hamlet
+357|Lapin
+358|Trèfle
+359|Guimauve
+360|Chardon
+361|Grignote
+362|Chaton
+364|Poivre
+365|Moustache
+367|Ourson
+368|Barnabé
+369|Bouton
+370|Érable
+371|Renard
+372|Rouquin
+373|Noisette
+374|Braise
+375|Genièvre
+376|Manchot
+377|Dandine
+378|Galet
+379|Flip
+381|Hibou
+382|Houhou
+383|Olive
+384|Archie
+386|Éléphant
+387|Cacahuète
+388|Ellie
+390|Tulipe
+391|Tortue
+393|Moussu
+394|Tranquille
+395|Varech
+396|Bébé dragon
+397|Escarbille
+398|Pousse
+399|Suie
+400|Zéphyr
+401|Continue
+402|Encore un coup
+403|C’est {0}~! Tu as trouvé les douze
+404|C’est {0}~!
+405|Enlève la poussière avec la brosse douce
+406|{0}. Appuie sur Entrée pour peindre
+407|On va chercher ton copain
+408|La prochaine boîte arrive
+409|Touche la boîte pour l’ouvrir
+410|Touche le plâtre pour le casser
+411|Clique sur le plâtre pour le casser
+412|Choisis une couleur, puis touche une partie pour la peindre
+413|Choisis une couleur et commence à peindre
+414|Fais glisser à côté de ton copain pour le tourner. Pince pour zoomer
+415|Choisis un nom~: {0}
+416|Ton étagère est pleine. Enlève un copain pour garder celui-ci
+417|C’est sur ton étagère. Touche pour voir~: {0}~!
+418|Pas encore sur ton étagère~: {0}.
+419|Ton étagère est pleine. Enlève un copain pour faire de la place
+420|Cette boîte ne s’est pas chargée. Vérifie ta connexion et réessaie
+421|Pas encore trouvé
+422|Ouvrir une autre boîte~: {0}
+423|Les 12 trouvés
+424|{0} sur {1} trouvés
+425|{0}, {1}
+426|Peint avant qu’on puisse repeindre
+427|Enlever
+428|Enlever pour toujours
+429|Photo~: {0}, {1}
+430|Appuie longuement sur l’image pour l’enregistrer
+431|Fais un clic droit sur l’image pour l’enregistrer
+432|Photo enregistrée
+433|Un instant, puis réessaie
+434|On ne peut pas enregistrer ici. Appuie longuement ou fais un clic droit sur l’image
+435|La lampe ne s’est pas chargée. Réessaie
+436|L’image a été perdue. Recharge la page pour reprendre où tu en étais
+437|On prépare le plâtre
+438|On sort les pinceaux
+439|La table de bricolage ne s’est pas chargée. Vérifie ta connexion et réessaie.
+440|Un renne~! Regarde ce nez qui brille.
+441|Remplir une partie
+442|Pinceau
+443|Éponge
+444|Gomme
+445|Touche une partie pour la remplir
+446|Fais glisser sur ton copain pour peindre
+447|Tapote ou fais glisser pour peindre à l’éponge
+448|Touche pour tamponner
+449|Fais glisser pour enlever la peinture
+450|Uni
+451|Dégradé
+452|Pois
+453|Rayures
+454|Mouchetis
+455|Carreaux
+456|Étoile
+457|Cœur
+458|Fleur
+459|Point
+460|Anneau
+461|Lune
+462|Patte
+463|Étincelle
+464|Flocon
+465|Sapin
+466|Petit
+467|Moyen
+468|Grand
+469|Mat
+470|Brillant
+471|Métallisé
+472|Pailleté
+473|Phosphorescent
+474|Classique
+475|Animaux
+476|Pastel
+477|Forêt
+478|Océan
+479|Couchant
+480|Bonbon
+481|Automne
+482|Bijou
+483|Galaxie
+484|Noël
+485|Houx
+486|Noël
+487|Éclair
+488|Dinosaure
+489|pieds
+490|corps
+491|queue
+492|tête
+493|oreilles
+494|pattes
+495|joues
+496|museau
+497|dents
+498|nez
+499|moustaches
+500|ailes
+501|taches
+502|piquants
+503|cornes
+504|griffes
+505|plaques
+506|ventre
+507|museau
+508|mâchoire
+509|ongles
+510|trompe
+511|bouche
+512|chaussettes
+513|poitrine
+514|pattes
+515|rayures
+516|collier
+517|grelot
+518|bûche
+519|plumes
+520|visage
+521|bec
+522|écharpe
+523|sabots
+524|langue
+525|bras
+526|carapace
+527|écailles
+528|poils
+529|intérieur des oreilles
+530|bout de la queue
+531|bout de la bûche
+532|rayures de l’écharpe
+533|anneaux de la trompe
+534|peau des ailes
+535|aigrettes
+536|coussinets
+537|petits coussinets
+538|médaille
+539|nœud papillon
+540|Bus Baleine
+541|Le ciel. Fais glisser pour diriger la baleine, touche pour souffler.
+542|0 sur 10
+543|amis rentrés. Ouvrir le carnet de tickets
+544|Souffler
+545|Bus
+546|Baleine
+547|Tu es une baleine. Et tu es aussi le bus.
+548|Ce navigateur n’a pas pu dessiner le ciel. Essaie la dernière version de Safari, Chrome, Edge ou Firefox.
+549|Quelqu’un l’a entendue.
+550|Bien chanté, numéro 52. Tu peux continuer à voler aussi longtemps que tu veux.
+551|Continuer à voler
+552|Chante~!
+553|Tickets, s’il vous plaît~!
+554|Chaque ami que tu ramènes t’offre un cadeau. Touche un cadeau pour le mettre ou l’enlever.
+555|Oui, repartir du début
+556|Son activé
+557|Son coupé
+558|{0} sur 10
+559|maison
+560|BUS BALEINE
+561|Continuer
+562|Maman Cane
+563|Tu as vu ma petite Puce~? Elle est toute petite et toute jaune.
+564|Suis les <b>étoiles</b>
+565|Direction {0}, s’il te plaît~!
+566|C’est bien le bus~? Ah, tant mieux.
+567|Un ticket, s’il te plaît~!
+568|Appuie sur le gros bouton pour <b>souffler~!</b>
+569|Appuie sur <b>Espace</b> pour souffler~!
+570|Encore~! Encore~!
+571|Youhouuu~!
+572|Le meilleur bus du monde.
+573|Merci, numéro 52~!
+574|Tu as ramené le père Noël chez lui~!
+575|Tu reçois {0}
+576|Tout le ciel est en <b>fleurs~!</b>
+577|Ma petite Puce~! Merci, numéro 52.
+578|Tout le monde était rentré.
+579|Alors la baleine fit comme tous les soirs.
+580|Elle chanta.
+581|Personne ne répondait jamais.
+582|Mais ce soir, elle avait un orchestre.
+583|Fais glisser n’importe où pour <b>tourner</b>
+584|<b>Flèches</b> ou <b>glisser</b> pour tourner
+585|Tu portes {0}
+586|Mettre {0}
+587|Dans le bus vers {0}
+588|Attend à l’arrêt {0}
+589|Plein d’étoiles~! <b>Super souffle~!</b>
+590|Déposer {0} à l’arrêt {1}
+591|Prendre {0} à l’arrêt {1}
+592|I/l était une fois|une toute petite|baleine.
+593|Elle chantait, chantait,|mais si haut|que personne|ne répondait.
+594|Alors elle devint un bus.|Car dans un bus,|il y a toujours|à qui parler.
+595|(À suivre)
+596|ARRIVÉE
+597|TEMPS
+598|3 ans
+599|2 minutes
+600|PLUTÔT NORD
+601|Pic Sundae
+602|Colline Miel
+603|Sources Tasse-de-thé
+604|Coin des Histoires
+605|Île Bruine
+606|Collines de Laine
+607|Ligne d’arrivée
+608|Baie des Ballons
+609|Grand Nid
+610|Lune
+611|Arrêt du Nord
+612|l’écharpe rayée
+613|la guirlande de pâquerettes
+614|l’orange
+615|la lanterne en fromage
+616|les lunettes de lecture
+617|le chapeau de pluie
+618|le bonnet à pompon
+619|les fanions du gagnant
+620|les ballons
+621|la bouée canard
+622|le bonnet de père Noël
+624|Je fonds~! Au Pic Sundae, s’il te plaît~!
+625|Brrr-illant~!
+626|Je n’aurai plus besoin de mon écharpe. Elle est à toi~!
+627|Mon ventre dit~: Colline Miel.
+628|J’ai les pattes qui collent~! Quelle belle journée~!
+629|Une guirlande de pâquerettes. Je n’ai mangé qu’un pétale.
+631|C’est l’heure du bain. Rien ne presse.
+632|Aaaaaah.
+633|Une orange. Ça se met sur la tête.
+634|Miette
+635|La Lune est en fromage. Je vais vérifier.
+636|C’EST du fromage~!
+637|Je t’en ai gardé une tranche~!
+638|Prof. Plume
+639|Chut. Mon livre a cent ans de retard à la bibliothèque.
+640|Ils ne m’ont pas fait payer l’amende~!
+641|Mes lunettes de rechange. Pour lire les nuages.
+642|Flaque
+643|Il y a bien trop de soleil. Vous auriez de la pluie~?
+644|Quel temps délicieusement affreux~!
+645|Un chapeau de pluie, en cas de soleil.
+646|Je voudrais TOUTE la laine.
+647|Miaou-gnifique~!
+648|J’ai tricoté un bonnet. Puis je me suis assise dessus.
+650|Je suis dans cette course depuis trois ans. Ne parle du bus à personne.
+651|J’AI GAGNÉ~! J’AI GAGNÉ~!
+652|Mes fanions. Tu les as bien gagnés aussi.
+653|Tout le monde dit que je suis trop lourd pour voler.
+654|REGARDEZ-MOIIII~!
+655|Des ballons~! Tiens-toi bien.
+656|Puce
+657|J’ai juste cligné des yeux, et maman n’était plus là.
+658|Maman~! Je suis montée sur une BALEINE~!
+659|Je te donne ma bouée.
+660|Père Noël
+661|Ho ho… oh là là. Le traîneau est parti sans moi~!
+662|Joyeux Noël à tous~!
+663|Un bonnet comme le mien. Tu l’as bien mérité.

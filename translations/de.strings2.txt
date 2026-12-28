@@ -1,0 +1,481 @@
+664|„{0}“
+666|Dawnmarch-Expedition
+668|Umbral-Pakt
+671|Festen von Runeholt
+673|Vorhut
+674|Waldläufer
+675|Arkanist
+677|Mystiker
+678|Schatten
+680|Pikenierin der Dawnmarch
+681|Tank an der Front
+682|Haltet die Linie
+683|Erhält 4 s lang einen Schild von {shield} und verspottet Gegner im Umkreis von 2 Feldern 2,5 s lang.
+685|Hügelzwerg mit Axt
+686|Herdbebenhieb
+687|Schlägt auf den Boden: {damage} physischer Schaden an angrenzenden Gegnern und +30 Rüstung für 4 s.
+689|Waldelfen-Bogenschützin
+690|Scharfschützin
+691|Dornensalve
+692|Schießt je einen Pfeil auf die 3 nächsten Gegner: {damage} physischer Schaden.
+694|Grabakolyth
+695|Beschwörer
+696|Hülle erwecken
+697|Erweckt neben dem nächsten Gegner eine Hülle mit {huskHp} LP und heilt den am schwersten verletzten Verbündeten um {heal}.
+699|Wandernder Waldläufer
+700|Jägermal
+701|Ein durchschlagender Schuss auf den wertvollsten Gegner: {damage} physischer Schaden. Markiert ihn 6 s lang, sodass er +{amp%} Schaden erleidet.
+703|Ork-Berserker
+704|Schläger
+705|Blutrausch
+706|Erhält 5 s lang +{as%} Angriffstempo, und seine Angriffe treffen alle Gegner neben dem Ziel mit 50% Schaden.
+708|Baumhirte und Wächter
+709|Greifende Wurzeln
+710|Hält Gegner im Umkreis von 2 Feldern {root} s lang fest und heilt sich über 3 s um {heal}.
+712|Runenschmiedin
+713|Unterstützung
+714|Schutzrune
+715|Gibt den 2 Verbündeten mit den wenigsten LP 4 s lang einen Schild von {shield}; endet er, zerspringt er und verursacht {burst} magischen Schaden an angrenzenden Gegnern.
+717|Strahlende Paladinin
+718|Heilerin an der Front
+719|Weihe
+720|Weiht 4 s lang einen Bereich mit Radius 2: Verbündete heilen {heal}/s, Gegner erleiden {damage} magischen Schaden/s.
+722|Schattenhexe
+723|Zauberin
+724|Seelensog
+725|Kanalisiert 2 s lang auf ihr Ziel: {damage} magischer Schaden, von dem sie 50% als Heilung erhält. Stirbt das Ziel dabei, erhebt es sich als verbündete Hülle.
+727|Lichtungspirscherin
+728|Assassinin
+729|Mondlichtsprung
+730|Springt neben den Gegner mit den wenigsten LP im Umkreis von 4 Feldern und schlägt mit {mult%} Angriffsschaden zu; tötet sie ihn, springt sie sofort noch einmal.
+731|Maelis der Graue
+732|Grauer Erzmagier
+733|Arkanes Sperrfeuer
+734|6 arkane Geschosse verteilen sich auf Gegner im Umkreis von 2 Feldern um das aktuelle Ziel, je {damage} magischer Schaden.
+736|Der Schattenritter
+737|Sturm des Eidbrechers
+738|Stürmt durch den entferntesten Gegner im Umkreis von 4 Feldern: {damage} physischer Schaden an allen Gegnern auf der Linie; erhält einen Schild von 40% des verursachten Schadens.
+740|Flammengolem
+741|Magmakern
+742|Bricht aus: {damage} magischer Schaden im Umkreis von 2 Feldern und 4 s lang Brand mit {burn}/s; erleidet 4 s lang 25% weniger Schaden.
+744|der uralte Wyrm
+745|Legendärer Zauberer
+746|Sporensturm
+747|Ein Kegel von 3 Feldern: {damage} magischer Schaden, hält Gegner 1,5 s lang fest und heilt Verbündete im Kegel um {heal}. Passiv: einmal unter 30% LP 2 s lang unverwundbar und um 30% geheilt.
+749|der Ambosskönig
+750|Legendärer Schläger
+751|Urteil der Tiefe
+752|Springt auf das Feld, das die meisten Gegner trifft: {damage} physischer Schaden im Umkreis von 1 Feld und {stun} s Betäubung.
+753|Hülle
+754|Auferstandener Toter
+755|Beschwörung
+756|Der Hohle König
+757|Letzter Träger der Shardcrown
+758|Endboss
+759|Die Lebenden spalten
+760|Trifft alle Gegner im Umkreis von 2 Feldern mit {damage} physischem Schaden und friert sie 1 s lang ein.
+761|König
+762|Schildwall-Doktrin
+763|Verbündete neben einem Dawnmarch-Helden erhalten +20 Rüstung und MR
+764|+45 Rüstung und MR; Dawnmarch-Helden erhalten +15% Angriffstempo
+765|Blutpreis
+766|Umbral-Helden heilen sich um 15% ihres verursachten Schadens
+767|30% Heilung; jeder getötete Gegner erweckt eine verbündete Hülle (max. 3)
+768|Wurzelbund
+769|Elderglade-Helden, die sich 2 s lang nicht bewegt haben, regenerieren 2% der max. LP pro Sekunde
+770|4% pro Sekunde und +20% Angriffstempo, solange sie verwurzelt stehen
+771|Runenbollwerk
+772|Beim ersten Mal unter 50% LP: 4 s lang ein Runenschild von 25% der max. LP
+773|45% Schild; endet er, zerspringt er mit 150 magischem Schaden an angrenzenden Gegnern
+774|Die Vorhut erhält +25 Rüstung und MR
+775|+55 Rüstung und MR
+776|+100 Rüstung und MR
+777|Jeder Angriff gibt +6% Angriffstempo (bis zu 8 Mal)
+778|+12% pro Angriff
+779|Alle Verbündeten +15 Zauberkraft, Arkanisten +30
+780|Alle Verbündeten +30 Zauberkraft, Arkanisten +60
+781|Unter 50% LP: +40% Angriffstempo und 10% Heilung durch Schaden
+782|+80% Angriffstempo und 20% Heilung
+783|Alle Verbündeten +15 MR und +2 Mana pro Sekunde
+784|+30 MR und +4 Mana pro Sekunde
+785|Zu Kampfbeginn springen Schatten in die hintere Reihe des Gegners und erhalten 4 s lang +30% kritische Chance
+786|Himmelssturz-Salve
+787|Auslöser
+788|Ladung
+789|Brannoc schleudert Lysa über die dichteste Gegnergruppe; drei Pfeilwellen regnen herab.
+790|Brannoc zaubert, während Lysa im Umkreis von 2 Feldern steht
+791|Sternfall-Siegel
+792|macht scharf
+793|feuert
+794|Kaels Mal wird zum Siegel; Maelis ruft sechs Sterne darauf herab, die auf Nachbarn überspringen, dann implodiert das Siegel.
+795|Maelis zaubert, während Kaels Siegel besteht
+796|Hohles Requiem
+797|Brennstoff
+798|Verstärker
+799|Deine Hüllen werden zerrissen, und ihre Seelen fegen über das ganze Brett. Lebt Ser Morvane, trifft die Welle 35% härter.
+800|Morrow beginnt mit einer Hülle; Vexmora zaubert, wenn 2 oder mehr am Leben sind
+801|Sonnenwurz-Zuflucht
+802|Anker
+803|Um Oldbark wächst ein Baum aus Licht: Verbündete darin heilen und erleiden 6 s lang 30% weniger Schaden, Gegner werden festgehalten und brennen.
+804|Isolde zaubert, während Oldbark im Umkreis von 2 Feldern steht
+805|Amboss der Tiefe
+806|Gefäß
+807|Drei Hammerschläge schmieden Cinderheart 8 s lang zum Glutriesen um: riesig, mit Schild, und jeder Faustschlag verspritzt Feuer. Dagna fügt einen Schutz hinzu.
+808|Thrain zaubert, während Cinderheart im Umkreis von 3 Feldern steht
+809|Schrein der Morgenröte
+810|Der erste Splitter fiel auf die Wiesen der Dawnmarch. Die Plünderer waren vor dir da.
+811|Herz der Elderglade
+812|Unter den großen Wurzeln trinkt etwas aus dem zweiten Splitter.
+813|Die Glutfeste
+814|Die Zwerge versiegelten diese Schmiede, während der dritte Splitter noch darin brannte.
+815|Der Hohle Thron
+816|Der letzte Splitter steckt in der Krone eines Königs, der vor dreihundert Wintern starb.
+817|Grokka der Splitterfresser
+818|Kriegsherr der Plünderer
+819|Er hat einen Splitter im Ganzen verschluckt. Der ist immer noch hungrig.
+820|Stampft dort auf, wo deine Helden am dichtesten stehen: 150 Schaden und 0,9 s Betäubung. Unter der halben Gesundheit greift er schneller an und stampft öfter.
+821|Der Moderwald
+822|Ältester der Verdorbenen
+823|Der Wald erinnert sich an jede Axt. Er auch.
+824|Wurzeln brechen unter zwei Helden hervor: 170 Schaden, sie werden festgehalten und vergiftet, und neben jedem bleibt eine Hülle zurück. Unter der halben Gesundheit trifft er drei Helden, erhält einen Schild und heilt sich eine Weile.
+825|Die entfesselte Schmiede
+826|Maschine ohne Herrn
+827|Niemand hat sie entzündet. Niemand kann sie löschen.
+828|Lässt Schlacke auf vier Helden fallen: je 330 Schaden, 140 an Helden daneben. Unter der halben Gesundheit sind es fünf, und alle im Umkreis von 2 Feldern brennen.
+829|Knie nieder, oder werde Teil des Schnees.
+830|Friert die zwei vollsten Reihen ein und verursacht 300 Schaden, dann ruft er gefrorene Hüllen. Bei 60% und 28% Gesundheit erwacht seine Krone: Eine Frostwelle trifft deine ganze Armee, und er wird schneller.
+831|Der Marsch
+832|Der Weg zum Hohlen Thron, wie ihn die Lieder erzählen.
+833|Harter Winter
+834|Gegner haben 10% mehr Gesundheit.
+835|Schärfere Zähne
+836|Gegner haben 8% mehr Angriffsschaden.
+837|Königliche Garde
+838|Bosse beginnen mit einem Schild in Höhe von 20% ihrer Gesundheit.
+839|Alte Wunden
+840|Du beginnst mit 80 Gesundheit.
+841|Der letzte Eid
+842|Bei Kronensplittern hast du zwei statt drei zur Wahl, und Gegner erhalten weitere 8% Gesundheit.
+843|Scherbe
+844|Bruchstück
+845|Krone
+846|Glut-Wetzstein
+847|Deine Helden verursachen +12% Angriffsschaden.
+848|Schutzstein
+849|Deine Helden erhalten +18 Rüstung und Magieresistenz.
+850|Kernholzharz
+851|Deine Helden erhalten +14% max. LP.
+852|Quecksilberader
+853|Deine Helden erhalten +14% Angriffstempo.
+854|Entfachter Geist
+855|Deine Helden beginnen jeden Kampf mit +25 Mana.
+856|Runenglaslinse
+857|Deine Helden erhalten +25 Zauberkraft.
+858|Händlermünze
+859|+2 Gold zu Beginn jeder Runde.
+860|Veteranensage
+861|Erhalte sofort 6 EP und jede Runde +1 EP.
+862|Blutroter Eid
+863|Deine Helden heilen sich um 12% des Schadens, den sie verursachen.
+864|Frostglasherz
+865|Gegner sind die ersten 6 s unterkühlt: −35% Angriffstempo.
+866|Widerhallender Eid
+867|Eidbünde laden sich 40% schneller auf und verursachen +25% Schaden.
+868|Sturmrufer
+869|Jeder 5. Angriff eines Helden schickt einen Kettenblitz durch 3 Gegner: {dmg} magischer Schaden.
+870|Phönixglut
+871|Dein erster gefallener Held in jedem Kampf steht mit 50% LP wieder auf.
+872|Drachenhort
+873|Erhalte sofort 14 Gold. Maximale Zinsen +2.
+874|Dornenpanzer
+875|Nahkämpfer erleiden {thorns} magischen Schaden, wenn sie deine Helden treffen.
+876|Schildwallbanner
+877|Helden in deiner vorderen Reihe beginnen 8 s lang mit einem Schild von 35% der max. LP.
+878|Krone der Vielen
+879|+1 Teamgröße.
+880|Krone des Champions
+881|Dein wertvollster Held kämpft mit +60% LP, +50% Angriffsschaden und +50 Zauberkraft.
+882|Krone des Hungers
+883|Jedes Mal, wenn ein Gegner fällt, erhalten deine Helden +10% Angriffsschaden und +12 Zauberkraft und heilen sich um 6% der max. LP.
+884|Krone der fallenden Sterne
+885|Alle 5 s treffen drei Sterne zufällige Gegner: {dmg} magischer Schaden im Umkreis von 1 Feld.
+886|Krone des Winters
+887|Zu Kampfbeginn wird die stärkste Einheit des Gegners 3,5 s lang eingefroren, und deine Helden erleiden 8 s lang 25% weniger Schaden.
+888|Die zerbrochene Krone
+889|Als die Shardcrown über dem Warhex zersprang, fielen ihre Splitter in jedes Land, das ihr Treue geschworen hatte. Nun marschieren vier Mächte auf die Ebene, wo sie zerbrach, und jede ist sicher: Wer die meisten Splitter besitzt, wird gekrönt. In fast allem anderen irren sie sich, doch in einem sind sie sich einig: Das Warhex entscheidet.
+890|Eine Expedition aus Rittern, Kundschaftern und Gelehrten, die nach Osten zog, um die Krone zu finden, und nie umkehrte. Diszipliniert, der Sonne verschworen und bald am Ende ihrer Geduld.
+891|Ein Pakt aus Hexenmeistern, Berserkern und Schlimmerem, verbunden durch eine einzige Regel: Alles hat seinen Preis, und zahlen muss ihn jemand anders.
+892|Der lebendige Wald selbst, der seine Elfen und Baumhirten zum Warhex schickt. Er wird nur langsam zornig und verzeiht noch langsamer.
+893|Die Zwergenfesten unter den Bergen, wo jeder Schild mit Runen verziert und jeder Groll aufgeschrieben wird.
+894|Der Berg bewegt sich nicht. Ich auch nicht.
+895|Brannoc hielt drei Tage lang das Neunfache Tor, als der Hohle Winter kam, und die Hallensänger streiten noch heute, wie viele Trolle dort fielen. Seine Axt wurde um einen Splitter der alten Krone geschmiedet; wenn er sie niederfahren lässt, erbebt das ganze Feld.
+896|Jeder Pfeil ist ein Samen. Manche gehen auf.
+897|Lysa wuchs in den Baumkronen der Elderglade auf, wo die Bäume Geduld lehren und die Dornen alles andere. Ihre Pfeile sind gewachsen, nicht geschnitzt. Sie hat Brannoc nie verziehen, dass er sie einst geworfen hat, und es ihm seither kein einziges Mal abgeschlagen.
+898|Ich schieße nicht daneben. Ich habe mich nur noch nicht entschieden.
+899|Ein Kundschafter der Dawnmarch, der allein aus dem östlichen Ödland zurückkam, drei Jahreszeiten nachdem man seine Kompanie verloren gegeben hatte. Kael markiert seine Beute mit einem Sonnenpfeil, der nie verblasst, und Maelis liest diese Male wie eine Karte, auf der steht, wohin die Sterne fallen sollen.
+900|Schmerz ist eine Trommel. Grokka tanzt.
+901|Grokka schwor dem Umbral-Pakt sein Blut aus einem einzigen Grund: Man versprach ihm die größten Kämpfe. Packt ihn die Wut, spielen seine Wunden keine Rolle mehr, und seine Großaxt sucht sich kein Ziel mehr aus. Überlebende beschreiben selten zweimal denselben Ork.
+902|...Hm. Langsam, ihr Kleinen. Zuerst die Wurzeln.
+903|Oldbark war ein Schössling, als die Shardcrown noch heil war, und ein grauer Riese, als sie zerbrach. Er spricht selten und bewegt sich noch seltener, doch wenn er handelt, handelt die Erde mit ihm: Wurzeln brechen aus dem Brett und halten seine Feinde fest, während neue Rinde seine Wunden schließt.
+904|Schlag zu, solange es glüht. Das gilt für Stahl und für Leute.
+905|Die beste Runenschmiedin der Festen trägt ihre Esse auf dem Rücken und ihr Herz auf der Zunge. Ihre Schutzrunen legen sich um ihre Verbündeten wie abkühlendes Eisen und gehen in Flammen auf, wenn sie endlich brechen. Wer eine knackt, bereut es meistens.
+906|Deine Kraft? Keine Sorge. Ich passe gut darauf auf.
+907|Vexmora flog aus dem Grauen Turm, weil sie die falschen Fragen stellte, und beantwortete sie alle selbst, im Dunkeln. Sie saugt ihre Opfer durch ein violettes Band aus und behält, was sie nimmt. Wen sie erledigt, der bleibt nicht immer liegen: Manche erheben sich als Hüllen und kämpfen für sie.
+908|Die Sterne sind geduldig. Ich nicht.
+909|Maelis ist schon länger Erzmagier der Dawnmarch, als irgendeiner ihrer Hauptleute lebt. Er studiert den Himmel wie ein General eine Karte, und mit Kaels Mal als Ziel kann er ein ganzes Sternbild auf einen einzigen Feind herabziehen.
+910|Was übrig bleibt, wenn die Umbral-Magie mit einem gefallenen Krieger fertig ist. Hüllen spüren keinen Schmerz, hegen keinen Groll und hören nicht auf.
+911|Haltet. Die Linie. HALTET.
+912|Tamsin war Fährfrau, bis die Plünderer ihre Fähre verbrannten. Die Dawnmarch gab ihr eine Pike, einen Turmschild und eine einzige Lektion, und mehr wollte sie nicht. Sie ist auf keinem Schlachtfeld je einen Schritt zurückgewichen, und Rekruten kämpfen besser, einfach weil sie es merken würde, wenn sie wegliefen.
+913|Ruhe ist ein Privileg. Nicht deins.
+914|Niemand weiß mehr, wer Morrow vor der Maske war. Nach jeder Schlacht geht der Akolyth mit einer grünen Laterne über das Feld und stellt jedem Gefallenen dieselbe leise Frage. Die meisten sagen Ja. Für die anderen ist in der Laterne Platz.
+915|Stell dich in mein Licht, und nichts erreicht dich.
+916|Isolde trug einen sterbenden Sonnenwurz-Schössling in ihrem eigenen Helm aus der Fäulnis, und seither erhört der Wald ihre Gebete. Boden, den sie segnet, bleibt gesegnet: Wo sie stand, wächst Gras zwischen den Steinplatten, sogar im Winter.
+917|Du wirst mich nicht hören. Du wirst mich nicht sehen.
+918|Für ihre Feinde schickt die Elderglade Pfeile, und Ilyra für die, die die Befehle gaben. Sie bewegt sich zwischen Flecken aus Mondlicht wie zwischen Zimmern desselben Hauses, immer auf den Schwächsten zu, und sie hört nicht bei einem auf.
+919|Einst war ich Ritter. Jetzt bin ich das Dunkel, das Ritter fürchten.
+920|Ser Morvane schwor, die Shardcrown mit seinem Leben zu schützen, und tat es. Was danach aufstand, behielt die Rüstung, das Temperament des Reiters und keinen einzigen Schwur. Er kannte den Hohlen König, als dieser noch ein Gesicht hatte, und ist der Einzige auf dem Warhex, der nicht wissen will, was unter der Krone steckt.
+921|*das Geräusch einer sich öffnenden Ofentür*
+922|Die Festen bauten Cinderheart, um Erz durch Stollen zu tragen, die für Zwerge zu heiß sind. Zweihundert Jahre lang trug er Erz, dann fiel ein Splitter der Krone in seine Feuerbüchse, und er bekam eigene Ansichten. Dagna redet mit ihm. Sie besteht darauf, dass er zuhört.
+923|Ich habe ein Zeitalter lang geschlafen. Weck mich sanft.
+924|Was die Elderglade ihren nördlichen Hügel nennt, ist Mossfangs Rücken. Der uralte Wyrm legte sich hin, bevor der erste Baum spross, und sah keinen Grund aufzustehen, bis die Krone unverschämt laut zerbrach. Sein Atem besteht aus Pollen, Sporen und sehr altem Wetter.
+925|Knie vor dem Amboss, oder werde auf ihm geformt.
+926|Thrain Deepforge trägt die Krone der Festen, weil er sie gemacht hat, und schwingt den königlichen Amboss, weil ihn noch kein Hammer überlebt hat. Er will die Shardcrown selbst neu schmieden, diesmal richtig. Am Original hat er schon mehrere Fehler gefunden.
+927|Er trug die Shardcrown als Letzter, solange sie heil war, und er trug sie, als sie zerbrach. Sein Herz blieb stehen, sein Reich gefror, und sein Hof liegt unter dem Eis des Thronsees, doch die Splitter, die in seinen Helm getrieben sind, lassen ihn nicht zu Ende sterben. Jeder Splitter, den du trägst, gehörte einst ihm. Er spürt, wie jeder von ihnen heimkehrt.
+928|Drei Kopien eines Helden verschmelzen zu einem stärkeren Zwei-Sterne-Helden.
+929|Brannoc schleudert Lysa nur, wenn sie im Umkreis von 2 Feldern steht.
+930|Kaels Mal wird zum Siegel, wenn Maelis auf dem Brett ist. Halte beide am Leben.
+931|Gespartes Gold bringt Zinsen: +1 pro 10 Gold, bis zu +5 pro Runde.
+932|Elderglade-Helden heilen, solange sie stillstehen. Pflanze sie an die Front.
+933|Mit vier Runeholt-Helden auf dem Brett gehen ihre Runenschilde in Flammen auf, wenn sie enden.
+934|Jeder Gegner, den Seelensog tötet, steht als Hülle auf deiner Seite wieder auf.
+935|Frontkämpfer gehören in die Reihe am Gegner, Bogenschützen und Magier dahinter.
+936|Drück die Leertaste zum Kämpfen, D zum Neuwürfeln und F, um Erfahrung zu kaufen.
+937|Felder, die im Bosskampf aufleuchten, zeigen, wo der nächste Schlag landet.
+938|Jede fünfte Runde endet mit einem Boss. Der Schädel über dem Brett zeigt, wie weit er noch weg ist.
+939|Kronensplitter gelten für den ganzen Lauf. Nimm den, der zu deiner Armee passt.
+940|Thrain kann Cinderheart zum Glutriesen schmieden. Halte sie im Umkreis von 3 Feldern und nimm Dagna für einen Schutz dazu.
+941|Isolde und Oldbark lassen gemeinsam einen Baum aus Licht wachsen. Kämpfe in seinem Kreis.
+942|Vexmora und Morrow machen aus Hüllen eine Welle aus Seelen. Mit Morvane trifft sie 35% härter.
+943|Der Hohle König verlässt seinen Thron nicht: Verlierst du gegen ihn, darfst du es noch einmal versuchen, solange deine Gesundheit reicht.
+944|In Reichweite
+945|{0} ist {1} Felder entfernt (max. {2})
+947|Keine Reichweitengrenze
+948|Feuert mit 2 Hüllen auf dem Brett
+949|Morvane verstärkt die Welle
+950|Dagna schützt den Riesen
+951|Vorreiter der Dawnmarch
+952|Sonnenbanner-Patrouille
+953|Vorhut der Expedition
+954|Umbral-Plünderer
+955|Kriegstrupp des Pakts
+956|Hohler Chor
+957|Hüter der Elderglade
+958|Wächter des Dornwalds
+959|Jäger des Hains
+960|Schildschar von Runeholt
+961|Deepforge-Kompanie
+962|Amboss-Garde
+963|Auferstandene Hüllen
+964|Hüllenschwarm
+965|Die Bestandsliste wird gelesen
+966|Das Warhex wird errichtet
+967|Die Helden werden bemalt
+968|{0}. Drück auf „Kampf!“
+969|{0} Zinsen
+970|{0} Serie
+971|+{0} Gold (inkl. {1})
+972|+{0} Gold
+973|Stell Helden auf deine Hälfte des Warhex
+974|Das Brett ist voll: Steig eine Stufe auf, um mehr als {0} aufzustellen
+975|{0} für {1} Gold verkauft
+976|Verkaufen für {0}◉
+977|Kalibrierraster an: Vergleiche die Feldmitten mit deiner Blender-Platte
+978|Kalibrierraster aus
+979|Start nicht möglich: {0}. Stell den Ordner über HTTP bereit (npm start) und nutze einen Browser mit WebGL.
+980|{0} folgt jetzt deinem Banner
+981|{0} steigt auf: {1}
+982|Stufe {0}: {0} Helden auf dem Brett
+983|Deine Gesundheit. Verlierst du eine Runde, erleidest du Schaden.
+984|Gold. Zinsen: +1 pro 10 gesparte (max. 5).
+985|Sieges- oder Niederlagenserie
+986|Kampftempo (S)
+987|Kampftempo: {0}×
+988|So wird gespielt (H)
+989|So wird gespielt
+990|Einstellungen und Menü (Esc)
+991|Einstellungen und Menü
+992|Merkmale
+993|Eidbünde
+994|Stell Helden auf deine Bretthälfte: Das weckt Merkmale.
+995|{0} wartet auf der Bank
+996|Braucht {0}
+997|Verbunden · im Umkreis von {0} Feldern
+998|Verbunden · jede Reichweite
+999|Kronensplitter
+1000|Eidbund
+1001|Auslöser:
+1002|{0} s Abklingzeit
+1003|St.
+1004|4 EP kaufen (F)
+1005|EP
+1006|Neue Angebote (D)
+1007|Würfeln
+1008|Kampf beginnen (Leertaste)
+1009|Kampf!
+1010|Für <b></b> Gold verkaufen
+1011|Nicht genug Gold
+1012|Deine Bank ist voll
+1013|Höchste Stufe schon erreicht
+1014|Rekrutiere zuerst einen Helden im Laden
+1015|Kopien im Besitz
+1016|Boss
+1017|Tippe auf einen Helden und dann auf ein Feld, um ihn zu bewegen, oder zieh ihn
+1018|Ziehen zum Aufstellen · E oder auf den Laden ziehen zum Verkaufen
+1019|Akt {0}
+1020|Kronenprüfung {0}
+1021|Runde {0}
+1022|Die Kriegsbeute
+1023|{0} Siege
+1024|{0} Niederlagen
+1025|{0} / {1} EP
+1026|Max. Stufe
+1027|/ {0} auf dem Brett
+1028|Gefallen
+1029|Bring zuerst den laufenden Kampf zu Ende
+1030|Rekrutiere Helden im Laden, zieh sie auf deine Hälfte des Warhex (die vier Reihen, die dir am nächsten sind) und drück auf <b>Kampf!</b>. Der Kampf läuft automatisch. Marschiere durch <b>vier Akte mit je fünf Runden</b>; jeder endet mit einem Boss, und zum Sieg musst du den Hohlen König schlagen.
+1031|<b>Drei Kopien</b> eines Helden verschmelzen zu einer stärkeren ★★-Version; drei ★★ ergeben ★★★.
+1032|<b>Merkmale</b>: Stehen 2+ Helden derselben Fraktion oder Klasse auf dem Brett, gibt es Boni (linke Leiste).
+1033|<b>Kronensplitter</b>: Nach manchen Runden und jedem Boss nimmst du eines von drei Relikten. Jedes verändert den Rest des Laufs.
+1034|<b>Bosse</b> markieren die Felder, auf die sie gleich schlagen. Je weniger Gesundheit sie haben, desto gefährlicher werden sie.
+1035|<b>Eidbünde</b>: Manche Helden kämpfen als Kombo. Ein helles Band heißt, der Bund ist scharf; ein rot gestricheltes heißt, sie stehen zu weit auseinander.
+1036|<b>Wirtschaft</b>: +5 Gold pro Runde, +1 pro 10 gespartes Gold (max. +5), +1 für einen Sieg, mehr für eine Serie.
+1037|<b>Auf dem Touchscreen:</b> Tippe auf einen Helden, um ihn auszuwählen, dann auf ein Feld oder einen Bankplatz, um ihn zu bewegen (oder zieh ihn). Tippe auf eine Ladenkarte, um zu kaufen; halte sie gedrückt für Details. Tippe auf Helden, Merkmale, Splitter oder Eidbünde für Infos.
+1038|Leertaste
+1039|Kämpfen
+1040|Held unter dem Zeiger verkaufen
+1041|Tempo
+1042|Kaufen
+1043|Sechseckraster
+1044|Hilfe
+1045|Eidbund-Vorführung ansehen
+1046|Drei fertige Armeen, eine nach der anderen. Dein gespeicherter Lauf bleibt erhalten.
+1047|Boss besiegt
+1048|Sieg
+1049|Unentschieden
+1050|Niederlage
+1051|Champion
+1052|Er sitzt noch immer auf seinem Thron. Sammle dich und versuch es noch einmal.
+1053|In den Ruinen liegt ein Kronensplitter
+1054|Du verlierst <b>{0}</b> Gesundheit
+1055|Tippe, um fortzufahren
+1056|Klick, um fortzufahren
+1057|Der Hohle König ist gefallen
+1058|Gefallen in Akt {0} · {1}, Runde {2}
+1059|Die Krone ist wieder ganz
+1060|Dein Banner fällt
+1061|gewonnene Runden
+1062|Gesundheit übrig
+1063|geschworene Eidbünde
+1064|erhaltene Splitter
+1065|Kronenprüfung {0} freigeschaltet: {1}
+1066|Wähl sie auf dem Titelbild.
+1067|Dein bisher weitester Marsch
+1068|Noch einmal marschieren
+1069|Titelbild
+1070|{0} Felder
+1071|Nahkampf
+1072|Fortsetzen
+1073|Neuer Lauf
+1074|Vier Akte. Vier Bosse. Eine Krone.
+1075|Leichtere Prüfung
+1076|Schwerere Prüfung
+1077|Vorführung
+1078|Kodex
+1079|Einstellungen
+1080|So wird gespielt
+1081|Tipp
+1082|Ein eigenständiger Auto-Battler · Helden und Schlachtfelder in Blender modelliert · v2.0
+1083|Prüfung {0}
+1084|Runde {0} · {1} Gesundheit · {2} Gold
+1085|Frühere Prüfungen gelten ebenfalls.
+1086|<b>{0}</b> Marsch
+1087|<b>{0}</b> Märsche
+1088|<b>{0}</b> Krone
+1089|<b>{0}</b> Kronen
+1090|weiteste Runde <b>{0}</b>
+1091|Dieser gespeicherte Lauf konnte nicht geladen werden
+1092|Gespeicherten Lauf aufgeben?
+1093|Klick noch einmal, um neu zu beginnen
+1094|Alle
+1095|Kronensplitter
+1096|Fähigkeit
+1097|{0} Mana
+1098|Keine Fähigkeit: Hüllen schlagen einfach nach allem, was am nächsten ist.
+1099|Gold
+1100|Wird mit jedem Akt stärker
+1101|Splitter gibt es nach den Runden {0} und {1}. Jeder gilt für den ganzen Lauf.
+1102|Ton
+1103|Gesamt
+1104|Kampf
+1105|Oberfläche
+1106|Umgebung
+1107|Gesamten Ton ein- oder ausschalten
+1108|Grafik
+1109|Qualität
+1110|Niedrig: schärfer auf Handys, weniger Partikel
+1111|Spiel und Komfort
+1112|Kamerawackeln
+1113|Schadenszahlen
+1114|Blitze verringern
+1115|Sanftere Lichtblitze bei Lichtempfindlichkeit
+1116|Speichern und zum Titelbild
+1117|Nach anderen suchen
+1118|Die Krone gibt nach
+1119|Etwas glitzert im Staub
+1120|Nimm einen Kronensplitter
+1121|Seine Kraft hält den ganzen Lauf.
+1122|Gegnerischer Eidbund
+1123|Schneeballschlacht! Beginne einen Kampf und schau zu.
+1124|Schneeballschlacht vorbei
+1135|Scherben
+1136|Bruchstücke
+1137|Kronen
+1138|Himmelssturz-Salve und Sternfall-Siegel
+1139|Hohles Requiem und der Glutriese
+1140|Sonnenwurz-Zuflucht gegen den Hohlen König
+1141|Der Splitter brennt sich durch ihn
+1142|Rinde schließt sich über den Wunden
+1143|Der Kern liegt frei
+1144|Die Krone erwacht
+1145|Der letzte Winter
+1146|Gesundheit
+1147|Angriff
+1148|Angriffstempo
+1149|Reichweite
+1150|Rüstung
+1151|Magieresistenz
+1152|Mana
+1153|Auto
+1154|Hoch
+1155|Niedrig
+1156|Schild
+1157|Schaden
+1158|LP der Hülle
+1159|Heilung
+1160|Verstärkung
+1161|Angriffstempo
+1162|Festhalten
+1163|Explosion
+1164|Multiplikator
+1165|Brand
+1166|Betäubung
+1167|Ruhe
+1168|Gehen
+1169|Angriff
+1170|Fähigkeit
+1171|Tod
+1172|Himmelssturz: Zielen
+1173|Himmelssturz: Wurf
+1174|Sternfall: Kanalisieren
+1175|Der Krone auf dem Titelbild wird es im Dezember kalt. Stups sie ein paar Mal an.
+1176|Sogar der Hohle König besitzt ein Paar Fäustlinge. Niemand hat sich getraut, es zu erwähnen.

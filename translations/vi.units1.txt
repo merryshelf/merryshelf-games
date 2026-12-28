@@ -1,0 +1,520 @@
+0|Giới thiệu Merryshelf: game trình duyệt miễn phí và hướng dẫn
+1|Merryshelf là một bộ sưu tập nhỏ các game chơi miễn phí trên trình duyệt, game nào cũng có hướng dẫn. Không cần tài khoản, không cần cài đặt.
+2|Giới thiệu
+3|Giới thiệu Merryshelf
+4|Chính
+5|Trò chơi
+6|Hướng dẫn
+7|Ngôn ngữ: Tiếng Việt
+8|Merryshelf là một bộ sưu tập nhỏ các game miễn phí chơi ngay trên trình duyệt web. Không cần cài đặt gì và không phải tạo tài khoản.
+9|Hôm nay trên kệ có sáu trò chơi: <1>Xe Buýt Cá Voi</1>, game bay cho trẻ em; <2>Làng Đốm Sáng Nhỏ</2>, ngôi làng Giáng Sinh phủ tuyết để khám phá; <3>Bạn Nhỏ Thạch Cao</3>, game thủ công ấm cúng; <4>Shardcrown: Warhex</4>, game auto-battler giả tưởng; <5>Tiny Wonder Toy Shop</5>, tiệm đồ chơi giúp trẻ mầm non học tiếng Anh; và <6>Rắn Trên Đảo</6>, phiên bản thư giãn của trò rắn săn mồi kinh điển.
+10|Bạn có thể trông đợi điều gì
+11|<1>Không gì cản đường.</1> Nhấn Chơi là game mở ra, không cần đăng ký.
+12|<1>Tiến trình ở lại với bạn.</1> Dữ liệu đã lưu nằm trong trình duyệt của chính bạn, không nằm trên máy chủ của chúng tôi.
+13|<1>Cẩn trọng với trẻ em.</1> Xe Buýt Cá Voi và Tiny Wonder Toy Shop không có quảng cáo, không có trò chuyện và không cần tài khoản.
+14|Chúng tôi viết hướng dẫn như thế nào
+15|Các con số trong hướng dẫn, như tỷ lệ cửa hàng, kỹ năng của tướng và điểm số, được lấy từ chính luật của trò chơi. Khi game thay đổi, chúng tôi cập nhật hướng dẫn.
+16|Liên hệ
+17|Bạn gặp lỗi, hoặc có ý tưởng cho một trò chơi? Hãy viết đến <1>hello@merryshelf.com</1>.
+18|Chân trang
+19|Tất cả trò chơi
+20|Quyền riêng tư
+21|Đốm Sáng Nhỏ: phim Giáng Sinh được vẽ trực tiếp trên trình duyệt
+22|Phim hoạt hình Giáng Sinh miễn phí dài 75 giây. Một ngôi sao rơi thắp sáng ngôi làng phủ tuyết, được vẽ trực tiếp trên trình duyệt của bạn theo nhịp nhạc.
+24|Ngôi làng phủ tuyết trong đêm quanh một cây thông Giáng Sinh cao sáng đèn, trên ngọn là ngôi sao rực rỡ
+27|Vị trí trong phim
+28|Tắt tiếng
+29|Toàn màn hình
+30|Bộ phim này được vẽ bằng JavaScript. Hãy bật JavaScript trong trình duyệt để xem.
+31|Phim Giáng Sinh dài 75 giây, vẽ trực tiếp trên trình duyệt của bạn. Hãy bật tiếng.
+33|Có một lần lóe sáng mạnh, ở giây thứ 36.
+34|Giờ hãy bước vào trong
+35|Tự mình bay qua ngôi làng này và ngắm bất cứ thứ gì trong đó.
+37|Vào đêm dài nhất trong năm, một ngôi sao rơi xuống khu rừng phủ tuyết. Nó trôi vào một ngôi làng tối và thắp sáng từng ngọn đèn một.
+38|Phim được làm ra thế nào
+39|Bộ phim được làm bằng mã lệnh. Trang này không có video nào: điện thoại hoặc máy tính của bạn tự vẽ từng cái cây, ngọn đèn và bông tuyết theo nhịp nhạc.
+40|Âm nhạc
+41|Bản phối mới của “Carol of the Bells” của Mykola Leontovych, “We Wish You a Merry Christmas” và “Silent Night” của Franz Xaver Gruber. <1>Danh sách ghi công đầy đủ</1>
+42|Nếu hình hơi mờ
+43|Trên thiết bị chậm hơn, trang sẽ vẽ hình mềm hơn để theo kịp nhạc. Đóng bớt các thẻ và ứng dụng khác có thể giúp ích.
+44|Chơi gì sau khi xem phim
+49|Rắn Trên Đảo: game rắn săn mồi 3D thư giãn, miễn phí
+50|Trò rắn săn mồi kinh điển trên một hòn đảo 3D đầy nắng, theo kiểu thư giãn: rắn tự rẽ tránh tường.
+51|Arcade
+52|Trình duyệt web
+53|Kỷ lục của tôi có được lưu không?
+54|Kỷ lục được giữ cho đến khi bạn đóng hoặc tải lại trang.
+55|Game có hợp với người mới chơi không?
+56|Có. Bạn có thể chơi chậm rãi và để rắn tự né.
+57|Chú rắn sọc dài đội mũ tiệc đang đuổi theo mấy quả anh đào cạnh bãi biển
+58|Chơi ngay
+59|Tải trong chốc lát, dưới 1 MB. Chơi được trên điện thoại và máy tính.
+61|Trên điện thoại, chạm vào bên trái hoặc bên phải màn hình để rẽ, hoặc vuốt.
+62|Trên máy tính, dùng các phím mũi tên hoặc W, A, S và D.
+63|Ăn trái cây và bánh kẹo để ghi điểm và dài ra. Món càng lớn càng được nhiều điểm.
+64|Điểm càng cao, rắn chạy càng nhanh.
+65|Về trò chơi
+66|Nếu bạn sắp đâm vào hàng rào hoặc đuôi của mình, rắn sẽ né giúp bạn. Lượt chơi chỉ kết thúc khi không còn chỗ nào để rẽ, nên thử thách là xem bạn dài được đến đâu trước khi rắn phủ kín hòn đảo.
+67|Câu hỏi
+68|Giá bao nhiêu
+69|Không mất gì cả. Rắn Trên Đảo miễn phí, chạy trên trình duyệt và không cần tài khoản.
+70|Điểm của từng món
+71|Món ăn
+72|Điểm
+73|Táo
+74|Cam
+75|Chuối
+76|Anh đào
+77|Bánh donut
+78|Dứa
+79|Bánh cupcake
+80|Dưa hấu
+81|Rắn dài thêm đúng bấy nhiêu ô.
+82|Rắn chạy nhanh đến mức nào?
+83|Hòn đảo rộng 40 x 40 ô. Rắn bắt đầu với khoảng ba ô mỗi giây và cứ sáu điểm lại nhanh hơn một chút. Nó đạt tốc độ tối đa, khoảng sáu ô mỗi giây, ở 102 điểm.
+84|Trò chơi khác
+85|Làng Đốm Sáng Nhỏ: game Giáng Sinh 3D miễn phí để khám phá
+86|Game Giáng Sinh 3D miễn phí. Bạn là đốm sáng nhỏ trong ngôi làng tối phủ tuyết. Bay khắp nơi, đánh thức đèn và nhà cửa, ngắm thật gần mọi thứ.
+87|Khám phá, mô phỏng
+88|Tôi có thể thua không?
+89|Không. Không có đồng hồ đếm giờ, không có điểm và không có gì phải chạy trốn.
+90|Ngôi làng của tôi có được lưu không?
+91|Có, trong trình duyệt bạn đang chơi, trên thiết bị đó. Bạn có thể tắt hết đèn và bắt đầu lại từ danh sách.
+92|Đây có phải ngôi làng trong phim không?
+93|Đúng vậy. Đây là ngôi làng trong Đốm Sáng Nhỏ, bộ phim Giáng Sinh của chúng tôi. Bạn có thể chơi mà không cần xem phim trước.
+94|Con phố làng sáng đèn trong đêm tuyết, dẫn đến một cây thông Giáng Sinh cao rực sáng có ngôi sao trên ngọn
+95|Tải trong chốc lát, khoảng 1 MB. Chơi được trên điện thoại và máy tính. Có âm thanh.
+96|Trên điện thoại, đẩy cần để bay và kéo ở chỗ khác để nhìn quanh. Trên máy tính, dùng W, A, S và D, và kéo bằng chuột.
+97|Lại gần một ngọn đèn, một ngôi nhà hoặc đoàn tàu để đánh thức nó.
+98|Chạm vào bất cứ thứ gì để đến gần: ngôi nhà, người tuyết, dân làng, tháp đồng hồ, mặt trăng. Kéo để xoay, chụm tay hoặc cuộn để thu phóng.
+99|Vào trong một ngôi nhà và chạm vào đồ vật trong phòng để ngắm thật gần.
+100|Đánh thức 24 ánh đèn, rồi bay đến cây thông lớn ở quảng trường.
+101|Làng có mười ngôi nhà, mỗi nhà có một căn phòng riêng, từ tiệm bánh đến phòng làm việc của người ngắm sao. Phòng nào cũng giấu một ngôi sao tí hon, và tìm đủ mười ngôi sao thì ánh sáng của bạn sẽ đổi khác. Có 32 thứ để đánh thức, một đoàn tàu chạy vòng quanh làng, một hồ nước đóng băng, và cả một thế giới bên ngoài lớp kính, vì ngôi làng nằm trọn trong quả cầu tuyết. Nút có bốn ô vuông mở danh sách mọi thứ, để bạn đến thẳng nơi mình muốn xem.
+102|Không mất gì cả. Làng Đốm Sáng Nhỏ miễn phí, chạy trên trình duyệt và không cần tài khoản.
+103|Xem phim
+104|<1>Đốm Sáng Nhỏ</1> là bộ phim Giáng Sinh dài 75 giây diễn ra trong chính ngôi làng này. Phim cũng được vẽ trực tiếp trên trình duyệt của bạn.
+105|Bạn Nhỏ Thạch Cao: cả 12 con vật và ý tưởng tô màu
+106|Xem cả mười hai con vật trong Bạn Nhỏ Thạch Cao, khối thạch cao nào giấu con nào, và một ý tưởng tô màu cho mỗi con.
+107|Cả 12 con vật và mẹo tô màu
+108|Cả 12 Bạn Nhỏ Thạch Cao và cách tô màu
+109|Cập nhật <1>25 tháng 12, 2026</1>
+110|Bạn Nhỏ Thạch Cao có <1>mười hai con vật</1> để tìm: T. rex, cún con, heo con, thỏ con, mèo con, gấu bông, cáo, chim cánh cụt, cú mèo, voi, rùa và rồng con. Hộp mới luôn ưu tiên những con bạn chưa tìm thấy, nên nếu đào hết từng hộp, bạn sẽ gặp đủ mười hai con sau mười hai hộp.
+111|Cả mười hai bạn nhỏ, mỗi bạn một ý tưởng tô màu
+112|Tượng T. rex đã tô màu
+114|Sọc dọc lưng làm nó trông dữ dằn. Hãy thử bộ màu Khu rừng.
+115|Tượng cún con đã tô màu
+117|Tô một bên tai hoặc một mảng quanh mắt đậm hơn phần còn lại. Thẻ tên tô màu kim loại rất đẹp.
+118|Tượng heo con đã tô màu
+120|Phủ một màu hồng dịu, rồi tô má hồng nhạt hơn. Lớp bóng làm nó giống heo đất.
+121|Tượng thỏ con đã tô màu
+123|Nâu nhạt với bàn chân trắng, hoặc chọn màu phấn. Tô trong tai màu hồng.
+124|Tượng mèo con đã tô màu
+126|Sọc trên lưng và đuôi, ngực trắng. Tô chuông bằng màu kim loại.
+127|Tượng gấu bông đã tô màu
+129|Nâu ấm với mõm sáng hơn. Chấm bằng bọt biển làm bộ lông trông mềm xốp.
+130|Tượng cáo đã tô màu
+132|Màu cam với tất chân sẫm và chót đuôi trắng. Bộ màu Hoang dã có đúng màu cam cần tìm.
+133|Tượng chim cánh cụt đã tô màu
+135|Xanh dương đậm thay cho đen trông dịu hơn. Tô sọc cho khăn quàng.
+136|Tượng cú mèo đã tô màu
+138|Lấm tấm trên ngực trông như lông vũ.
+139|Tượng voi đã tô màu
+141|Xám xanh với trong tai màu hồng. Thêm đôi má hồng là hoàn hảo.
+142|Tượng rùa đã tô màu
+144|Đổ một màu cho các vảy mai và màu nhạt hơn cho khe giữa, rồi phủ bóng cho mai.
+145|Tượng rồng con đã tô màu
+147|Xanh lá với bụng nhạt là kiểu kinh điển. Hãy thử màu dạ quang trên màng cánh, rồi bật ánh đèn buổi tối.
+148|Nhìn khối thạch cao có đoán được con vật không?
+149|Đoán được phần nào. Hình dáng của khối là một gợi ý.
+150|Hình khối thạch cao
+151|Có thể là
+152|Quả trứng
+153|Chim cánh cụt, Cú mèo, Rồng con
+154|Tảng đá
+155|T. rex, Rùa
+156|Viên gạch
+157|Cún con, Heo con, Thỏ con, Mèo con, Gấu bông, Cáo, Voi
+158|Dụng cụ tô màu
+159|Dụng cụ
+160|Dùng để làm gì
+161|Phím
+163|Tô cả một phần cùng lúc, như một bên tai hoặc bàn chân
+165|Tô tự do với ba cỡ
+167|Màu chấm mềm mại với ba cỡ
+169|Ngôi sao, trái tim, bông hoa, chấm tròn, vòng tròn, mặt trăng, dấu chân và lấp lánh
+171|Tẩy lớp màu đi
+172|Màu có thể trơn, chuyển màu, đốm tròn, sọc, lấm tấm hoặc ca rô. Có năm kiểu bề mặt: mờ, bóng, kim loại, nhũ và dạ quang. Có mười bộ màu, mỗi bộ mười hai màu: Cổ điển, Hoang dã, Phấn màu, Khu rừng, Đại dương, Hoàng hôn, Kẹo ngọt, Mùa thu, Đá quý và Thiên hà.
+173|Mẹo tô màu
+174|Bắt đầu bằng “Đổ màu” cho các mảng lớn, rồi thêm chi tiết bằng cọ nhỏ.
+175|“Làm tôi bất ngờ” phối sẵn cả bộ màu chỉ với một lần chạm. Hãy lấy đó làm điểm bắt đầu và đổi những chỗ bạn thích.
+176|Bật gương để tô cả hai bên cùng lúc.
+177|Mỗi bề mặt bắt sáng một kiểu, nên hãy xoay bạn nhỏ một vòng trước khi quyết định.
+178|Muốn thấy rõ màu dạ quang, hãy chuyển sang ánh đèn buổi tối bằng nút hình cây đèn.
+179|Phím tắt
+180|Thao tác
+181|Phím mũi tên
+182|Xoay bạn nhỏ
+183|+ và -
+184|Thu phóng
+185|1 đến 5
+186|Chọn dụng cụ
+187|Dấu phẩy và dấu chấm
+188|Chuyển giữa các phần
+189|Enter
+190|Tô phần đã chọn
+191|Ctrl hoặc Cmd + Z
+193|Tôi có thể tô lại bạn nhỏ đã xong không?
+194|Có. Mở kệ, chọn bạn nhỏ và nhấn “Tô tiếp”.
+195|Tôi có thể lưu ảnh bạn nhỏ của mình không?
+196|Có. Nhấn “Chụp ảnh”, rồi nhấn “Lưu ảnh”.
+197|Sẵn sàng chơi chưa?
+198|Game thủ công 3D ấm cúng trên trình duyệt, không đếm giờ. Mở một chiếc hộp bất ngờ, đập lớp thạch cao, tìm con vật nhỏ bên trong và tự tay tô màu cho nó.
+199|Chơi Bạn Nhỏ Thạch Cao
+200|Về Bạn Nhỏ Thạch Cao
+201|Bạn Nhỏ Thạch Cao: game đào và tô màu trực tuyến miễn phí
+202|Mô phỏng, thủ công
+203|Tôi có thể thua game này không?
+204|Không. Không đếm giờ và không tính điểm. Game được làm ra để thư giãn.
+205|Các bạn nhỏ của tôi có được lưu không?
+206|Có, trong trình duyệt bạn đang chơi, trên thiết bị đó. Xóa dữ liệu trình duyệt sẽ làm mất chúng.
+207|Tượng rồng con tô dở trên bàn thủ công
+208|Tải khoảng 2 MB. Chơi được trên điện thoại và máy tính.
+209|Chạm vào hộp để mở.
+210|Chạm vào thạch cao để đập dần cho đến khi con vật lộ ra hết.
+211|Phủi bụi đi, hoặc nhấn “Thổi sạch bụi”.
+212|Tô bằng cọ, bọt biển, con dấu và họa tiết. Màu có thể bóng, ánh kim loại, óng ánh nhũ hoặc phát sáng trong bóng tối.
+213|Đặt tên cho bạn nhỏ và chụp ảnh. Sau đó bạn ấy đợi trên kệ, và bạn có thể tô lại bất cứ lúc nào.
+214|Có mười hai con vật để tìm: T. rex, cún con, heo con, thỏ con, mèo con, gấu bông, cáo, chim cánh cụt, cú mèo, voi, rùa và rồng con. Hộp nào cũng là một bất ngờ, và luôn ưu tiên những con bạn chưa tìm thấy. Bạn có thể làm dưới ánh sáng ban ngày hoặc ánh đèn.
+215|Không mất gì cả. Bạn Nhỏ Thạch Cao miễn phí, chạy trên trình duyệt và không cần tài khoản.
+216|Hướng dẫn Bạn Nhỏ Thạch Cao
+217|Combo trong Shardcrown: mọi Thệ Ước và Mảnh Vương Miện
+218|Năm combo Thệ Ước trong Shardcrown: Warhex, cách kích hoạt từng combo, và tác dụng của cả hai mươi mốt Mảnh Vương Miện.
+219|Thệ Ước và Mảnh Vương Miện
+220|Combo và cổ vật trong Shardcrown
+221|Shardcrown có <1>năm Thệ Ước</1>, đòn phối hợp của một số tướng, và <2>hai mươi mốt Mảnh Vương Miện</2>, cổ vật bạn chọn trong hành trình.
+222|Một đường sáng nối hai tướng trên bàn đấu nghĩa là Thệ Ước của họ đã sẵn sàng. Đường đỏ đứt nét nghĩa là họ đứng quá xa nhau.
+223|Cả năm Thệ Ước
+225|<1>Tướng:</1> Brannoc và Lysa. <2>Cách kích hoạt:</2> Brannoc tung chiêu khi Lysa trong phạm vi 2 ô.
+228|<1>Tướng:</1> Kael và Maelis. <2>Cách kích hoạt:</2> Maelis tung chiêu khi Ấn của Kael còn hiệu lực.
+231|<1>Tướng:</1> Vexmora và Morrow, mạnh hơn khi có Morvane. <2>Cách kích hoạt:</2> Morrow mở màn bằng một Husk; Vexmora tung chiêu khi có từ 2 Husk còn sống.
+234|<1>Tướng:</1> Isolde và Oldbark. <2>Cách kích hoạt:</2> Isolde tung chiêu khi Oldbark trong phạm vi 2 ô.
+235|Một cây ánh sáng mọc quanh Oldbark: đồng minh bên trong hồi máu và chịu ít hơn 30% sát thương trong 6 giây, kẻ địch bị trói chân và thiêu đốt.
+237|<1>Tướng:</1> Thrain và Cinderheart, mạnh hơn khi có Dagna. <2>Cách kích hoạt:</2> Thrain tung chiêu khi Cinderheart trong phạm vi 3 ô.
+238|Ba nhát búa rèn lại Cinderheart thành Titan Nung Chảy trong 8 giây: khổng lồ, có lá chắn, cú đấm nào cũng bắn lửa. Dagna thêm một lớp hộ thân.
+239|Thệ Ước nào dễ nhất?
+240|Mưa Tên Từ Trời. Brannoc và Lysa cộng lại chỉ tốn 2 vàng, nên bạn có thể có ngay từ vòng đầu. Những combo khác tốn hơn:
+242|Vàng cho các tướng cần có
+243|Khi nào được chọn Mảnh Vương Miện
+244|Bạn được chọn sau các vòng 1, 3, 5, 8, 10, 13, 15 và 18. Mỗi lần có ba mảnh, bạn giữ một, và nó có tác dụng đến hết hành trình. Bạn có thể đổi lượt chọn lấy mảnh mới một lần, giá 4 vàng. Loại mạnh nhất, Vương Miện, chỉ xuất hiện sau các trận trùm và sau vòng 18.
+246|Mảnh
+247|Tác dụng
+253|Tướng của bạn nhận +14% máu tối đa.
+268|Kẻ địch bị lạnh cóng trong 6 giây đầu: −35% tốc độ đánh.
+272|Cứ mỗi đòn đánh thứ 5 của một tướng, tia sét lan qua 3 kẻ địch, gây 70/110/160/220 sát thương phép.
+274|Trong mỗi trận, tướng đầu tiên của bạn gục ngã sẽ sống lại với 50% máu.
+278|Kẻ đánh gần chịu 28/45/65/90 sát thương phép mỗi lần đánh trúng tướng của bạn.
+280|Tướng ở hàng trước vào trận với lá chắn bằng 35% máu tối đa trong 8 giây.
+285|Tướng giá trị nhất của bạn chiến đấu với +60% máu, +50% sát thương đòn đánh và +50 Sức Mạnh Phép.
+287|Mỗi khi một kẻ địch gục, tướng của bạn nhận +10% sát thương đòn đánh và +12 Sức Mạnh Phép, và hồi 6% máu tối đa.
+289|Cứ 5 giây, ba ngôi sao giáng xuống kẻ địch ngẫu nhiên, gây 160/240/340/470 sát thương phép trong bán kính 1 ô.
+291|Đầu trận, đơn vị mạnh nhất của địch bị đóng băng 3,5 giây và tướng của bạn chịu ít hơn 25% sát thương trong 8 giây.
+292|Khi một hiệu ứng ghi bốn con số, đó là giá trị cho hồi một đến hồi bốn.
+293|Mảnh Vương Miện nào giúp Thệ Ước mạnh hơn?
+294|Lời Thề Vang Vọng. Nó giúp Thệ Ước hồi nhanh hơn 40% và gây thêm 25% sát thương.
+295|Tôi có thể nhận cùng một mảnh hai lần không?
+296|Không. Bạn không bao giờ được mời chọn mảnh mình đã có.
+297|Game auto-battler giả tưởng chơi đơn miễn phí, không cần tải về. Chiêu mộ từ 16 tướng thuộc 4 phe, đặt họ lên bàn đấu ô lục giác và chiến đấu qua 20 vòng.
+298|Chơi Shardcrown: Warhex
+299|Hướng dẫn cho người mới
+300|Cách thắng hành trình đầu tiên trong Shardcrown: Warhex. Nên mua gì trước, vàng và lãi hoạt động ra sao, tỷ lệ cửa hàng ở từng cấp và mỗi trùm làm gì.
+301|Cả 16 tướng
+302|Mọi tướng trong Shardcrown: Warhex với giá, hệ và kỹ năng, cùng phần thưởng của các phe và hệ để xây đội hình.
+303|Về Shardcrown: Warhex
+304|Hướng dẫn Shardcrown: vàng, cấp, tỷ lệ cửa hàng và trùm
+305|Hướng dẫn Shardcrown cho người mới
+306|Tóm tắt: <1>mua Brannoc và Lysa trước</1>, đặt họ cách nhau không quá hai ô, để dành đến gần 50 vàng để lấy lãi, và mua cấp khi cửa hàng không còn thứ bạn cần.
+307|Bạn bắt đầu hành trình với 8 vàng, 100 máu và đội hình hai người. Một hành trình gồm hai mươi vòng chia thành bốn hồi, hồi nào cũng kết thúc bằng một trùm.
+308|Vòng đầu tiên thuận lợi
+309|Brannoc và Lysa đều giá 1 vàng, và cùng nhau họ có một Thệ Ước, đòn phối hợp tên là Mưa Tên Từ Trời. Nó kích hoạt khi Brannoc dùng kỹ năng mà Lysa ở trong phạm vi hai ô. Đặt Brannoc phía trước vì ông chịu đòn tốt, còn Lysa phía sau vì cô bắn được từ xa đến bốn ô.
+310|Nếu cửa hàng không có họ, một tướng tuyến đầu và một tướng đánh xa phía sau vẫn là khởi đầu an toàn.
+311|Vàng hoạt động ra sao
+312|Nguồn
+313|Vàng mỗi vòng
+314|Thu nhập cơ bản
+315|Lãi
+316|+1 cho mỗi 10 vàng để dành, tối đa +5
+317|Chuỗi
+318|+1 khi thắng hoặc thua hai vòng liên tiếp, +2 khi bốn vòng, +3 khi sáu vòng
+319|Thắng trận
+320|Làm mới cửa hàng tốn 2 vàng. Vì lãi ngừng tăng ở mức 50 vàng, để dành nhiều hơn cũng không được thêm gì.
+321|Cấp và cỡ đội hình
+322|Cấp của bạn là số tướng bạn có thể ra sân. Mỗi vòng bạn nhận 2 kinh nghiệm, và 4 vàng mua thêm được 4. Cấp cao nhất là 9.
+323|Để đạt cấp
+324|Kinh nghiệm cần có
+325|Tỷ lệ cửa hàng ở từng cấp
+326|Cấp càng cao càng gặp nhiều tướng đắt tiền. Đây là tỷ lệ cho mỗi chỗ trong cửa hàng.
+327|Cấp
+328|1 vàng
+329|2 vàng
+330|3 vàng
+331|4 vàng
+332|5 vàng
+333|Bốn trùm
+334|Vòng
+336|Cần để ý điều gì
+338|Giậm đất ở nơi tướng của bạn đứng sát nhau nhất: 150 sát thương và choáng 0,9 giây. Dưới nửa máu, hắn đánh và giậm nhanh hơn.
+345|Trùm đánh dấu các ô chúng sắp tấn công, nên dàn đội hình ra có ích nhất khi gặp Grokka, kẻ nhắm vào nơi tướng của bạn đứng sát nhau nhất.
+346|Thua một vòng thì sao
+347|Bạn mất máu: 2, cộng 2 cho mỗi kẻ địch còn đứng (tối đa tám), cộng 1 cho mỗi hai vòng bạn đã qua, và thêm 5 nếu là trận trùm. Một trận xấu không kết thúc một hành trình khỏe mạnh. Trận nào kéo dài quá 30 giây sẽ nguy hiểm hơn cho cả hai bên.
+348|Thử Thách Vương Miện
+349|Đánh bại Vua Hư Vô sẽ mở khóa các phiên bản khó hơn của hành trình, từng cái một. Các luật cộng dồn, nên mỗi thử thách mang theo cả những thử thách trước nó.
+350|Thử thách
+351|Luật
+352|I. Mùa Đông Khắc Nghiệt
+354|II. Nanh Sắc Hơn
+356|III. Cận Vệ Hoàng Gia
+358|IV. Vết Thương Cũ
+360|V. Lời Thề Cuối Cùng
+362|Một hành trình dài bao lâu?
+363|Hai mươi vòng chia thành bốn hồi, mỗi hồi năm vòng. Hành trình được lưu trong trình duyệt, nên bạn có thể dừng và chơi tiếp sau.
+364|Nên để dành hay tiêu vàng?
+365|Hãy để dành đến gần 50 vàng khi đang thắng, vì mỗi vòng bạn được thêm 5. Hãy tiêu khi bạn đang mất máu.
+366|Nên mua gì trước?
+367|Brannoc và Lysa. Mỗi người giá 1 vàng và họ có thể dùng Thệ Ước cùng nhau.
+368|Tướng Shardcrown: cả 16 tướng với giá, hệ và kỹ năng
+369|Cả 16 tướng Shardcrown
+370|Shardcrown: Warhex có <1>mười sáu tướng</1> thuộc bốn phe: Dawnmarch, Umbral, Elderglade và Runeholt. Mỗi tướng giá từ 1 đến 5 vàng và thuộc một hoặc hai trong sáu hệ.
+371|Ba bản sao của một tướng hợp thành phiên bản hai sao, và ba phiên bản đó hợp thành ba sao. Khi kỹ năng ghi ba con số, đó là giá trị cho một, hai và ba sao.
+373|<1>Hai tướng:</1> Đồng minh kề bên tướng Dawnmarch nhận +20 Giáp và Kháng Phép. <2>Bốn tướng:</2> +45 Giáp và Kháng Phép; tướng Dawnmarch nhận +15% tốc độ đánh.
+374|Tamsin Hale, Vệ Binh Giáo Dawnmarch
+376|1 vàng, Tiên Phong. Đỡ đòn tuyến đầu.
+377|<1>Giữ Vững Hàng Ngũ:</1> Nhận lá chắn 250/375/600 trong 4 giây và khiêu khích kẻ địch trong phạm vi 2 ô trong 2,5 giây.
+378|Kael Duskryn, Du Hiệp Lang Thang
+380|2 vàng, Du Hiệp. Xạ thủ.
+381|<1>Dấu Ấn Thợ Săn:</1> Phát bắn xuyên giáp vào kẻ địch giá trị nhất, gây 220/330/520 sát thương vật lý; đánh dấu nó trong 6 giây khiến nó chịu thêm +20/25/30% sát thương.
+382|Ser Isolde Dawnbrand, Hiệp Sĩ Thánh Quang
+384|3 vàng, Tiên Phong và Thần Bí. Hồi máu tuyến đầu.
+385|<1>Đất Thánh:</1> Thánh hóa vùng bán kính 2 ô trong 4 giây: đồng minh hồi 40/62/105 máu mỗi giây, kẻ địch chịu 44/66/115 sát thương phép mỗi giây.
+386|Maelis the Grey, Đại Pháp Sư Áo Xám
+388|4 vàng, Bí Thuật Sư. Pháp sư.
+389|<1>Loạt Đạn Bí Thuật:</1> 6 quả đạn bí thuật chia đều cho kẻ địch trong phạm vi 2 ô quanh mục tiêu hiện tại, mỗi quả gây 115/172/460 sát thương phép.
+391|<1>Hai tướng:</1> Tướng Umbral hồi máu bằng 15% sát thương gây ra. <2>Bốn tướng:</2> Hồi máu 30%; mỗi kẻ địch chết sẽ đứng dậy thành Husk đồng minh (tối đa 3).
+392|Morrow, Tu Sĩ Nghĩa Địa
+394|1 vàng, Thần Bí. Triệu hồi.
+395|<1>Gọi Husk Dậy:</1> Gọi một Husk có 400/600/950 máu cạnh kẻ địch gần nhất và hồi 120/180/280 máu cho đồng minh bị thương nặng nhất.
+396|Grokka Bloodsworn, Cuồng Chiến Binh Orc
+398|2 vàng, Cuồng Chiến. Đấu sĩ.
+399|<1>Cuồng Huyết:</1> Trong 5 giây nhận +60/80/120% tốc độ đánh, đòn đánh chém lan mọi kẻ địch kề bên mục tiêu với 50% sát thương.
+400|Vexmora, Thuật Sĩ Bóng Tối
+402|3 vàng, Bí Thuật Sư. Pháp sư.
+403|<1>Hút Hồn:</1> Niệm chú 2 giây lên mục tiêu, gây 520/780/1300 sát thương phép và hồi máu bằng 50% số đó. Mục tiêu chết vì bị hút hồn sẽ đứng dậy thành Husk đồng minh.
+404|Ser Morvane, Hiệp Sĩ Bóng Tối
+406|4 vàng, Cuồng Chiến và Bóng Ma. Đấu sĩ.
+407|<1>Cú Xung Phong Bội Thề:</1> Lao xuyên qua kẻ địch xa nhất trong phạm vi 4 ô, gây 350/525/1300 sát thương vật lý lên mọi kẻ địch trên đường; nhận lá chắn bằng 40% sát thương gây ra.
+409|<1>Hai tướng:</1> Tướng Elderglade đứng yên 2 giây sẽ hồi 2% máu tối đa mỗi giây. <2>Bốn tướng:</2> 4% mỗi giây, thêm +20% tốc độ đánh khi đứng yên bám rễ.
+410|Lysa Thornwhisper, Cung Thủ Tiên Rừng
+412|1 vàng, Du Hiệp. Xạ thủ.
+413|<1>Loạt Tên Gai:</1> Bắn một mũi tên vào mỗi kẻ địch trong 3 kẻ gần nhất, gây 140/210/330 sát thương vật lý.
+414|Oldbark, Thụ Nhân Hộ Vệ
+416|2 vàng, Tiên Phong. Đỡ đòn tuyến đầu.
+417|<1>Rễ Quấn:</1> Trói chân kẻ địch trong phạm vi 2 ô trong 1,5/2/2,5 giây và tự hồi 250/375/600 máu trong 3 giây.
+418|Ilyra Moonshade, Kẻ Rình Rập Rừng Thưa
+420|3 vàng, Du Hiệp và Bóng Ma. Sát thủ.
+421|<1>Cú Vồ Ánh Trăng:</1> Dịch chuyển đến cạnh kẻ địch thấp máu nhất trong phạm vi 4 ô và tung đòn bằng 275/300/375% sát thương đòn đánh; nếu hạ gục, được vồ tiếp ngay.
+422|Mossfang, Cổ Long
+424|5 vàng, Bí Thuật Sư. Pháp sư huyền thoại.
+425|<1>Cuồng Phong Bào Tử:</1> Luồng hình nón 3 ô gây 550/850/4000 sát thương phép, trói chân 1,5 giây và hồi 200/300/1500 máu cho đồng minh trong vùng. Nội tại: một lần khi dưới 30% máu, bất tử 2 giây và hồi 30% máu.
+427|<1>Hai tướng:</1> Lần đầu xuống dưới 50% máu: lá chắn cổ ngữ bằng 25% máu tối đa trong 4 giây. <2>Bốn tướng:</2> Lá chắn 45%; khi hết sẽ phát nổ gây 150 sát thương phép lên kẻ địch kề bên.
+428|Brannoc Stoutaxe, Chiến Binh Rìu Người Lùn
+430|<1>Nhát Chém Địa Chấn:</1> Nện xuống đất, gây 150/225/360 sát thương vật lý lên kẻ địch kề bên và nhận +30 Giáp trong 4 giây.
+431|Dagna Emberbraid, Thợ Rèn Cổ Ngữ
+433|2 vàng, Thần Bí. Hỗ trợ.
+434|<1>Cổ Ngữ Hộ Thân:</1> Tạo lá chắn 220/330/520 trong 4 giây cho 2 đồng minh thấp máu nhất; khi hết, mỗi lá chắn phát nổ gây 100/150/240 sát thương phép lên kẻ địch kề bên.
+435|Cinderheart, Golem Lửa
+437|4 vàng, Tiên Phong. Đỡ đòn tuyến đầu.
+438|<1>Lõi Dung Nham:</1> Phun trào gây 250/400/1000 sát thương phép trong phạm vi 2 ô, thiêu đốt 30/45/120 mỗi giây trong 4 giây và chịu ít hơn 25% sát thương trong 4 giây.
+439|Thrain Deepforge, Vua Đe
+441|5 vàng, Tiên Phong và Cuồng Chiến. Đấu sĩ huyền thoại.
+442|<1>Phán Quyết Vực Sâu:</1> Nhảy đến ô trúng nhiều kẻ địch nhất và nện xuống, gây 420/650/4000 sát thương vật lý trong bán kính 1 ô, làm choáng 1,75/2/4 giây.
+443|Phần thưởng của hệ
+444|Các tướng khác nhau cùng một hệ được tính vào phần thưởng của hệ đó. Hai bản sao của cùng một tướng chỉ tính một lần.
+445|Hệ
+446|Số tướng cần có
+447|Phần thưởng
+449|Tiên Phong nhận +25 Giáp và Kháng Phép; +55 Giáp và Kháng Phép; +100 Giáp và Kháng Phép
+451|Mỗi đòn đánh cho +6% tốc độ đánh (cộng dồn 8 lần); +12% mỗi đòn đánh
+453|Mọi đồng minh +15 Sức Mạnh Phép, Bí Thuật Sư +30; Mọi đồng minh +30 Sức Mạnh Phép, Bí Thuật Sư +60
+455|Dưới 50% máu: +40% tốc độ đánh và hồi máu bằng 10% sát thương; +80% tốc độ đánh và hồi máu 20%
+457|Mọi đồng minh +15 Kháng Phép và +2 năng lượng mỗi giây; +30 Kháng Phép và +4 năng lượng mỗi giây
+459|Đầu trận, Bóng Ma nhảy ra hàng sau của địch và nhận +30% tỷ lệ chí mạng trong 4 giây
+460|Tướng nào rẻ nhất?
+461|Tamsin Hale, Brannoc Stoutaxe, Lysa Thornwhisper và Morrow, mỗi người giá 1 vàng.
+462|Tướng nào đắt nhất?
+463|Mossfang và Thrain Deepforge giá 5 vàng. Họ hiếm khi xuất hiện trong cửa hàng trước cấp 8.
+464|Tôi có thể chiêu mộ Vua Hư Vô không?
+465|Không. Hắn là trùm cuối và không bao giờ được bán trong cửa hàng.
+466|Shardcrown: Warhex, game auto-battler ô lục giác miễn phí
+467|Chiến thuật, auto-battler
+468|Đây có phải game auto chess không?
+469|Cùng một họ game: bạn chọn và xếp đội hình, còn trận đấu diễn ra tự động. Bạn chơi một mình với máy, không đấu với người khác.
+470|Tôi có thể dừng và chơi tiếp sau không?
+471|Có. Hành trình được lưu trong trình duyệt bạn đang chơi, trên thiết bị đó.
+472|Có phím tắt không?
+473|Phím cách bắt đầu trận, D làm mới cửa hàng, F mua kinh nghiệm, E bán tướng dưới con trỏ và S đổi tốc độ.
+474|Các tướng của Shardcrown tập hợp quanh Vua Hư Vô
+475|Tải khoảng 20 MB, nên dùng Wi-Fi là tốt nhất. Chơi được trên điện thoại và máy tính.
+476|Mua tướng từ cửa hàng và kéo họ vào nửa bàn đấu của bạn.
+477|Nhấn Đánh. Trận đấu tự diễn ra.
+478|Ba bản sao của một tướng hợp thành một tướng mạnh hơn.
+479|Ra sân từ hai tướng cùng phe hoặc cùng hệ để mở khóa phần thưởng tộc hệ.
+480|Sau một số vòng và sau mỗi trùm, hãy chọn một trong ba Mảnh Vương Miện, cổ vật thay đổi phần còn lại của hành trình.
+481|Một hành trình gồm bốn hồi, mỗi hồi năm vòng, và hồi nào cũng kết thúc bằng một trùm: Grokka Kẻ Nuốt Mảnh, Rừng Mục, Lò Rèn Thoát Xích và Vua Hư Vô. Có mười sáu tướng thuộc bốn phe. Một số tướng đã thề nguyện với nhau, và có năm Thệ Ước như thế, mỗi Thệ Ước có một đòn phối hợp riêng.
+482|Không mất gì cả. Shardcrown: Warhex miễn phí, chạy trên trình duyệt và không cần tài khoản.
+483|Hướng dẫn Shardcrown: Warhex
+484|Tên con vật bằng tiếng Anh cho bé: 31 hình và game miễn phí
+485|31 con vật bằng tiếng Anh có hình, tiếng kêu, câu đơn giản và câu đố. Nghe từng tên trong game 3D miễn phí cho bé, không quảng cáo.
+486|Tên và tiếng kêu của các con vật
+487|Con vật bằng tiếng Anh cho bé: tiếng kêu, hình ảnh và game 3D miễn phí
+488|Tên và tiếng kêu của các con vật bằng tiếng Anh
+489|Cô bò trắng có sừng nhỏ và một mảng sẫm quanh mắt. Chạm vào chuông, bò kêu và gật đầu theo tiếng chuông.
+490|Tròn trịa, hồng hào và vui vẻ. Heo kêu ụt ịt, xoay ba vòng rồi kết thúc bằng một cơn mưa trái tim.
+491|Bộ lông trắng bông xù và khuôn mặt đen. Chú cừu này mê nhảy, và bạn có thể cùng bé đếm số lần nhảy.
+492|Chú gà con màu vàng có mỏ cam. Chú vỗ đôi cánh nhỏ nhanh hết sức.
+493|Chú vịt lên dây cót. Vặn chìa khóa là vịt lạch bạch và kêu cạp cạp. Sau đó cho vịt tắm và xem bong bóng nổi lên.
+494|Chú mèo cam có sọc trên đầu. Mèo lăn tròn một vòng rồi kêu meo. Trong tiệm còn có mèo xám và mèo đen.
+495|Chú chó gỗ có dây kéo, tai cụp và bốn bánh xe. Chó sủa, chạy vụt đi rồi quay lại với bạn.
+496|Thỏ trắng đeo nơ xanh, tai dài thật dài. Thỏ nhảy ba lần liền. Hãy tìm các bạn thỏ nâu, xanh lá và tím nữa.
+497|Chú chuột xám tai tròn to, đeo nơ đỏ. Nhanh như chớp, chuột chạy qua chạy lại và kêu chít chít.
+498|Chú ốc sên có dây kéo, mang vỏ hồng. Ốc sên thật thì chậm, nhưng chú này có bánh xe nên đua được.
+499|Thú bông cao nhất tiệm, màu vàng đốm cam. Nhờ thật lịch sự, hươu sẽ cúi chiếc cổ dài chào thật sâu.
+500|Chú voi xanh có đôi tai hồng to. Voi giơ vòi lên và thổi ra một đám bong bóng.
+501|Sư tử vàng với bờm cam bông xù. Trông thật hiền cho đến khi mở miệng: gràoooo!
+502|Màu cam, sọc đen, bụng trắng. Giống sư tử, hổ gầm rất to. Hãy thử gầm lại xem.
+503|Chú khỉ nâu không chịu ngồi yên. Khỉ lộn hai vòng liền một lúc.
+504|Tai đen, tay đen và quầng đen quanh mắt. Gấu trúc lộn một vòng thật cẩn thận.
+505|Chú gấu bông kinh điển, nâu mềm mại, đeo nơ đỏ. Gấu biết hát, lộn nhào và chơi ú òa sau đôi tay. Gấu hồng và gấu nâu sẫm cũng làm được như thế.
+506|Gấu Bắc Cực trắng quàng khăn xanh. Gấu chơi ú òa và lộn một vòng.
+507|Koala xám có đôi tai to bông xù và mũi đen. Chúc ngủ ngon là koala thiếp đi.
+508|Món đồ chơi buồn ngủ nhất trên kệ. Tài lẻ của con lười là chợp mắt, nên rất hợp làm món cuối cùng trước giờ ngủ.
+509|Capybara ngồi điềm tĩnh với quả cam trên đầu, tung cam lên thật cao rồi đón lấy.
+510|Hồng rực, chân rất dài và cổ dài. Hồng hạc vỗ cánh.
+511|Chú vẹt đỏ có cánh xanh vàng và mỏ cong. Chạm vào cánh để xem vẹt vỗ cánh.
+512|Cú nâu mắt to tròn. Cú xoay được đầu trọn một vòng. (Cú thật xoay đầu được rất xa, nhưng không đủ một vòng tròn.)
+513|Cá voi xanh bụng trắng. Cá voi quẫy đuôi và phun nước lên thật cao.
+514|Chú bạch tuộc biết thể hiện cảm xúc. Lộn ngược ra: vui thành buồn, và màu đổi từ xanh sang đỏ. Lộn lại để bạch tuộc vui lên.
+515|Rùa xanh có mai cứng. Chạm vào là rùa rụt đầu và chân vào trong, đợi một lát rồi ló ra.
+516|Ếch xanh có mắt trên đỉnh đầu. Ếch hát, kêu ộp ộp và nhảy ba lần.
+517|Chim cánh cụt xanh quàng khăn cam, lạch bạch bước từ chân này sang chân kia.
+518|Chú khủng long xanh thân thiện, có gai nhỏ và tiếng gầm to. Trong tiệm còn có một chú màu tím.
+519|Kỳ lân trắng có chiếc sừng vàng. Kỳ lân xoay tròn, nhảy và để lại quanh mình một dải cầu vồng lấp lánh.
+520|Tên và tiếng kêu của các con vật cho bé
+521|Cập nhật <1>25 tháng 12, 2026</1>
+522|Hãy làm quen với <1>31 con vật đồ chơi</1> của <2>Tiny Wonder Toy Shop</2>. Mỗi con có tên tiếng Anh, các câu tiệm nói kèm nghĩa, và trò mà nó làm khi bé cầm lên. Hầu hết thú bông còn biết hát và chơi ú òa.
+523|Muốn bé chạm vào cả 31 con vật trong 3D và nghe tên tiếng Anh của chúng? Hãy chơi <1>Tiny Wonder Toy Shop</1> miễn phí trên trình duyệt. Không quảng cáo, không cần tải về.
+524|Các con vật kêu thế nào?
+525|Con vật
+526|Trong tiếng Anh kêu
+527|Trong tiếng Việt kêu
+528|ùm bò
+529|ụt ịt
+530|be be
+531|cạp cạp
+532|meo meo
+533|gâu gâu
+534|ộp ộp
+535|chít chít
+536|grào
+537|Tiếng kêu của con vật ở mỗi ngôn ngữ một khác. Hãy so sánh tiếng Anh với tiếng Việt: các bé thấy buồn cười, và nhờ thế nhớ từ hơn.
+538|Con vật ở nông trại
+539|Bò đồ chơi màu trắng có một mảng tai sẫm
+540|Đây là một con bò trắng. Bò kêu ùm bò.
+541|Heo đồ chơi màu hồng đang ngồi
+542|Đây là một con heo hồng. Heo kêu ụt ịt.
+543|Cừu đồ chơi trắng bông xù, mặt đen
+544|Đây là một con cừu trắng. Cừu kêu be be.
+545|Gà con đồ chơi màu vàng
+546|Đây là một chú gà con màu vàng. Gà con là một chú chim bé.
+547|Vịt đồ chơi màu vàng lên dây cót
+548|Đây là một con vịt vàng. Vịt kêu cạp cạp.
+549|Thú cưng và con vật nhỏ
+550|Mèo đồ chơi màu cam có sọc
+551|Đây là một con mèo cam. Mèo kêu meo meo.
+552|Chó gỗ đồ chơi có bánh xe và dây kéo
+553|Đây là một con chó nâu. Chó sủa gâu gâu.
+554|Thỏ đồ chơi màu trắng đeo nơ xanh
+555|Đây là một con thỏ trắng. Thỏ có đôi tai dài.
+556|Chuột đồ chơi màu xám đeo nơ đỏ
+557|Đây là một con chuột xám. Chuột rất nhỏ.
+558|Ốc sên đồ chơi có dây kéo và vỏ hồng
+559|Đây là một con ốc sên hồng. Ốc sên rất chậm.
+560|Chạm vào bất kỳ con vật nào trong số này ở <1>Tiny Wonder Toy Shop</1> để nghe tên và câu tiếng Anh của nó.
+561|Động vật hoang dã
+562|Hươu cao cổ đồ chơi màu vàng đốm cam
+563|Đây là một con hươu cao cổ cao màu vàng. Hươu cao cổ có cái cổ dài.
+564|Voi đồ chơi màu xanh có tai hồng
+565|Đây là một con voi xanh. Voi có đôi tai to.
+566|Sư tử đồ chơi màu vàng có bờm cam
+567|Đây là một con sư tử vàng. Sư tử biết gầm.
+568|Hổ đồ chơi màu cam có sọc đen
+569|Đây là một con hổ cam. Hổ có sọc vằn.
+570|Khỉ đồ chơi màu nâu
+571|Đây là một con khỉ nâu. Khỉ biết trèo cây.
+572|Gấu trúc đồ chơi đen trắng
+573|Đây là một con gấu trúc đen trắng. Gấu trúc ăn tre.
+574|Gấu bông màu nâu đeo nơ đỏ
+575|Đây là một con gấu nâu. Gấu mềm mại và ấm áp.
+576|Gấu Bắc Cực đồ chơi màu trắng quàng khăn xanh
+577|Đây là một con gấu Bắc Cực trắng. Gấu Bắc Cực thích tuyết.
+578|Koala đồ chơi màu xám có mũi đen to
+579|Đây là một con koala xám. Koala ngủ trên cây.
+580|Con lười đồ chơi màu nâu nhạt
+581|Đây là một con lười buồn ngủ. Con lười rất chậm.
+582|Capybara đồ chơi màu nâu có quả cam trên đầu
+583|Đây là một con capybara nâu. Nó có quả cam trên đầu!
+584|Hồng hạc đồ chơi màu hồng chân dài
+585|Đây là một con hồng hạc màu hồng. Hồng hạc có đôi chân dài.
+586|Vẹt đồ chơi màu đỏ có cánh xanh vàng
+587|Đây là một con vẹt đỏ. Vẹt biết bay.
+588|Cú đồ chơi màu nâu có mắt vàng
+589|Đây là một con cú nâu. Cú có đôi mắt to.
+590|Con vật dưới nước và ven bờ
+591|Cá voi đồ chơi màu xanh có bụng trắng
+592|Đây là một con cá voi xanh. Cá voi sống ở biển.
+593|Bạch tuộc đồ chơi màu xanh
+594|Đây là một con bạch tuộc xanh. Bạch tuộc có tám cánh tay.
+595|Rùa đồ chơi màu xanh lá
+596|Đây là một con rùa xanh lá. Rùa có cái mai cứng.
+597|Ếch đồ chơi màu xanh lá
+598|Đây là một con ếch xanh lá. Ếch biết nhảy.
+599|Chim cánh cụt đồ chơi màu xanh đậm quàng khăn cam
+600|Đây là một con chim cánh cụt xanh. Chim cánh cụt biết bơi.
+601|Khủng long và kỳ lân
+602|Khủng long đồ chơi màu xanh lá
+603|Đây là một con khủng long xanh lá. Khủng long sống cách đây rất lâu.
+604|Kỳ lân đồ chơi màu trắng có sừng vàng
+605|Đây là một con kỳ lân trắng. Kỳ lân có một chiếc sừng.
+606|Câu đố về con vật
+607|Cô Cú dùng những câu này trong trò đoán của mình. Hãy thử cả vào bữa tối nhé.
+608|Câu đố
+609|Đáp án
+610|Nên học tên con vật nào trước?
+611|Hãy bắt đầu với những con có tiếng kêu dễ, như cow (bò), cat (mèo), dog (chó), duck (vịt) và sheep (cừu). Như thế bé có cái để nói ngay cả khi chưa đọc được tên.
+612|Đồ chơi có phát ra tiếng kêu thật của con vật không?
+613|Chúng phát ra những âm thanh đồ chơi vui nhộn, còn giọng nói đọc tên con vật và một câu ngắn bằng tiếng Anh.
+614|Hãy gặp 31 con vật này ở <1>Tiny Wonder Toy Shop</1> và nghe tên tiếng Anh của chúng. Đây là tiệm đồ chơi 3D miễn phí cho các bé, không quảng cáo, không cần tải về và không cần đăng nhập.
+615|Chơi Tiny Wonder Toy Shop
+616|Hướng dẫn cho cha mẹ
+617|Trẻ mầm non học được gì ở Tiny Wonder Toy Shop: từ tiếng Anh theo chủ đề, năm trò chơi của Cô Cú và ý tưởng chơi cùng nhau.
+618|Tên đồ chơi có hình
+619|105 tên đồ chơi bằng tiếng Anh, mỗi từ có hình và một câu đơn giản: con vật, xe cộ, âm nhạc, đồ xếp hình và đồ ăn đồ chơi. Game miễn phí để nghe từng từ.
+620|Tên các phương tiện
+621|Ô tô, xe tải, tàu hỏa, thuyền và máy bay với tên tiếng Anh, hình ảnh, âm thanh và mô tả ngắn về từng chiếc xe đồ chơi.
+622|Đồ chơi kinh điển và đồ ăn đồ chơi
+623|Khối gỗ, hộp nhạc, con quay, búp bê, trò đóng vai và đồ ăn đồ chơi: đồ chơi kinh điển có hình và những điều trẻ học được từ chúng.
+624|Về Tiny Wonder Toy Shop
+625|Đồ chơi kinh điển bằng tiếng Anh: 49 hình và game miễn phí
+626|Khối gỗ, hộp nhạc, búp bê và đồ ăn: 49 tên tiếng Anh có hình và nghĩa. Nghe từng tên trong game 3D miễn phí cho bé, không quảng cáo.
+627|Đồ chơi kinh điển và đồ ăn bằng tiếng Anh, có hình và game 3D miễn phí
+628|Tên tiếng Anh của đồ chơi kinh điển và đồ ăn đồ chơi
+629|Chiếc trống đỏ có hai dùi. Chạm vào để gõ nhịp của riêng bạn, hoặc để trống chơi cho bạn nghe.
+36|Câu chuyện

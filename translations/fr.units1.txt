@@ -1,0 +1,374 @@
+0|À propos de Merryshelf~: jeux et guides gratuits en ligne
+1|Merryshelf est une petite collection de jeux gratuits dans le navigateur, avec des guides pour chacun. Sans compte et sans rien installer.
+2|À propos
+3|À propos de Merryshelf
+4|Menu principal
+5|Jeux
+6|Guides
+7|Langue~: Français
+8|Merryshelf est une petite collection de jeux gratuits qui se jouent dans le navigateur. Rien à installer, aucun compte à créer.
+9|Il y a six jeux sur l’étagère aujourd’hui~: <1>Bus Baleine</1>, un jeu de vol pour les enfants~; <2>Le village de la petite lumière</2>, un village de Noël enneigé à explorer~; <3>Copains de plâtre</3>, un jeu créatif tout doux~; <4>Shardcrown: Warhex</4>, un auto-battler fantastique~; <5>Tiny Wonder Toy Shop</5>, un magasin de jouets où les tout-petits apprennent l’anglais~; et <6>Le serpent de l’île</6>, une version tranquille du grand classique.
+10|Ce qui t’attend
+11|<1>Rien sur ton chemin.</1> Appuie sur Jouer et le jeu s’ouvre, sans inscription.
+12|<1>Ta progression reste chez toi.</1> Les parties sauvegardées sont gardées dans ton navigateur, pas sur nos serveurs.
+13|<1>Attention aux enfants.</1> Bus Baleine et Tiny Wonder Toy Shop n’ont ni publicité, ni chat, ni compte.
+14|Comment nous écrivons nos guides
+15|Les chiffres de nos guides, comme les chances de la boutique, les compétences des héros et les points, viennent des règles mêmes des jeux. Quand un jeu change, nous mettons son guide à jour.
+16|Contact
+17|Un problème, ou une idée de jeu~? Écris à <1>hello@merryshelf.com</1>.
+18|Pied de page
+19|Tous les jeux
+20|Confidentialité
+21|La Petite Lumière~: un film de Noël dessiné en direct
+22|Un film d’animation de Noël gratuit de 75 secondes. Une étoile filante illumine un village enneigé, dessiné en direct dans ton navigateur au rythme de la musique.
+24|Un village enneigé la nuit autour d’un grand sapin de Noël illuminé, une étoile brillante au sommet
+27|Position dans le film
+28|Couper le son
+29|Plein écran
+30|Ce film est dessiné par JavaScript. Active-le dans ton navigateur pour le regarder.
+31|Un film de Noël de 75 secondes, dessiné en direct dans ton navigateur. Mets le son.
+33|Il y a un flash lumineux, à 36 secondes.
+34|Maintenant, entre dedans
+35|Vole toi-même dans ce village et regarde tout ce qui s’y trouve.
+36|L’histoire
+37|Durant la plus longue nuit de l’année, une étoile tombe dans une forêt enneigée. Elle dérive jusqu’à un village plongé dans le noir et allume les lampes, une par une.
+38|Comment il est fait
+39|Le film est fait de code. Il n’y a pas de vidéo sur cette page~: ton téléphone ou ton ordinateur dessine lui-même chaque sapin, chaque lampe et chaque flocon, au rythme de la musique.
+40|La musique
+41|Nouveaux arrangements de «~Carol of the Bells~» de Mykola Leontovytch, «~We Wish You a Merry Christmas~» et «~Douce Nuit~» de Franz Xaver Gruber. <1>Tous les crédits</1>
+42|Si l’image est un peu floue
+43|Sur un appareil plus lent, la page dessine une image plus douce pour suivre la musique. Fermer d’autres onglets et applis peut aider.
+44|De quoi jouer ensuite
+49|Le serpent de l’île~: jeu de snake 3D gratuit et tranquille
+50|Le classique jeu du serpent sur une île 3D ensoleillée, en version tranquille~: le serpent s’écarte tout seul des murs.
+51|Arcade
+52|Navigateur web
+53|Mon record est-il sauvegardé~?
+54|Il reste jusqu’à ce que tu fermes ou recharges la page.
+55|Est-ce un bon jeu pour débuter~?
+56|Oui. Tu peux jouer doucement et laisser le serpent esquiver tout seul.
+57|Un long serpent rayé avec un chapeau de fête poursuit des cerises au bord d’une plage
+58|Jouer
+59|Se charge en un instant, moins de 1 Mo. Fonctionne sur téléphone et ordinateur.
+61|Sur téléphone, touche le côté gauche ou droit de l’écran pour tourner, ou balaie du doigt.
+62|Sur ordinateur, utilise les flèches ou les touches W, A, S et D.
+63|Mange des fruits et des friandises pour marquer des points et grandir. Les plus gros rapportent plus.
+64|Le serpent accélère à mesure que ton score monte.
+65|À propos du jeu
+66|Si tu vas heurter la clôture ou ta propre queue, le serpent esquive pour toi. La partie ne s’arrête que lorsqu’il ne peut plus tourner nulle part~: le défi, c’est de tenir le plus longtemps possible avant que l’île soit pleine de serpent.
+67|Questions
+68|Combien ça coûte
+69|Rien. Le serpent de l’île est gratuit, fonctionne dans le navigateur et ne demande pas de compte.
+70|Les points de chaque friandise
+71|Friandise
+72|Points
+73|Pomme
+74|Orange
+75|Banane
+76|Cerises
+77|Donut
+78|Ananas
+79|Cupcake
+80|Pastèque
+81|Le serpent s’allonge du même nombre de cases.
+82|À quelle vitesse va-t-il~?
+83|L’île fait 40 cases sur 40. Le serpent démarre à environ trois cases par seconde et accélère un peu tous les six points. Il atteint sa vitesse maximale, environ six cases par seconde, à 102 points.
+84|Autres jeux
+85|Le village de la petite lumière~: jeu de Noël 3D gratuit
+86|Un jeu de Noël 3D gratuit. Tu es la petite lumière d’un village sombre et enneigé. Vole où tu veux, réveille les lampes et les maisons, et regarde tout de près.
+87|Exploration, simulation
+88|Peut-on perdre~?
+89|Non. Pas de chrono, pas de score et rien à fuir.
+90|Mon village est-il sauvegardé~?
+91|Oui, dans le navigateur où tu joues, sur cet appareil. Tu peux éteindre toutes les lumières et recommencer depuis la liste.
+92|Est-ce le village du film~?
+93|Oui. C’est le village de La Petite Lumière, notre film de Noël. Tu peux jouer sans l’avoir vu.
+94|Une rue de village éclairée par des réverbères, la nuit sous la neige, menant à un grand sapin de Noël illuminé avec une étoile au sommet
+95|Se charge en un instant, environ 1 Mo. Fonctionne sur téléphone et ordinateur. Avec du son.
+96|Sur téléphone, pousse le joystick pour voler et fais glisser ailleurs pour regarder autour. Sur ordinateur, utilise W, A, S et D, et fais glisser avec la souris.
+97|Approche-toi d’une lampe, d’une maison ou du train pour les réveiller.
+98|Touche n’importe quoi pour t’en approcher~: une maison, le bonhomme de neige, un villageois, la tour de l’horloge, la lune. Fais glisser pour tourner, pince ou fais défiler pour zoomer.
+99|Entre dans une maison et touche les objets de la pièce pour les voir de près.
+100|Réveille 24 lumières, puis vole jusqu’au grand sapin de la place.
+101|Le village compte dix maisons, et chacune a sa propre pièce, de la boulangerie au bureau de l’astronome. Une toute petite étoile est cachée dans chaque pièce, et trouver les dix change ta lumière. Il y a 32 choses à réveiller, un train qui fait le tour du village, un étang gelé, et un monde de l’autre côté du verre, car tout le village se trouve dans une boule à neige. Le bouton aux quatre carrés ouvre la liste de tout ce qu’il y a, pour aller droit à ce que tu veux voir.
+102|Rien. Le village de la petite lumière est gratuit, fonctionne dans le navigateur et ne demande pas de compte.
+103|Regarder le film
+104|<1>La Petite Lumière</1> est un film de Noël de 75 secondes qui se passe dans le même village. Lui aussi est dessiné en direct dans ton navigateur.
+105|Copains de plâtre~: les 12 animaux et des idées de peinture
+106|Découvre les douze animaux de Copains de plâtre, quelle forme de plâtre cache quel animal, et une idée de peinture pour chacun.
+107|Les 12 animaux et des conseils de peinture
+108|Les 12 copains de plâtre et comment les peindre
+109|Mis à jour le <1>25 décembre 2026</1>
+110|Copains de plâtre cache <1>douze animaux</1>~: T. rex, chiot, petit cochon, lapin, chaton, ourson, renard, manchot, hibou, éléphant, tortue et bébé dragon. Les nouvelles boîtes t’apportent d’abord ceux que tu n’as pas encore trouvés~: si tu ouvres chaque boîte jusqu’au bout, tu rencontreras les douze en douze boîtes.
+111|Les douze copains, avec une idée de peinture pour chacun
+112|Figurine de T. rex peinte
+114|Des rayures le long du dos lui donnent l’air féroce. Essaie les couleurs Forêt.
+115|Figurine de chiot peinte
+117|Peins une oreille ou le tour d’un œil plus foncé que le reste. La médaille est jolie en métallisé.
+118|Figurine de petit cochon peinte
+120|Un rose doux partout, puis un rose plus clair sur les joues. En brillant, on dirait une tirelire.
+121|Figurine de lapin peinte
+123|Brun clair avec des pattes blanches, ou tout en pastel. Remplis l’intérieur des oreilles en rose.
+124|Figurine de chaton peinte
+126|Des rayures sur le dos et la queue, du blanc sur la poitrine. Donne au grelot une finition métallisée.
+127|Figurine d’ourson peinte
+129|Un brun chaud avec un museau plus clair. Tamponnée à l’éponge, la fourrure a l’air toute douce.
+130|Figurine de renard peinte
+132|Orange, avec des chaussettes foncées et le bout de la queue blanc. La palette Animaux a le bon orange.
+133|Figurine de manchot peinte
+135|Un bleu foncé au lieu du noir est plus doux. Fais des rayures à l’écharpe.
+136|Figurine de hibou peinte
+138|Des mouchetis sur la poitrine font penser à des plumes.
+139|Figurine d’éléphant peinte
+141|Gris-bleu avec l’intérieur des oreilles rose. Des joues roses pour finir en beauté.
+142|Figurine de tortue peinte
+144|Remplis les plaques de la carapace d’une couleur et les espaces d’une teinte plus claire, puis rends la carapace brillante.
+145|Figurine de bébé dragon peinte
+147|Vert avec le ventre pâle, c’est le classique. Essaie le phosphorescent sur la peau des ailes, puis allume la lumière du soir.
+148|Peut-on deviner l’animal d’après le plâtre~?
+149|En partie. La forme du bloc est un indice.
+150|Forme du plâtre
+151|Peut-être
+152|Œuf
+153|Manchot, Hibou, Bébé dragon
+154|Rocher
+155|T. rex, Tortue
+156|Brique
+157|Chiot, Petit cochon, Lapin, Chaton, Ourson, Renard, Éléphant
+158|Les outils de peinture
+159|Outil
+160|À quoi il sert
+161|Touche
+163|Colore toute une partie d’un coup, comme une oreille ou une patte
+165|Peinture libre en trois tailles
+167|Couleur douce et tamponnée en trois tailles
+169|Étoile, cœur, fleur, point, anneau, lune, patte et étincelle
+171|Enlève la peinture
+172|La peinture peut être unie, ou en dégradé, à pois, à rayures, mouchetée ou à carreaux. Il y a cinq finitions~: mate, brillante, métallisée, pailletée et phosphorescente. Il y a dix palettes de douze couleurs chacune~: Classique, Animaux, Pastel, Forêt, Océan, Couchant, Bonbon, Automne, Bijou et Galaxie.
+173|Conseils de peinture
+174|Commence par «~Remplir une partie~» pour les grandes zones, puis ajoute les détails avec un petit pinceau.
+175|«~Surprends-moi~» te donne un jeu de couleurs complet en une touche. Sers-t’en comme point de départ et change ce que tu veux.
+176|Active le miroir pour peindre les deux côtés en même temps.
+177|Chaque finition capte la lumière à sa façon~: fais tourner ton copain avant de te décider.
+178|Pour bien voir la peinture phosphorescente, passe à la lumière du soir avec le bouton de la lampe.
+179|Raccourcis clavier
+180|Action
+181|Flèches
+182|Tourner le copain
+183|+ et -
+184|Zoomer
+185|1 à 5
+186|Choisir un outil
+187|Virgule et point
+188|Passer d’une partie à l’autre
+189|Entrée
+190|Peindre la partie choisie
+191|Ctrl ou Cmd + Z
+193|Puis-je repeindre un copain terminé~?
+194|Oui. Ouvre ton étagère, choisis le copain et appuie sur «~Peindre plus~».
+195|Puis-je enregistrer une photo de mon copain~?
+196|Oui. Appuie sur «~Photo~», puis sur «~Enregistrer la photo~».
+197|Envie de jouer~?
+198|Un jeu créatif 3D tout doux dans ton navigateur, sans chrono. Ouvre une boîte surprise, casse le plâtre, trouve le petit animal à l’intérieur et peins-le à la main.
+199|Jouer à Copains de plâtre
+200|À propos de Copains de plâtre
+201|Copains de plâtre~: jeu gratuit pour creuser et peindre
+202|Simulation, création
+203|Peut-on perdre~?
+204|Non. Pas de chrono et pas de score. C’est fait pour se détendre.
+205|Mes copains sont-ils sauvegardés~?
+206|Oui, dans le navigateur où tu joues, sur cet appareil. Si tu effaces les données du navigateur, ils disparaissent.
+207|Une figurine de bébé dragon à moitié peinte sur une table de bricolage
+208|Environ 2 Mo à charger. Fonctionne sur téléphone et ordinateur.
+209|Touche la boîte pour l’ouvrir.
+210|Touche le plâtre pour le casser petit à petit jusqu’à libérer l’animal.
+211|Frotte pour enlever la poussière, ou appuie sur «~Souffler la poussière~».
+212|Peins avec des pinceaux, des éponges, des tampons et des motifs. La peinture peut être brillante, métallisée, pailletée ou phosphorescente.
+213|Donne un nom à ton copain et prends-le en photo. Il t’attend ensuite sur ton étagère, et tu peux le repeindre quand tu veux.
+214|Il y a douze animaux à trouver~: T. rex, chiot, petit cochon, lapin, chaton, ourson, renard, manchot, hibou, éléphant, tortue et bébé dragon. Chaque nouvelle boîte est une surprise, et elle apporte d’abord ceux que tu n’as pas encore trouvés. Tu peux travailler à la lumière du jour ou à celle de la lampe.
+215|Rien. Copains de plâtre est gratuit, fonctionne dans le navigateur et ne demande pas de compte.
+216|Guides de Copains de plâtre
+217|Combos de Shardcrown~: tous les Serments et Éclats
+218|Les cinq combos de Serment de Shardcrown: Warhex, comment les déclencher, et ce que font les vingt et un Éclats de couronne.
+219|Serments et Éclats de couronne
+220|Combos et reliques de Shardcrown
+221|Shardcrown compte <1>cinq Serments</1>, des attaques combinées que partagent certains héros, et <2>vingt et un Éclats de couronne</2>, des reliques que tu choisis en cours de partie.
+222|Une ligne lumineuse entre deux héros sur le plateau signifie que leur Serment est prêt. Une ligne rouge en pointillé signifie qu’ils sont trop éloignés.
+223|Les cinq Serments
+225|<1>Héros~:</1> Brannoc et Lysa. <2>Comment le déclencher~:</2> Brannoc lance sa compétence avec Lysa à 2 cases ou moins.
+228|<1>Héros~:</1> Kael et Maelis. <2>Comment le déclencher~:</2> Maelis lance sa compétence tant que le Sceau de Kael est actif.
+231|<1>Héros~:</1> Vexmora et Morrow, plus forts avec Morvane. <2>Comment le déclencher~:</2> Morrow ouvre avec une Dépouille~; Vexmora lance sa compétence quand 2 ou plus sont en vie.
+234|<1>Héros~:</1> Isolde et Oldbark. <2>Comment le déclencher~:</2> Isolde lance sa compétence avec Oldbark à 2 cases ou moins.
+235|Un arbre de lumière pousse autour d’Oldbark~: les alliés à l’intérieur récupèrent des PV et subissent 30~% de dégâts en moins pendant 6 secondes, les ennemis sont enracinés et brûlent.
+237|<1>Héros~:</1> Thrain et Cinderheart, plus forts avec Dagna. <2>Comment le déclencher~:</2> Thrain lance sa compétence avec Cinderheart à 3 cases ou moins.
+238|Trois coups de marteau reforgent Cinderheart en Titan de lave pendant 8 secondes~: immense, protégé, et chaque coup de poing éclabousse de feu. Dagna ajoute une rune de garde.
+239|Quel est le Serment le plus facile~?
+240|Déluge céleste. Brannoc et Lysa coûtent 2 pièces d’or à eux deux~: tu peux donc l’avoir dès la première manche. Les autres coûtent plus cher à réunir~:
+242|Or pour les héros nécessaires
+243|Quand choisit-on un Éclat de couronne
+244|Tu choisis après les manches 1, 3, 5, 8, 10, 13, 15 et 18. Chaque fois, tu vois trois éclats et tu en gardes un, qui dure jusqu’à la fin de la partie. Tu peux remplacer une offre une fois, pour 4 pièces d’or. Les plus puissants, les Couronnes, n’apparaissent qu’après les boss et après la manche 18.
+246|Éclat
+247|Effet
+253|Tes héros gagnent +14~% de vie maximum.
+268|Les ennemis sont transis pendant les 6 premières secondes~: −35~% de vitesse d’attaque.
+272|Toutes les 5 attaques, un héros déclenche un éclair en chaîne sur 3 ennemis, qui inflige 70/110/160/220 dégâts magiques.
+274|À chaque combat, ton premier héros tombé se relève avec 50~% de sa vie.
+278|Les attaquants au corps à corps subissent 28/45/65/90 dégâts magiques chaque fois qu’ils frappent tes héros.
+280|Les héros de ta première rangée commencent avec un bouclier de 35~% de leur vie maximum pendant 8 secondes.
+285|Ton héros le plus précieux combat avec +60~% de vie, +50~% de dégâts d’attaque et +50 de puissance des sorts.
+287|Chaque fois qu’un ennemi tombe, tes héros gagnent +10~% de dégâts d’attaque et +12 de puissance des sorts, et récupèrent 6~% de leur vie maximum.
+289|Toutes les 5 secondes, trois étoiles frappent des ennemis au hasard et infligent 160/240/340/470 dégâts magiques dans un rayon de 1 case.
+291|Au début du combat, l’unité ennemie la plus forte est gelée pendant 3,5 secondes et tes héros subissent 25~% de dégâts en moins pendant 8 secondes.
+292|Quand un effet montre quatre nombres, ils correspondent aux actes un à quatre.
+293|Quel Éclat de couronne aide les Serments~?
+294|Serment résonnant. Il les recharge 40~% plus vite et leur fait infliger 25~% de dégâts en plus.
+295|Peut-on avoir deux fois le même éclat~?
+296|Non. On ne te propose jamais un éclat que tu as déjà.
+297|Un auto-battler fantastique gratuit pour un joueur, sans téléchargement. Recrute parmi 16 héros de 4 factions, place-les sur un plateau hexagonal et tiens 20 manches.
+298|Jouer à Shardcrown: Warhex
+299|Guide du débutant
+300|Comment gagner ta première partie de Shardcrown: Warhex. Quoi acheter en premier, comment marchent l’or et les intérêts, les chances de la boutique à chaque niveau et ce que fait chaque boss.
+301|Les 16 héros
+302|Tous les héros de Shardcrown: Warhex avec leur coût, leur classe et leur compétence, plus les bonus de faction et de classe pour composer une équipe.
+303|À propos de Shardcrown: Warhex
+304|Guide de Shardcrown~: or, niveaux, boutique et boss
+305|Guide du débutant pour Shardcrown
+306|En bref~: <1>achète d’abord Brannoc et Lysa</1> et place-les à deux cases ou moins l’un de l’autre, économise jusqu’à 50 pièces d’or pour les intérêts, et dépense pour monter de niveau quand la boutique ne propose plus ce qu’il te faut.
+307|Tu commences une partie avec 8 pièces d’or, 100 de vie et une équipe de deux. Une partie compte vingt manches en quatre actes, et chaque acte se termine par un boss.
+308|Une bonne première manche
+309|Brannoc et Lysa coûtent chacun 1 pièce d’or, et ensemble ils ont un Serment, une attaque combinée appelée Déluge céleste. Il marche quand Brannoc utilise sa compétence avec Lysa à deux cases ou moins. Mets Brannoc devant, car il est fait pour encaisser, et Lysa derrière lui, car elle tire jusqu’à quatre cases.
+310|Si la boutique ne les propose pas, un héros de première ligne avec un tireur derrière reste un départ sûr.
+311|Comment marche l’or
+312|Source
+313|Or par manche
+314|Revenu de base
+315|Intérêts
+316|+1 par tranche de 10 pièces économisées, jusqu’à +5
+317|Série
+318|+1 à deux victoires ou défaites de suite, +2 à quatre, +3 à six
+319|Combat gagné
+320|De nouvelles offres coûtent 2 pièces d’or. Comme les intérêts ne montent plus après 50 pièces, en garder davantage ne rapporte rien de plus.
+321|Niveaux et taille de l’équipe
+322|Ton niveau est le nombre de héros que tu peux aligner. Tu gagnes 2 d’expérience par manche, et 4 pièces d’or en achètent 4 de plus. Le niveau maximum est 9.
+323|Pour atteindre le niveau
+324|Expérience nécessaire
+325|Chances de la boutique à chaque niveau
+326|Les niveaux élevés montrent des héros plus chers. Voici les chances pour chaque place de la boutique.
+327|Niveau
+328|1 pièce
+329|2 pièces
+330|3 pièces
+331|4 pièces
+332|5 pièces
+333|Les quatre boss
+334|Manche
+336|Ce qu’il faut surveiller
+338|Piétine le sol là où tes héros sont le plus serrés~: 150 dégâts et 0,9 seconde d’étourdissement. Sous la moitié de sa vie, il attaque et piétine plus vite.
+345|Les boss marquent les cases qu’ils vont frapper~: écarter ton équipe aide surtout contre Grokka, qui vise là où tes héros sont le plus serrés.
+346|Que se passe-t-il quand on perd une manche
+347|Tu perds de la vie~: 2, plus 2 par ennemi encore debout (huit au maximum), plus 1 toutes les deux manches atteintes, et 5 de plus contre un boss. Un seul mauvais combat ne met pas fin à une partie en bonne santé. Un combat qui dépasse 30 secondes devient plus meurtrier pour les deux camps.
+348|Les épreuves de la couronne
+349|Vaincre le Roi creux débloque des versions plus difficiles de la partie, une à la fois. Les règles s’additionnent~: chaque épreuve garde aussi celles d’avant.
+350|Épreuve
+351|Règle
+352|I. Hiver rude
+354|II. Crocs acérés
+356|III. Garde royale
+358|IV. Vieilles blessures
+360|V. Le dernier serment
+362|Combien de temps dure une partie~?
+363|Vingt manches en quatre actes de cinq. Ta partie est sauvegardée dans ton navigateur~: tu peux t’arrêter et reprendre plus tard.
+364|Faut-il économiser ou dépenser~?
+365|Économise jusqu’à 50 pièces d’or quand tu gagnes, car elles en rapportent 5 de plus par manche. Dépense quand tu perds de la vie.
+366|Qu’acheter en premier~?
+367|Brannoc et Lysa. Ils coûtent 1 pièce d’or chacun et peuvent utiliser un Serment ensemble.
+368|Héros de Shardcrown~: les 16, coûts, classes et compétences
+369|Les 16 héros de Shardcrown
+370|Shardcrown: Warhex compte <1>seize héros</1> dans quatre factions~: Dawnmarch, Umbral, Elderglade et Runeholt. Chacun coûte entre 1 et 5 pièces d’or et appartient à une ou deux des six classes.
+371|Trois exemplaires d’un héros fusionnent en une version deux étoiles, et trois de celles-ci donnent une version trois étoiles. Quand une compétence montre trois nombres, ils correspondent à une, deux et trois étoiles.
+373|<1>Deux héros~:</1> Les alliés adjacents à un héros de Dawnmarch gagnent +20 d’armure et de résistance magique. <2>Quatre héros~:</2> +45 d’armure et de résistance magique~; les héros de Dawnmarch gagnent +15~% de vitesse d’attaque.
+374|Tamsin Hale, Piquière de Dawnmarch
+376|1 pièce d’or, Avant-garde. Tank de première ligne.
+377|<1>Tenir la ligne~:</1> Gagne un bouclier de 250/375/600 pendant 4 secondes et provoque les ennemis à 2 cases ou moins pendant 2,5 secondes.
+378|Kael Duskryn, Rôdeur errant
+380|2 pièces d’or, Rôdeur. Tireur.
+381|<1>Marque du chasseur~:</1> Tir perforant sur l’ennemi le plus précieux~: 220/330/520 dégâts physiques~; le marque pendant 6 secondes, il subit alors +20/25/30~% de dégâts.
+382|Ser Isolde Dawnbrand, Paladine radieuse
+384|3 pièces d’or, Avant-garde et Mystique. Soigneuse de première ligne.
+385|<1>Consécration~:</1> Consacre une zone de 2 cases de rayon pendant 4 secondes~: les alliés récupèrent 40/62/105 PV par seconde, les ennemis subissent 44/66/115 dégâts magiques par seconde.
+386|Maelis le Gris, Archimage gris
+388|4 pièces d’or, Arcaniste. Mage.
+389|<1>Barrage arcanique~:</1> 6 projectiles arcaniques répartis entre les ennemis à 2 cases ou moins de la cible, 115/172/460 dégâts magiques chacun.
+391|<1>Deux héros~:</1> Les héros d’Umbral récupèrent 15~% des dégâts infligés. <2>Quatre héros~:</2> 30~% de soins~; chaque ennemi mort relève une Dépouille alliée (3 max).
+392|Morrow, Acolyte des tombes
+394|1 pièce d’or, Mystique. Invocateur.
+395|<1>Relever une Dépouille~:</1> Relève une Dépouille dotée de 400/600/950 de vie près de l’ennemi le plus proche et rend 120/180/280 PV à l’allié le plus blessé.
+396|Grokka Bloodsworn, Orc berserker
+398|2 pièces d’or, Berserker. Bagarreur.
+399|<1>Rage sanguinaire~:</1> Pendant 5 secondes, gagne +60/80/120~% de vitesse d’attaque et ses attaques fauchent tous les ennemis adjacents à la cible pour 50~% des dégâts.
+400|Vexmora, Sorcière des ombres
+402|3 pièces d’or, Arcaniste. Mage.
+403|<1>Siphon d’âme~:</1> Canalise pendant 2 secondes sur sa cible, inflige 520/780/1300 dégâts magiques et récupère 50~% de ce total. Une cible tuée par le siphon se relève en Dépouille alliée.
+404|Ser Morvane, Le chevalier de l’ombre
+406|4 pièces d’or, Berserker et Ombre. Bagarreur.
+407|<1>Charge du parjure~:</1> Charge à travers l’ennemi le plus éloigné à 4 cases ou moins et inflige 350/525/1300 dégâts physiques à tous les ennemis sur la ligne~; gagne un bouclier égal à 40~% des dégâts infligés.
+409|<1>Deux héros~:</1> Les héros d’Elderglade immobiles depuis 2 secondes récupèrent 2~% de leur vie maximum par seconde. <2>Quatre héros~:</2> 4~% par seconde, et +20~% de vitesse d’attaque tant qu’ils ne bougent pas.
+410|Lysa Thornwhisper, Archère elfe des bois
+412|1 pièce d’or, Rôdeur. Tireur.
+413|<1>Volée d’épines~:</1> Décoche une flèche sur chacun des 3 ennemis les plus proches et inflige 140/210/330 dégâts physiques.
+414|Oldbark, Gardien tréant
+416|2 pièces d’or, Avant-garde. Tank de première ligne.
+417|<1>Racines agrippantes~:</1> Enracine les ennemis à 2 cases ou moins pendant 1,5/2/2,5 secondes et récupère 250/375/600 PV en 3 secondes.
+418|Ilyra Moonshade, Traqueuse des clairières
+420|3 pièces d’or, Rôdeur et Ombre. Assassin.
+421|<1>Bond au clair de lune~:</1> Se téléporte près de l’ennemi qui a le moins de vie à 4 cases ou moins et frappe pour 275/300/375~% des dégâts d’attaque~; si elle le tue, elle bondit de nouveau aussitôt.
+422|Mossfang, le Ver ancestral
+424|5 pièces d’or, Arcaniste. Mage légendaire.
+425|<1>Bourrasque de spores~:</1> Un cône de 3 cases qui inflige 550/850/4000 dégâts magiques, enracine pendant 1,5 seconde et rend 200/300/1500 PV aux alliés dans le cône. Passif~: une seule fois, sous 30~% de vie, invulnérable pendant 2 secondes et récupère 30~%.
+427|<1>Deux héros~:</1> La première fois sous 50~% de vie~: un bouclier runique de 25~% de la vie maximum pendant 4 secondes. <2>Quatre héros~:</2> Bouclier de 45~%~; à la fin, il explose et inflige 150 dégâts magiques aux ennemis adjacents.
+428|Brannoc Stoutaxe, Guerrier nain des collines
+430|<1>Fendoir sismique~:</1> Frappe le sol et inflige 150/225/360 dégâts physiques aux ennemis adjacents~; gagne +30 d’armure pendant 4 secondes.
+431|Dagna Emberbraid, Forgeuse de runes
+433|2 pièces d’or, Mystique. Soutien.
+434|<1>Rune de garde~:</1> Donne un bouclier de 220/330/520 pendant 4 secondes aux 2 alliés qui ont le moins de vie~; à la fin, chaque rune explose et inflige 100/150/240 dégâts magiques aux ennemis adjacents.
+435|Cinderheart, Golem de flammes
+437|4 pièces d’or, Avant-garde. Tank de première ligne.
+438|<1>Cœur de magma~:</1> Explose et inflige 250/400/1000 dégâts magiques à 2 cases à la ronde, brûle pour 30/45/120 par seconde pendant 4 secondes et subit 25~% de dégâts en moins pendant 4 secondes.
+439|Thrain Deepforge, le Roi de l’Enclume
+441|5 pièces d’or, Avant-garde et Berserker. Bagarreur légendaire.
+442|<1>Verdict des Profondeurs~:</1> Bondit sur la case qui touche le plus d’ennemis et inflige 420/650/4000 dégâts physiques dans un rayon de 1 case, en étourdissant pendant 1,75/2/4 secondes.
+443|Bonus de classe
+444|Des héros différents de la même classe comptent pour son bonus. Deux exemplaires du même héros ne comptent qu’une fois.
+445|Classe
+446|Héros nécessaires
+447|Bonus
+449|Les héros d’Avant-garde gagnent +25 d’armure et de résistance magique~; +55 d’armure et de résistance magique~; +100 d’armure et de résistance magique
+451|Chaque attaque donne +6~% de vitesse d’attaque (cumulable 8 fois)~; +12~% par attaque
+453|Tous les alliés +15 de puissance des sorts, les Arcanistes +30~; tous les alliés +30 de puissance des sorts, les Arcanistes +60
+455|Sous 50~% de vie~: +40~% de vitesse d’attaque et 10~% des dégâts rendus en soins~; +80~% de vitesse d’attaque et 20~% de soins
+457|Tous les alliés +15 de résistance magique et +2 de mana par seconde~; +30 de résistance magique et +4 de mana par seconde
+459|Au début du combat, les Ombres bondissent derrière l’ennemi et gagnent +30~% de chances de coup critique pendant 4 secondes
+460|Quels héros sont les moins chers~?
+461|Tamsin Hale, Brannoc Stoutaxe, Lysa Thornwhisper et Morrow coûtent 1 pièce d’or chacun.
+462|Quels héros sont les plus chers~?
+463|Mossfang et Thrain Deepforge coûtent 5 pièces d’or. Ils apparaissent rarement dans la boutique avant le niveau 8.
+464|Peut-on recruter le Roi creux~?
+465|Non. C’est le boss final et il n’est jamais vendu dans la boutique.
+466|Shardcrown: Warhex, auto-battler hexagonal gratuit
+467|Stratégie, auto-battler
+468|Est-ce un auto chess~?
+469|C’est la même famille~: tu choisis et places l’équipe, et le combat est automatique. Tu joues seul contre le jeu, pas contre d’autres personnes.
+470|Puis-je m’arrêter et reprendre plus tard~?
+471|Oui. Ta partie est sauvegardée dans le navigateur où tu joues, sur cet appareil.
+472|Y a-t-il des raccourcis clavier~?
+473|Espace lance le combat, D renouvelle la boutique, F achète de l’expérience, E vend le héros sous le pointeur et S change la vitesse.
+474|Les héros de Shardcrown réunis autour du Roi creux
+475|Environ 20 Mo à charger~: mieux vaut le Wi-Fi. Fonctionne sur téléphone et ordinateur.
+476|Achète des héros à la boutique et fais-les glisser sur ta moitié du plateau.
+477|Appuie sur Combat~! La bataille se déroule toute seule.
+478|Trois exemplaires d’un héros fusionnent en une version plus forte.
+479|Aligne deux héros ou plus de la même faction ou classe pour débloquer des bonus de traits.
+480|Après certaines manches et chaque boss, choisis un Éclat de couronne parmi trois, des reliques qui changent le reste de ta partie.
+481|Une partie, c’est quatre actes de cinq manches, et chaque acte se termine par un boss~: Grokka le Mange-Éclats, le Boispourri, la Forge déchaînée et le Roi creux. Il y a seize héros dans quatre factions. Certains héros sont liés par un serment, et il existe cinq de ces Serments, chacun avec sa propre attaque combinée.
+482|Rien. Shardcrown: Warhex est gratuit, fonctionne dans le navigateur et ne demande pas de compte.
+483|Guides de Shardcrown: Warhex

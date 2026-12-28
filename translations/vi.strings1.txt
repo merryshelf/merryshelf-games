@@ -1,0 +1,664 @@
+0|Vào đêm dài nhất trong năm,
+1|một đốm sáng nhỏ rơi xuống từ bầu trời.
+2|Nó tìm thấy một ngôi làng đang đợi trong bóng tối.
+3|Giáng Sinh/An Lành
+4|Chúc bạn là đốm sáng nhỏ của ai đó.
+5|Chờ một chút…
+6|Trình duyệt này không vẽ được bộ phim. Hãy thử Safari, Chrome, Edge hoặc Firefox bản mới nhất.
+7|Đang dựng cảnh…
+8|Phát
+9|Tạm dừng
+10|Xem lại
+11|Đang tải nhạc…
+12|Không tải được nhạc. Hãy kiểm tra kết nối mạng.
+13|Thử lại
+14|Đốm Sáng Nhỏ
+15|Một bộ phim Giáng Sinh nhỏ tặng bạn
+16|Đã sao chép liên kết
+17|Sao chép liên kết này: {0}
+18|Tắt
+19|Bật
+20|Tắt đồ trang trí Giáng Sinh
+21|Bật đồ trang trí Giáng Sinh
+22|Bạn đã tìm thấy đủ sáu bí mật. Giáng Sinh vui vẻ!
+23|Bạn đã tìm thấy {0} trên 6.
+24|Tìm đủ sáu bí mật để thắp sáng dây đèn.
+25|Rắn Trên Đảo
+26|Điểm
+27|Kỷ lục
+28|Chào mừng đến với hòn đảo
+29|Chạm bên trái hoặc bên phải để rẽ. Rắn sẽ tự né tường.
+30|Bắt đầu chơi
+31|Chế độ thư giãn: rắn tự lái tránh tường và đuôi mình.
+32|NGON!
+33|Măm măm măm!
+34|Ngoàm!
+35|Ưm, ngon quá!
+36|Cho thêm nữa đi!
+37|Hức!
+38|Tuyệt ngon!
+39|Cốp! Hàng rào thắng rồi.
+40|Hàng rào ở đâu ra thế!
+41|Hết ngày đi biển rồi. Bạn đâm vào hàng rào!
+42|Ái! Hàng rào đau lắm.
+43|Bạn định ăn đuôi của chính mình!
+44|Rắn đấu với rắn. Rắn thua.
+45|Ngại quá... đó là đuôi của bạn mà.
+46|Bạn tự cắn mình. Tay mơ quá.
+47|Không có 3D
+48|Thiết bị này không chạy được WebGL.
+49|😅 Phù! Né được rồi!
+50|😬 Ôi, suýt nữa!
+51|🙈 Gần trúng!
+52|😎 Lách đẹp quá!
+53|Ợ!
+54|Bạn được {0} điểm — kỷ lục mới!
+55|Bạn được {0} điểm.
+56|Chơi lại
+57|❄️ Ngày tuyết rơi!
+58|Ngày tuyết rơi! Giờ bạn là cây kẹo gậy.
+59|Bí mật Giáng Sinh {0} trên {1}
+60|Làng Đốm Sáng Nhỏ
+61|Ngôi làng. Kéo để nhìn quanh, chạm vào bất cứ thứ gì để ngắm thật gần.
+62|0 trên 24 ánh đèn
+63|để đánh thức cây thông
+64|Xem tất cả
+65|Tắt âm thanh
+66|Rời trò chơi
+67|Ngắm gần hơn
+68|Bay lên
+69|Bay xuống
+70|Vào trong
+71|Bay tiếp
+72|Vật trước
+73|Vật sau
+74|Ngôi làng tối om. Bạn là đốm sáng nhỏ sẽ đánh thức nó. Hãy bay khắp nơi, vào từng ngôi nhà và ngắm bất cứ thứ gì bạn thích.
+75|Chơi
+76|Trình duyệt này không vẽ được ngôi làng. Hãy thử Safari, Chrome, Edge hoặc Firefox bản mới nhất.
+77|Giáng Sinh vui vẻ
+78|Khám phá tiếp
+79|Ngắm cả quả cầu
+80|Gửi cho ai đó
+81|Mọi thứ trong làng
+82|Đóng
+83|Chạm vào một bức ảnh để đến đó và ngắm.
+84|Bắt đầu lại
+85|Tiệm bánh
+86|Cứ mỗi giờ lại có món ngọt ra lò.
+87|Ngôi nhà bánh gừng đang nguội trên bàn. Bác thợ bánh để mắt đến bạn đấy.
+88|Nhà thợ đồ chơi
+89|Ánh đèn ở cửa sổ này luôn tắt sau cùng.
+90|Ngựa gỗ đã khô sơn. Chú gấu đang chờ một cái tên.
+91|Nhà âm nhạc
+92|Từ quảng trường cũng nghe được tiếng đàn.
+93|Tập dượt trước đêm trọng đại. Máy hát thuộc hết những đoạn khó.
+94|Nhà sách
+95|Bức tường nào trong nhà cũng làm từ những câu chuyện.
+96|Hai chiếc ghế, một bếp lửa và một chú mèo chưa đọc trang nào.
+97|Nhà ngái ngủ
+98|Bay khẽ thôi. Có người đang mơ.
+99|Hai đứa trẻ giả vờ ngủ. Tất đã treo sẵn từ sớm, phòng khi cần.
+100|Nhà của bà
+101|Len đỏ, len xanh và trà cho bất kỳ ai gõ cửa.
+102|Chiếc khăn sắp đan xong. Nó dài hơn cả con mèo.
+103|Nhà họa sĩ
+104|Nhìn vết sơn trên bậc cửa kìa.
+105|Bức tranh vẽ chính ngôi làng này, với đèn đã sáng.
+106|Bưu điện
+107|Đêm nay mọi lá thư đều lên đường.
+108|Bên trái là thư gửi lên phương bắc. Trong bao là thư từ phương bắc gửi về.
+109|Chiếc bàn dài
+110|Số ghế nhiều hơn số khách đúng một chiếc.
+111|Bữa tối đã sẵn sàng. Chỗ ngồi ngon nhất là cạnh bánh pudding.
+112|Nhà người ngắm sao
+113|Người đã thấy bạn rơi xuống sống ở đây.
+114|Trong sổ ghi rằng: một đốm sáng nhỏ, đang bay về phía này.
+115|Cây thông lớn
+116|Hai mươi lăm mét cành lá tối om, đang đợi một ánh sáng.
+117|Bạn đã bay vòng quanh cây lên tận ngọn. Cửa sổ nào trong làng cũng thấy được.
+118|Ngôi sao
+119|Đồng thau lạnh, ở tận ngọn cây.
+120|Đây chính là chỗ của đốm sáng nhỏ.
+121|Quà dưới gốc cây
+122|Hai mươi sáu món. Sáng mai mới được nhìn nhé.
+123|Quầy ca cao
+124|Năm chiếc cốc ấm trên quầy.
+125|Người tuyết
+126|Bạn lại gần là người tuyết vẫy tay.
+127|Tháp đồng hồ
+128|Đánh thức tháp là chuông ngân.
+129|Tỉnh táo hẳn, và đúng giờ.
+130|Cột đèn đường
+131|Trong làng có mười sáu cột đèn.
+132|Hươu đực và hươu con
+133|Lại gần là chúng ngẩng đầu nhìn.
+134|Hồ nước đóng băng
+135|Đánh thức hồ là người trượt băng ùa ra.
+136|Mọi người ra trượt băng rồi. Họ sẽ ở đây cả đêm.
+137|Chuyến tàu đêm
+138|Tàu chạy một vòng quanh làng.
+139|Xe trượt tuyết
+140|Đậu sau tháp đồng hồ. Xe sẽ đi khi cây thông lớn sáng lên.
+141|Đang trên đường, với bao quà đầy ắp.
+142|Cây thông phủ tuyết
+143|Một trong những cây của khu rừng quanh làng.
+144|Mặt trăng
+145|Đêm nay trăng tròn.
+146|Cực quang
+147|Khi cây thông sáng lên, cực quang càng rực rỡ.
+148|Quả cầu tuyết
+149|Cả ngôi làng nằm trong một quả cầu thủy tinh, trên bậu cửa sổ.
+150|Ngọn nến
+151|Cháy trên bậu cửa sổ, ngay cạnh quả cầu.
+152|Quà trên bậu cửa sổ
+153|Những món này dành cho người ở ngoài quả cầu.
+154|Ada
+155|Cô ấy để dành cho bạn chiếc bánh gừng cuối cùng.
+156|Bruno
+157|Anh ấy vác cái thang. Chẳng ai cảm ơn cả.
+158|Clara
+159|Cô ấy đã đếm đèn. Mười sáu, cô ấy bảo thế.
+160|Dov
+161|Mũ của anh ấy mới tinh. Hãy để ý cái mũ nhé.
+162|Elin
+163|Cô ấy ngân nga mãi một bài từ hôm thứ Hai.
+164|Felix
+165|Cậu ấy không còn cảm thấy mũi mình nữa.
+166|Greta
+167|Bà ấy làm bánh. Thơm nức mùi quế.
+168|Hugo
+169|Cậu ấy ước có một đoàn tàu. Tàu thật cơ.
+170|Ines
+171|Cô bé viết một lá thư rất dài gửi lên phương bắc.
+172|Jonas
+173|Cậu ấy đã đắp ba người tuyết. Người này đẹp nhất.
+174|Kaya
+175|Cô bé thấy bạn đầu tiên.
+176|Levi
+177|Cậu ấy không lạnh. Phút nào cậu ấy cũng nói vậy.
+178|Mila
+179|Cô bé biết trong hộp xanh có gì.
+180|Nils
+181|Chủ nhật nào ông ấy cũng lái tàu.
+182|Orla
+183|Cô ấy hát bè cao.
+184|Pavel
+185|Ông ấy hát bè trầm.
+186|Quinn
+187|Mọi dải ruy băng đều do Quinn thắt.
+188|Rosa
+189|Cô ấy sơn cửa chớp màu xanh lá, rồi lại sơn đỏ.
+190|Sami
+191|Cậu ấy để dành ca cao uống sau.
+192|Tove
+193|Cô bé làm mất một chiếc găng. Nó ở trên hàng rào.
+194|Umar
+195|Ông ấy sửa đồng hồ bằng một cái thìa.
+196|Vera
+197|Cụ một trăm lẻ một tuổi rưỡi.
+198|Willem
+199|Ông ấy đến vì món pudding.
+200|Yara
+201|Cô bé thức quá giờ đi ngủ.
+202|Zeno
+203|Gặp ai ông ấy cũng bảo ngôi sao sẽ sáng.
+204|Bea
+205|Cô bé giấu một quả cầu tuyết sau lưng.
+206|Otto
+207|Cậu ấy đang tìm chiếc găng của Tove.
+208|Nell
+209|Cô bé mong sắp tới lượt mình đi xe trượt.
+210|Arlo
+211|Cậu ấy tập nhảy suốt cả tuần.
+212|Freya
+213|Cô bé tưởng bạn là đom đóm.
+214|Milo
+215|Cậu bé tưởng bạn là một mặt trăng tí hon.
+216|Ruth
+217|Bà ấy đã tắt lò rồi. Hình như thế.
+218|Kit
+219|Bài hát Giáng Sinh nào Kit cũng thuộc, trừ một bài.
+220|Lena
+221|Cô bé vẫy tay kìa. Vẫy lại đi.
+222|Timo
+223|Không ai nhìn là cậu ấy trượt lùi.
+224|Isa
+225|Tối nay cô bé mới ngã có hai lần.
+226|Bo
+227|Cậu ấy nhanh hơn Timo. Cứ hỏi cậu ấy mà xem.
+228|Wren
+229|Wren trượt băng đúng theo nhịp chuông.
+230|Emil
+231|Ông ấy đang đợi đến lúc khiêu vũ.
+232|Dora
+233|Nhiều năm trước, chính bà đã gắn ngôi sao lên đó.
+234|Bạn có tìm thấy ngôi sao tí hon không?
+235|Ra ngoài
+236|Kéo để xoay. Chạm vào một thứ để lại gần.
+237|Kéo để nhìn quanh. Chụm tay hoặc cuộn để thu phóng.
+238|Kéo để xoay. Chụm tay hoặc cuộn để thu phóng.
+239|Mọi ngọn đèn trong làng đã sáng. Cảm ơn bạn.
+240|Cây thông lớn đã sẵn sàng. Bay đến đó đi!
+241|Đúng rồi. Chạm vào bất cứ thứ gì để ngắm thật gần.
+242|Được một nửa rồi. Ngôi làng đang thức dậy.
+243|{0} trên {1} ánh đèn
+244|đã thức
+245|Bay đến cây thông!
+246|{0} trên 10 sao tí hon
+247|Bí mật Giáng Sinh {0} trên {1}.
+248|Cái mũi sáng quá! Giờ thì không ai lạc trong tuyết nữa.
+249|Đủ mười ngôi sao tí hon. Vệt sáng của bạn giờ là cầu vồng.
+250|Một ngôi sao tí hon! Còn {0} ngôi nữa.
+251|Cây thông lớn cần {0} ánh đèn. Bạn có {1}.
+252|sau cây thông
+253|còn tối
+254|vẫn còn tối
+255|Chạm lên trời để bắn pháo hoa. Ông già Noel sắp lên đường.
+256|Đánh thức một ngôi làng Giáng Sinh tí hon
+257|Tắt hết mọi ngọn đèn?
+258|Chào mừng bạn trở lại.
+259|Đẩy cần để bay. Lại gần đèn để thắp sáng.
+260|Bay bằng W A S D và kéo để nhìn quanh. Lại gần đèn để thắp sáng.
+261|Tiếp tục
+262|Nhà cửa
+263|Quảng trường
+264|Xa hơn
+265|Bầu trời
+266|Bên ngoài lớp kính
+267|Bạn Nhỏ Thạch Cao
+268|Bàn thủ công
+269|Các bước
+270|Đập
+271|Phủi
+272|Tô
+273|Bạn nhỏ và bộ sưu tập của tôi
+274|Bạn nhỏ của tôi
+275|Ánh đèn buổi tối
+276|Âm thanh
+277|Hộp mới
+278|Nhạc
+279|Hiệu ứng âm thanh
+280|Phóng to
+281|Thu nhỏ
+282|Bộ màu
+283|Thổi sạch bụi
+284|Làm tôi bất ngờ
+285|Xong
+286|Dụng cụ
+287|Màu sắc
+288|Tên
+289|Tên khác
+290|Tô tiếp
+291|Chụp ảnh
+292|Những bạn nhỏ đã tô xong sẽ đợi bạn ở đây.
+293|Hộp
+294|Bắt đầu hộp mới?
+295|Lưu vào kệ trước
+296|Bắt đầu mà không lưu
+297|Tô tiếp
+298|Lưu ảnh
+299|Đang tải
+300|Đang dọn bàn thủ công
+301|Thử lại
+302|Trắng
+303|Đen
+304|Xám rất nhạt
+305|Xám đậm
+306|Xám
+307|Nâu đậm
+308|Nâu
+309|Kem
+310|Nâu nhạt
+311|hồng
+312|đỏ
+313|cam
+314|vàng
+315|xanh nõn chuối
+316|xanh lá
+317|xanh ngọc
+318|xanh dương
+319|tím
+320|{0} rất nhạt
+321|{0} nhạt
+322|{0} đậm
+323|Bạn Nhỏ
+324|Thạch Cao
+325|Đào tìm một bạn nhỏ bất ngờ
+326|Mở tớ ra
+327|Hoàn tác
+328|Làm lại
+329|Họa tiết
+330|Con dấu
+331|Cỡ
+332|Phát sáng trong bóng tối. Thử dưới ánh đèn nhé
+333|Tô cả hai bên
+334|Hai bên cùng lúc
+335|Từng bên một
+336|Tô trong từng phần
+337|Màu chỉ dính vào phần bạn bắt đầu tô
+338|Màu đi đến đâu cũng được
+339|Bộ màu: {0}
+340|Màu của riêng bạn
+341|{0} màu
+342|T. rex
+343|Rexy
+344|Ngoàm
+345|Tí Hon
+346|Công Tước
+347|Cún con
+348|Bánh Quy
+349|Bánh Tổ Ong
+350|Thám Tử
+351|Dưa Chuột
+352|Heo con
+353|Nấm Cục
+354|Bánh Bao
+355|Đào
+356|Hamlet
+357|Thỏ con
+358|Cỏ Ba Lá
+359|Kẹo Dẻo
+360|Bông Gai
+361|Nhấm Nháp
+362|Mèo con
+363|Mochi
+364|Tiêu
+365|Ria Mép
+366|Đậu Hũ
+367|Gấu bông
+368|Barnaby
+369|Cúc Áo
+370|Lá Phong
+371|Cáo
+372|Hung Hung
+373|Hạt Dẻ
+374|Than Hồng
+375|Juniper
+376|Chim cánh cụt
+377|Lạch Bạch
+378|Sỏi
+379|Lật Đật
+380|Iggy
+381|Cú mèo
+382|Cú Cu
+383|Ô Liu
+384|Archie
+385|Luna
+386|Voi
+387|Đậu Phộng
+388|Ellie
+389|Gus
+390|Tulip
+391|Rùa
+392|Sheldon
+393|Rêu
+394|Chậm Chạp
+395|Tảo Bẹ
+396|Rồng con
+397|Tro
+398|Mầm Non
+399|Lem Luốc
+400|Gió Nhẹ
+401|Đập tiếp đi
+402|Một lần nữa
+403|Đây là {0}! Bạn đã tìm thấy đủ mười hai bạn nhỏ
+404|Đây là {0}!
+405|Phủi sạch bụi bằng cọ mềm
+406|{0}. Nhấn Enter để tô
+407|Đang đón bạn nhỏ của bạn
+408|Đang mang hộp tiếp theo đến
+409|Chạm vào hộp để mở
+410|Chạm vào thạch cao để đập vỡ
+411|Nhấp vào thạch cao để đập vỡ
+412|Chọn một màu, rồi chạm vào một phần để tô
+413|Chọn một màu và bắt đầu tô
+414|Kéo bên cạnh bạn nhỏ để xoay. Chụm tay để thu phóng
+415|Đặt tên cho chú {0}
+416|Kệ của bạn đầy rồi. Hãy bỏ bớt một bạn nhỏ để giữ bạn này
+417|Đã lên kệ rồi. Chạm vào chú {0} nhé!
+418|Chú {0} chưa ở trên kệ của bạn.
+419|Kệ của bạn đầy rồi. Hãy bỏ bớt một bạn nhỏ để có chỗ
+420|Không tải được hộp đó. Hãy kiểm tra kết nối rồi thử lại
+421|Chưa tìm thấy
+422|Mở thêm một hộp {0}
+423|Đã tìm thấy cả 12
+424|Đã tìm thấy {0} trên {1}
+425|Chú {1} {0}
+426|Tô từ hồi chưa thể tô lại
+427|Bỏ
+428|Bỏ vĩnh viễn
+429|Ảnh chú {1} {0}
+430|Nhấn giữ bức ảnh để lưu
+431|Nhấp chuột phải vào bức ảnh để lưu
+432|Đã lưu ảnh
+433|Chờ một chút rồi thử lại
+434|Không lưu được ở đây. Hãy nhấn giữ hoặc nhấp chuột phải vào bức ảnh
+435|Không tải được đèn. Hãy thử lại
+436|Hình ảnh bị mất. Tải lại trang để tiếp tục từ chỗ đang dở
+437|Đang trộn thạch cao
+438|Đang bày cọ vẽ
+439|Không tải được bàn thủ công. Hãy kiểm tra kết nối rồi thử lại.
+440|Một chú tuần lộc! Nhìn cái mũi phát sáng kìa.
+441|Đổ màu
+442|Cọ
+443|Bọt biển
+444|Tẩy
+445|Chạm vào một phần để đổ màu
+446|Kéo trên bạn nhỏ để tô
+447|Chấm hoặc kéo để tô bằng bọt biển
+448|Chạm để đóng dấu
+449|Kéo để tẩy màu
+450|Trơn
+451|Chuyển màu
+452|Đốm tròn
+453|Sọc
+454|Lấm tấm
+455|Ca rô
+456|Ngôi sao
+457|Trái tim
+458|Bông hoa
+459|Chấm tròn
+460|Vòng tròn
+461|Mặt trăng
+462|Dấu chân
+463|Lấp lánh
+464|Bông tuyết
+465|Cây thông
+466|Nhỏ
+467|Vừa
+468|Lớn
+469|Mờ
+470|Bóng
+471|Kim loại
+472|Nhũ
+473|Dạ quang
+474|Cổ điển
+475|Hoang dã
+476|Phấn màu
+477|Khu rừng
+478|Đại dương
+479|Hoàng hôn
+480|Kẹo ngọt
+481|Mùa thu
+482|Đá quý
+483|Thiên hà
+484|Giáng Sinh
+485|Holly
+486|Noel
+487|Blitzen
+488|Khủng long
+489|bàn chân
+490|thân
+491|đuôi
+492|đầu
+493|tai
+494|bàn chân
+495|má
+496|mõm
+497|răng
+498|mũi
+499|ria mép
+500|cánh
+501|đốm
+502|gai lưng
+503|sừng
+504|vuốt
+505|tấm lưng
+506|bụng
+507|mõm
+508|hàm
+509|móng
+510|vòi
+511|miệng
+512|tất
+513|ngực
+514|chân
+515|vằn
+516|vòng cổ
+517|chuông
+518|khúc gỗ
+519|lông vũ
+520|mặt
+521|mỏ
+522|khăn quàng
+523|móng guốc
+524|lưỡi
+525|tay
+526|mai
+527|vảy mai
+528|tóc
+529|trong tai
+530|chót đuôi
+531|đầu khúc gỗ
+532|sọc khăn quàng
+533|ngấn vòi
+534|màng cánh
+535|chỏm tai
+536|đệm chân
+537|đệm ngón
+538|thẻ tên
+539|nơ
+540|Xe Buýt Cá Voi
+541|Bầu trời. Kéo để lái cá voi, chạm để phun nước.
+542|0 trên 10
+543|bạn đã về nhà. Mở sổ vé
+544|Phun nước
+545|Xe~Buýt
+546|Cá~Voi
+547|Bạn là cá voi. Bạn cũng là xe buýt.
+548|Trình duyệt này không vẽ được bầu trời. Hãy thử Safari, Chrome, Edge hoặc Firefox bản mới nhất.
+549|Có người đã nghe thấy.
+550|Hát hay lắm, Số 52. Bạn cứ bay tiếp bao lâu tùy thích.
+551|Bay tiếp
+552|Hát!
+553|Cho xem vé nào!
+554|Ai được bạn đưa về nhà cũng tặng bạn một món quà. Chạm vào để đeo hoặc tháo.
+555|Đúng, bắt đầu lại từ đầu
+556|Bật âm thanh
+557|Tắt âm thanh
+558|{0} trên 10
+559|về nhà
+560|XE BUÝT CÁ VOI
+561|Đi tiếp
+562|Vịt Mẹ
+563|Bạn có thấy bé Chấm nhà tôi không? Bé nhỏ xíu và vàng ươm.
+564|Đi theo <b>những vì sao</b>
+565|Cho mình đến {0} với!
+566|Xe buýt đây phải không? May quá.
+567|Cho một vé nhé!
+568|Nhấn nút lớn để <b>phun nước!</b>
+569|Nhấn <b>phím cách</b> để phun nước!
+570|Nữa đi! Nữa đi!
+571|Uiiiii!
+572|Xe buýt tuyệt nhất đời.
+573|Cảm ơn, Số 52!
+574|Bạn đã đưa ông già Noel về nhà!
+575|Bạn được tặng {0}
+576|Cả bầu trời đang <b>nở hoa!</b>
+577|Bé Chấm của mẹ! Cảm ơn, Số 52.
+578|Mọi người đều đã về nhà.
+579|Thế là cá voi làm điều đêm nào nó cũng làm.
+580|Nó hát.
+581|Chưa từng có ai đáp lại.
+582|Nhưng đêm nay nó có cả một ban nhạc.
+583|Kéo ở bất cứ đâu để <b>lái</b>
+584|<b>Phím mũi tên</b> hoặc <b>kéo</b> để lái
+585|Đang mang {0}
+586|Mang {0}
+587|Trên xe đến {0}
+588|Đang đợi ở {0}
+589|Đầy sao rồi! <b>Phun siêu mạnh!</b>
+590|Đưa {0} đến {1}
+591|Đón {0} ở {1}
+592|N/gày xửa ngày xưa|có một chú|cá voi nhỏ.
+593|Chú hát, hát mãi,|nhưng giọng chú cao quá|nên chẳng bao giờ|có ai đáp lại.
+594|Thế là cá voi thành xe buýt.|Vì trên xe buýt|lúc nào cũng có ai đó|để trò chuyện.
+595|(Còn tiếp)
+596|ĐÍCH
+597|GIỜ ĐUA
+598|3 năm
+599|2 phút
+600|HÌNH NHƯ BẮC
+601|Đỉnh Kem
+602|Đồi Mật Ong
+603|Suối Tách Trà
+604|Góc Truyện Kể
+605|Đảo Mưa Phùn
+606|Đồi Len
+607|Vạch Đích
+608|Vịnh Bóng Bay
+609|Tổ Lớn
+610|Mặt Trăng
+611|Trạm Phương Bắc
+612|khăn quàng sọc
+613|vòng hoa cúc
+614|quả cam
+615|đèn lồng phô mai
+616|kính đọc sách
+617|mũ đi mưa
+618|mũ len quả bông
+619|dây cờ chiến thắng
+620|chùm bóng bay
+621|phao vịt
+622|mũ ông già Noel
+623|Pip
+624|Mình tan chảy mất! Cho mình đến Đỉnh Kem nhé!
+625|Lạnh tê mà mê!
+626|Mình không cần khăn nữa. Tặng bạn đấy!
+627|Bụng mình bảo là đi Đồi Mật Ong.
+628|Tay dính đầy mật! Ngày vui nhất đời!
+629|Một vòng hoa cúc. Mình chỉ ăn có một cánh thôi.
+630|Yuzu
+631|Đến giờ tắm. Không việc gì phải vội.
+632|Aaaaaaa, đã quá.
+633|Một quả cam. Để đội lên đầu đấy.
+634|Vụn Bánh
+635|Mặt Trăng làm bằng phô mai. Mình đi kiểm tra đây.
+636|Đúng LÀ phô mai thật!
+637|Mình để dành cho bạn một lát!
+638|Giáo sư Vũ
+639|Suỵt. Sách thư viện của tôi trễ hạn một trăm năm rồi.
+640|Họ miễn tiền phạt cho tôi rồi!
+641|Kính dự phòng của tôi. Để đọc mây.
+642|Bì Bõm
+643|Nắng quá đi mất. Có chỗ nào mưa không?
+644|Thời tiết xấu tuyệt vời!
+645|Mũ đi mưa, phòng khi trời nắng.
+646|Mình muốn TẤT CẢ chỗ len đó.
+647|Meo-tuyệt vời!
+648|Mình đan một cái mũ. Rồi mình ngồi lên nó.
+649|Vèo
+650|Mình chạy cuộc đua này ba năm rồi. Đừng kể với ai chuyện xe buýt nhé.
+651|MÌNH THẮNG RỒI! THẮNG RỒI!
+652|Dây cờ của mình. Bạn cũng xứng đáng mà.
+653|Ai cũng bảo mình nặng quá, không bay được.
+654|NHÌN MÌNH NÀYYYY!
+655|Bóng bay đây! Giữ chặt nhé.
+656|Chấm
+657|Con mới chớp mắt mà mẹ đã đi mất.
+658|Mẹ ơi! Con được đi CÁ VOI!
+659|Bạn lấy phao bơi của mình nhé.
+660|Ông già Noel
+661|Hô hô… ôi trời. Xe trượt đi mất mà quên ông rồi!
+662|Giáng Sinh vui vẻ, mọi người!
+663|Một chiếc mũ giống của ông. Cháu xứng đáng lắm.

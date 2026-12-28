@@ -1,0 +1,480 @@
+664|“{0}”
+666|Expedição de Dawnmarch
+668|Pacto Umbral
+671|Fortalezas de Runeholt
+673|Vanguarda
+674|Patrulheiro
+675|Arcanista
+677|Místico
+678|Sombra
+680|Piqueira de Dawnmarch
+681|Tanque da linha de frente
+682|Segurar a linha
+683|Ganha um escudo de {shield} por 4 s e provoca os inimigos a até 2 casas por 2,5 s.
+685|Anão das colinas com machado
+686|Golpe do terremoto
+687|Golpeia o chão: {damage} de dano físico aos inimigos adjacentes e +30 de Armadura por 4 s.
+689|Arqueira élfica da floresta
+690|Atiradora
+691|Rajada de espinhos
+692|Dispara uma flecha em cada um dos 3 inimigos mais próximos: {damage} de dano físico.
+694|Acólito das tumbas
+695|Invocador
+696|Erguer Carcaça
+697|Ergue uma Carcaça com {huskHp} PV ao lado do inimigo mais próximo e cura o aliado mais ferido em {heal}.
+699|Patrulheiro errante
+700|Marca do caçador
+701|Um tiro perfurante no inimigo mais valioso: {damage} de dano físico. Ele fica marcado por 6 s e sofre +{amp%} de dano.
+703|Berserker orc
+704|Brigão
+705|Fúria de sangue
+706|Por 5 s ganha +{as%} de velocidade de ataque, e seus ataques atingem todos os inimigos adjacentes ao alvo com 50% do dano.
+708|Guardião arbóreo
+709|Raízes agarradoras
+710|Prende os inimigos a até 2 casas por {root} s e se cura em {heal} ao longo de 3 s.
+712|Ferreira de runas
+713|Suporte
+714|Runa protetora
+715|Dá aos 2 aliados com menos PV um escudo de {shield} por 4 s; quando acaba, cada escudo explode: {burst} de dano mágico aos inimigos adjacentes.
+717|Paladina radiante
+718|Curandeira da linha de frente
+719|Consagração
+720|Consagra uma área de raio 2 por 4 s: aliados curam {heal}/s, inimigos sofrem {damage} de dano mágico/s.
+722|Bruxa das sombras
+723|Conjuradora
+724|Sifão de almas
+725|Canaliza por 2 s no alvo: {damage} de dano mágico, curando-se em 50% disso. Um alvo morto pelo sifão se ergue como Carcaça aliada.
+727|Caçadora da clareira
+728|Assassina
+729|Salto ao luar
+730|Surge ao lado do inimigo com menos PV a até 4 casas e golpeia com {mult%} do dano de ataque; se matar, salta de novo na hora.
+731|Maelis, o Cinzento
+732|Arquimago Cinzento
+733|Barragem arcana
+734|6 projéteis arcanos divididos entre os inimigos a até 2 casas do alvo atual: {damage} de dano mágico cada.
+736|O Cavaleiro das Sombras
+737|Investida do perjuro
+738|Avança através do inimigo mais distante a até 4 casas: {damage} de dano físico a todos os inimigos na linha; ganha um escudo de 40% do dano causado.
+740|Golem de chamas
+741|Núcleo de magma
+742|Entra em erupção: {damage} de dano mágico a até 2 casas, queimadura de {burn}/s por 4 s e 25% menos dano sofrido por 4 s.
+744|o Dragão Ancião
+745|Conjurador lendário
+746|Vendaval de esporos
+747|Um cone de 3 casas: {damage} de dano mágico, prende por 1,5 s e cura em {heal} os aliados no cone. Passiva: uma vez, abaixo de 30% dos PV, fica invulnerável por 2 s e cura 30%.
+749|o Rei da Bigorna
+750|Brigão lendário
+751|Veredito das profundezas
+752|Salta para a casa que atinge mais inimigos: {damage} de dano físico em um raio de 1 casa e {stun} s de atordoamento.
+753|Carcaça
+754|Morto erguido
+755|Invocação
+756|O Rei Oco
+757|Último portador da Shardcrown
+758|Chefe final
+759|Partir os vivos
+760|Atinge todos os inimigos a até 2 casas com {damage} de dano físico e os congela por 1 s.
+761|Rei
+762|Doutrina da muralha de escudos
+763|Aliados adjacentes a um herói de Dawnmarch ganham +20 de Armadura e RM
+764|+45 de Armadura e RM; heróis de Dawnmarch ganham +15% de velocidade de ataque
+765|Preço de sangue
+766|Heróis Umbral se curam em 15% do dano causado
+767|30% de cura; cada inimigo morto ergue uma Carcaça aliada (máx. 3)
+768|Laço de raízes
+769|Heróis de Elderglade parados há 2 s regeneram 2% dos PV máximos por segundo
+770|4% por segundo, mais +20% de velocidade de ataque enquanto estão enraizados
+771|Baluarte rúnico
+772|Na primeira vez abaixo de 50% dos PV: um escudo rúnico de 25% dos PV máximos por 4 s
+773|Escudo de 45%; quando acaba, explode: 150 de dano mágico aos inimigos adjacentes
+774|Vanguardas ganham +25 de Armadura e RM
+775|+55 de Armadura e RM
+776|+100 de Armadura e RM
+777|Cada ataque dá +6% de velocidade de ataque (acumula 8 vezes)
+778|+12% por ataque
+779|Todos os aliados +15 de Poder mágico, Arcanistas +30
+780|Todos os aliados +30 de Poder mágico, Arcanistas +60
+781|Abaixo de 50% dos PV: +40% de velocidade de ataque e 10% de cura pelo dano
+782|+80% de velocidade de ataque e 20% de cura
+783|Todos os aliados +15 de RM e +2 de mana por segundo
+784|+30 de RM e +4 de mana por segundo
+785|No início do combate, as Sombras saltam para a fileira de trás do inimigo e ganham +30% de chance de crítico por 4 s
+786|Barragem dos céus
+787|iniciador
+788|carga
+789|Brannoc arremessa Lysa sobre o grupo mais denso de inimigos; caem três ondas de flechas.
+790|Brannoc usa a habilidade com Lysa a até 2 casas
+791|Sigilo da chuva de estrelas
+792|arma
+793|dispara
+794|A marca de Kael vira um Sigilo; Maelis chama seis estrelas sobre ele, que saltam para os vizinhos, e então o Sigilo implode.
+795|Maelis usa a habilidade enquanto o Sigilo de Kael está ativo
+796|Réquiem oco
+797|combustível
+798|amplificador
+799|Suas Carcaças são despedaçadas e as almas delas varrem o tabuleiro inteiro. Com Ser Morvane vivo, a onda bate 35% mais forte.
+800|Morrow começa com uma Carcaça; Vexmora usa a habilidade com 2 ou mais vivas
+801|Santuário de Solraiz
+802|âncora
+803|Uma árvore de luz cresce em volta de Oldbark: os aliados dentro dela se curam e sofrem 30% menos dano por 6 s, os inimigos ficam presos e queimam.
+804|Isolde usa a habilidade com Oldbark a até 2 casas
+805|Bigorna do abismo
+806|receptáculo
+807|Três marteladas reforjam Cinderheart em um Titã Derretido por 8 s: enorme, com escudo, e cada soco espirra fogo. Dagna acrescenta uma proteção.
+808|Thrain usa a habilidade com Cinderheart a até 3 casas
+809|O Santuário da Aurora
+810|O primeiro Fragmento caiu nos prados de Dawnmarch. Os saqueadores chegaram antes de você.
+811|Coração de Elderglade
+812|Sob as grandes raízes, alguma coisa anda bebendo do segundo Fragmento.
+813|A Fortaleza em Brasa
+814|Os anões lacraram esta forja com o terceiro Fragmento ainda queimando lá dentro.
+815|O Trono Oco
+816|O último Fragmento está na coroa de um rei que morreu há trezentos invernos.
+817|Grokka, o Devorador de Fragmentos
+818|Senhor da guerra dos saqueadores
+819|Ele engoliu um Fragmento inteiro. Que ainda está com fome.
+820|Pisoteia onde seus heróis estão mais juntos: 150 de dano e 0,9 s de atordoamento. Abaixo de metade da vida, ataca e pisoteia mais rápido.
+821|A Mata Podre
+822|O mais antigo dos Corrompidos
+823|A floresta se lembra de cada machado. Ele também.
+824|Raízes irrompem sob dois heróis: 170 de dano, prendem, envenenam e deixam uma Carcaça ao lado de cada um. Abaixo de metade da vida, pega três heróis, ganha um escudo e se cura por um tempo.
+825|A Forja Desatada
+826|Máquina sem dono
+827|Ninguém a acendeu. Ninguém consegue apagá-la.
+828|Despeja escória em quatro heróis: 330 de dano em cada um, 140 nos heróis ao lado. Abaixo de metade da vida, despeja cinco e queima todos a até 2 casas.
+829|Ajoelhe-se, ou vire parte da neve.
+830|Congela as duas fileiras mais cheias com 300 de dano e depois chama Carcaças congeladas. Com 60% e 28% de vida, sua coroa desperta: uma onda de gelo atinge todo o seu exército e ele fica mais rápido.
+831|A Marcha
+832|A estrada até o Trono Oco, como contam as canções.
+833|Inverno rigoroso
+834|Os inimigos têm 10% mais vida.
+835|Dentes mais afiados
+836|Os inimigos têm 8% mais dano de ataque.
+837|Guarda real
+838|Os chefes começam com um escudo de 20% da vida deles.
+839|Velhas feridas
+840|Você começa a campanha com 80 de vida.
+841|O último Juramento
+842|As escolhas de Fragmentos da Coroa oferecem dois em vez de três, e os inimigos ganham mais 8% de vida.
+843|Lasca
+844|Fragmento
+845|Coroa
+846|Pedra de amolar em brasa
+847|Seus heróis causam +12% de dano de ataque.
+848|Lasca de pedra protetora
+849|Seus heróis ganham +18 de Armadura e Resistência mágica.
+850|Seiva de cerne
+851|Seus heróis ganham +14% de PV máximos.
+852|Veio de mercúrio
+853|Seus heróis ganham +14% de velocidade de ataque.
+854|Mente acesa
+855|Seus heróis começam cada batalha com +25 de mana.
+856|Lente de vidro rúnico
+857|Seus heróis ganham +25 de Poder mágico.
+858|Moeda do mercador
+859|+2 de ouro no início de cada rodada.
+860|História do veterano
+861|Ganhe 6 XP agora e +1 XP a cada rodada.
+862|Juramento carmesim
+863|Seus heróis se curam em 12% do dano que causam.
+864|Coração de vidro gelado
+865|Os inimigos ficam resfriados nos primeiros 6 s: −35% de velocidade de ataque.
+866|Juramento ecoante
+867|Os Juramentos recarregam 40% mais rápido e causam +25% de dano.
+868|Invocador de tempestades
+869|Cada 5º ataque de um herói solta um raio em cadeia por 3 inimigos: {dmg} de dano mágico.
+870|Brasa da fênix
+871|O primeiro herói seu a cair em cada batalha se levanta com 50% dos PV.
+872|Tesouro do dragão
+873|Ganhe 14 de ouro agora. Juros máximos +2.
+874|Cota de espinhos
+875|Atacantes corpo a corpo sofrem {thorns} de dano mágico cada vez que acertam seus heróis.
+876|Estandarte da muralha de escudos
+877|Os heróis da sua fileira da frente começam com um escudo de 35% dos PV máximos por 8 s.
+878|Coroa dos muitos
+879|+1 no tamanho da equipe.
+880|Coroa do campeão
+881|Seu herói mais valioso luta com +60% de PV, +50% de dano de ataque e +50 de Poder mágico.
+882|Coroa da fome
+883|Cada vez que um inimigo cai, seus heróis ganham +10% de dano de ataque e +12 de Poder mágico, e curam 6% dos PV máximos.
+884|Coroa das estrelas cadentes
+885|A cada 5 s, três estrelas atingem inimigos aleatórios: {dmg} de dano mágico em um raio de 1 casa.
+886|Coroa do inverno
+887|No início da batalha, a unidade inimiga mais forte fica congelada por 3,5 s e seus heróis sofrem 25% menos dano por 8 s.
+888|A Coroa Partida
+889|Quando a Shardcrown se despedaçou sobre o Warhex, suas lascas caíram em todas as terras que lhe haviam jurado lealdade. Agora quatro potências marcham para a planície onde ela se partiu, cada uma certa de que quem tiver mais fragmentos será coroado. Estão erradas em quase todo o resto, mas concordam em uma coisa: quem decide é o Warhex.
+890|Uma expedição de cavaleiros, batedores e estudiosos que marchou para o leste em busca da Coroa e nunca voltou. Disciplinada, devota do sol e quase sem paciência.
+891|Um pacto de bruxos, berserkers e coisa pior, unido por uma única regra: tudo tem um preço, e quem paga é outra pessoa.
+892|A própria floresta viva, que manda seus elfos e guardiões arbóreos ao Warhex. Ela demora a se irritar, e demora ainda mais a perdoar.
+893|As fortalezas dos anões sob as montanhas, onde todo escudo é gravado com runas e todo rancor fica por escrito.
+894|A montanha não se mexe. Eu também não.
+895|Brannoc defendeu o Portão Nônuplo por três dias quando veio o Inverno Oco, e os cantores dos salões ainda discutem quantos trolls caíram ali. Seu machado foi forjado em volta de uma lasca da antiga Coroa; quando ele o desce, a casa inteira estremece.
+896|Cada flecha é uma semente. Algumas brotam.
+897|Lysa cresceu nas copas de Elderglade, onde as árvores ensinam paciência e os espinhos ensinam todo o resto. Suas flechas são cultivadas, não talhadas. Ela nunca perdoou Brannoc pela primeira vez que ele a arremessou, e desde então nunca lhe disse não.
+898|Eu não erro. Só ainda não escolhi.
+899|Um batedor de Dawnmarch que saiu sozinho dos ermos do leste, três estações depois de sua companhia ser dada como perdida. Kael marca a presa com uma flecha de sol que nunca se apaga, e Maelis lê essas marcas como um mapa de onde as estrelas devem cair.
+900|A dor é um tambor. Grokka dança.
+901|Grokka jurou seu sangue ao Pacto Umbral por um único motivo: prometeram a ele as maiores brigas. Quando a fúria o toma, as feridas deixam de importar e seu grande machado para de escolher alvos. É raro dois sobreviventes descreverem o mesmo orc.
+902|...Hm. Devagar, pequeninos. Primeiro as raízes.
+903|Oldbark era uma muda quando a Shardcrown estava inteira e um gigante cinzento quando ela se partiu. Fala pouco e se mexe menos ainda, mas, quando decide agir, a terra decide com ele: raízes irrompem do tabuleiro para segurar os inimigos enquanto uma casca nova fecha suas feridas.
+904|Bata enquanto está em brasa. Vale para o aço e para as pessoas.
+905|A melhor ferreira de runas das Fortalezas carrega a forja nas costas e o gênio à flor da pele. Suas runas protetoras pousam nos aliados como ferro que esfria e se inflamam quando enfim se quebram, então quem racha uma costuma se arrepender.
+906|Sua força? Não se preocupe. Vou cuidar bem dela.
+907|Expulsa da Torre Cinzenta por fazer as perguntas erradas, Vexmora respondeu a todas sozinha, no escuro. Ela suga as vítimas por um laço violeta e fica com o que tira. Quem ela liquida nem sempre continua caído: alguns se erguem como Carcaças e lutam por ela.
+908|As estrelas são pacientes. Eu não.
+909|Maelis é arquimago de Dawnmarch há mais tempo do que qualquer um de seus capitães está vivo. Ele estuda o céu como um general estuda um mapa e, com a marca de Kael como mira, consegue puxar uma constelação inteira sobre um único inimigo.
+910|O que resta quando a magia Umbral termina com um guerreiro caído. As Carcaças não sentem dor, não guardam rancor e não param.
+911|Segurem. A linha. SEGUREM.
+912|Tamsin era barqueira até os saqueadores queimarem sua balsa. Dawnmarch lhe deu um pique, um escudo-torre e uma única lição, e era tudo o que ela queria. Ela nunca deu um passo atrás em um campo de batalha, e os recrutas lutam melhor só porque ela notaria se fugissem.
+913|O descanso é um privilégio. Não o seu.
+914|Ninguém se lembra de quem era Morrow antes da máscara. Depois de cada batalha, o acólito percorre o campo com uma lanterna verde e faz a cada caído a mesma pergunta em voz baixa. A maioria diz que sim. A lanterna tem lugar para os outros.
+915|Fique na minha luz, e nada alcançará você.
+916|Isolde tirou da Corrupção uma muda de Solraiz quase morta dentro do próprio elmo, e desde então a floresta atende às suas preces. O chão que ela abençoa continua abençoado: a grama nasce entre as lajes onde ela esteve, mesmo no inverno.
+917|Você não vai me ouvir. Você não vai me ver.
+918|Elderglade manda flechas aos inimigos, e Ilyra a quem deu as ordens. Ela anda entre manchas de luar como se fossem cômodos da mesma casa, sempre em direção ao mais fraco, e não para no primeiro.
+919|Já fui cavaleiro. Agora sou a escuridão que os cavaleiros temem.
+920|Ser Morvane jurou proteger a Shardcrown com a vida, e cumpriu. O que se levantou depois ficou com a armadura, o temperamento de cavaleiro e nenhum dos votos. Ele conheceu o Rei Oco quando o rei tinha rosto, e é o único no Warhex sem curiosidade sobre o que há debaixo da coroa.
+921|*o som da porta de uma fornalha se abrindo*
+922|As Fortalezas construíram Cinderheart para carregar minério por túneis quentes demais para anões. Ele carregou minério por duzentos anos, até que uma lasca da Coroa caiu em sua fornalha e ele começou a ter opiniões. Dagna conversa com ele. Ela garante que ele escuta.
+923|Dormi por uma era. Me acorde com carinho.
+924|O que Elderglade chama de sua colina do norte são as costas de Mossfang. O Dragão Ancião se deitou antes de brotar a primeira árvore e não viu motivo para se levantar até a Coroa se partir com um barulho mal-educado. Seu hálito é pólen, esporos e um clima muito antigo.
+925|Ajoelhe-se diante da bigorna, ou seja moldado nela.
+926|Thrain Deepforge usa a coroa das Fortalezas porque foi ele quem a fez, e brande a bigorna real porque nenhum martelo sobreviveu a ele. Pretende reforjar a Shardcrown com as próprias mãos, desta vez direito. Já encontrou vários defeitos no trabalho original.
+927|Ele foi o último a usar a Shardcrown inteira, e a usava quando ela se partiu. Seu coração parou, seu reino congelou e sua corte jaz sob o gelo do lago do trono, mas as lascas cravadas em seu elmo não o deixam terminar de morrer. Cada Fragmento que você carrega já foi dele. Ele sente cada um voltar para casa.
+928|Três cópias de um herói se fundem em um herói de duas estrelas mais forte.
+929|Brannoc só arremessa Lysa quando ela está a até 2 casas dele.
+930|A marca de Kael vira um Sigilo quando Maelis está no tabuleiro. Mantenha os dois vivos.
+931|Guardar ouro rende juros: +1 a cada 10 de ouro, até +5 por rodada.
+932|Heróis de Elderglade se curam enquanto ficam parados. Plante-os na linha de frente.
+933|Com quatro heróis de Runeholt no tabuleiro, os escudos rúnicos se inflamam quando acabam.
+934|Todo inimigo morto pelo Sifão de almas se ergue como Carcaça do seu lado.
+935|Quem é da linha de frente fica na fileira mais perto do inimigo; arqueiros e magos, atrás.
+936|Aperte Espaço para lutar, D para renovar e F para comprar experiência.
+937|As casas que se acendem contra um chefe mostram onde o próximo golpe vai cair.
+938|Um chefe encerra cada quinta rodada. A caveira acima do tabuleiro mostra quanto falta.
+939|Os Fragmentos da Coroa duram a campanha inteira. Escolha o que combina com o exército que você já tem.
+940|Thrain pode martelar Cinderheart até virar um Titã Derretido. Mantenha os dois a até 3 casas e junte Dagna para uma proteção.
+941|Isolde e Oldbark fazem crescer juntos uma árvore de luz. Lute dentro do círculo dela.
+942|Vexmora e Morrow transformam Carcaças em uma onda de almas. Leve Morvane e ela bate 35% mais forte.
+943|O Rei Oco não sai do trono: se perder para ele, você pode tentar de novo enquanto tiver vida.
+944|Ao alcance
+945|{0} está a {1} casas (máx. {2})
+947|Sem limite de alcance
+948|Dispara com 2 Carcaças no tabuleiro
+949|Morvane amplifica a onda
+950|Dagna protege o Titã
+951|Batedores de Dawnmarch
+952|Patrulha do Estandarte Solar
+953|Vanguarda da Expedição
+954|Saqueadores Umbral
+955|Bando de guerra do Pacto
+956|Coro Oco
+957|Guardiões de Elderglade
+958|Sentinelas da Mata de Espinhos
+959|Caçadores do Bosque
+960|Bando de escudos de Runeholt
+961|Companhia Deepforge
+962|Guarda da Bigorna
+963|Carcaças erguidas
+964|Enxame de Carcaças
+965|Lendo a lista de recursos
+966|Erguendo o Warhex
+967|Pintando os heróis
+968|{0}. Aperte Lutar!
+969|{0} de juros
+970|{0} de sequência
+971|+{0} de ouro (incl. {1})
+972|+{0} de ouro
+973|Coloque heróis na sua metade do Warhex
+974|O tabuleiro está cheio: suba de nível para usar mais de {0}
+975|{0} vendido por {1} de ouro
+976|Vender por {0}◉
+977|Grade de calibração ativa: compare os centros das casas com sua base do Blender
+978|Grade de calibração desativada
+979|Não foi possível iniciar: {0}. Sirva a pasta por HTTP (npm start) e use um navegador com WebGL.
+980|{0} se une ao seu estandarte
+981|{0} sobe para {1}
+982|Nível {0}: {0} heróis no tabuleiro
+983|Sua vida. Se perder uma rodada, você sofre dano.
+984|Ouro. Juros: +1 a cada 10 guardados (máx. 5).
+985|Sequência de vitórias ou derrotas
+986|Velocidade do combate (S)
+987|Velocidade do combate: {0}×
+988|Como jogar (H)
+989|Como jogar
+990|Configurações e menu (Esc)
+991|Configurações e menu
+992|Traços
+993|Juramentos
+994|Heróis na sua metade despertam seus traços.
+995|{0} espera no banco
+996|Precisa de {0}
+997|Ligados · a até {0} casas
+998|Ligados · qualquer distância
+999|Fragmento da Coroa
+1000|Juramento
+1001|Gatilho:
+1002|{0} s de recarga
+1003|Nv.
+1004|Comprar 4 XP (F)
+1005|XP
+1006|Novas ofertas (D)
+1007|Renovar
+1008|Começar o combate (Espaço)
+1009|Lutar!
+1010|Vender por <b></b> de ouro
+1011|Ouro insuficiente
+1012|Seu banco está cheio
+1013|Você já está no nível máximo
+1014|Recrute primeiro um herói na loja
+1015|Cópias que você tem
+1016|Chefe
+1017|Toque em um herói e depois em uma casa para movê-lo, ou arraste
+1018|Arraste para posicionar · E ou solte na loja para vender
+1019|Ato {0}
+1020|Provação da Coroa {0}
+1021|Rodada {0}
+1022|Os despojos da guerra
+1023|{0} vitórias
+1024|{0} derrotas
+1025|{0} / {1} XP
+1026|Nível máx.
+1027|/ {0} no tabuleiro
+1028|Caiu
+1029|Termine primeiro a luta atual
+1030|Recrute heróis na loja, arraste-os para a sua metade do Warhex (as quatro fileiras mais perto de você) e aperte <b>Lutar!</b>. O combate é automático. Marche por <b>quatro atos de cinco rodadas</b>; cada um termina com um chefe, e para vencer é preciso derrotar o Rei Oco.
+1031|<b>Três cópias</b> de um herói se fundem em uma versão ★★ mais forte; três ★★ formam ★★★.
+1032|<b>Traços</b>: usar 2+ heróis de uma facção ou classe libera bônus (painel à esquerda).
+1033|<b>Fragmentos da Coroa</b>: depois de algumas rodadas e de cada chefe, você fica com uma de três relíquias. Cada uma muda o resto da campanha.
+1034|<b>Os chefes</b> marcam as casas que vão atacar. Ficam mais perigosos conforme a vida deles cai.
+1035|<b>Juramentos</b>: certos heróis lutam juntos em combo. Um laço brilhante indica que o vínculo está armado; um vermelho tracejado, que estão longe demais.
+1036|<b>Economia</b>: +5 de ouro por rodada, +1 a cada 10 de ouro guardado (máx. +5), +1 por vitória, mais por uma sequência.
+1037|<b>Na tela de toque:</b> toque em um herói para selecioná-lo e depois em uma casa ou lugar no banco para movê-lo (ou arraste). Toque em uma carta da loja para comprar; segure para ver detalhes. Toque em qualquer herói, traço, fragmento ou Juramento para saber mais.
+1038|Espaço
+1039|Lutar
+1040|Vender o herói sob o cursor
+1041|Velocidade
+1042|Comprar
+1043|Grade de hexágonos
+1044|Ajuda
+1045|Ver a demonstração dos Juramentos
+1046|Três exércitos prontos, um depois do outro. Sua campanha salva fica guardada.
+1047|Chefe derrotado
+1048|Vitória
+1049|Impasse
+1050|Derrota
+1051|campeão
+1052|Ele continua no trono. Recupere o fôlego e tente de novo.
+1053|Um Fragmento da Coroa jaz nas ruínas
+1054|Você perde <b>{0}</b> de vida
+1055|Toque para continuar
+1056|Clique para continuar
+1057|O Rei Oco caiu
+1058|Queda no Ato {0} · {1}, rodada {2}
+1059|A Coroa está inteira
+1060|Seu estandarte cai
+1061|rodadas vencidas
+1062|vida restante
+1063|Juramentos cumpridos
+1064|fragmentos obtidos
+1065|Provação da Coroa {0} liberada: {1}
+1066|Escolha na tela de título.
+1067|Sua marcha mais longa até agora
+1068|Marchar de novo
+1069|Tela de título
+1070|{0} casas
+1071|Corpo a corpo
+1072|Continuar
+1073|Nova campanha
+1074|Quatro atos. Quatro chefes. Uma Coroa.
+1075|Provação mais fácil
+1076|Provação mais difícil
+1077|Demonstração
+1078|Códice
+1079|Configurações
+1080|Como jogar
+1081|Dica
+1082|Um auto-battler original · Heróis e campos de batalha modelados no Blender · v2.0
+1083|Provação {0}
+1084|Rodada {0} · {1} de vida · {2} de ouro
+1085|As provações anteriores também valem.
+1086|<b>{0}</b> marcha
+1087|<b>{0}</b> marchas
+1088|<b>{0}</b> coroa
+1089|<b>{0}</b> coroas
+1090|rodada mais distante <b>{0}</b>
+1091|Não foi possível carregar essa campanha salva
+1092|Abandonar a campanha salva?
+1093|Clique de novo para recomeçar
+1094|Tudo
+1095|Fragmentos da Coroa
+1096|Habilidade
+1097|{0} de mana
+1098|Sem habilidade: as Carcaças apenas atacam o que estiver mais perto.
+1099|ouro
+1100|Cresce a cada ato
+1101|Os fragmentos são oferecidos depois das rodadas {0} e {1}. Cada um dura a campanha inteira.
+1102|Áudio
+1103|Geral
+1104|Combate
+1105|Interface
+1106|Ambiente
+1107|Ativar ou desativar todo o áudio
+1108|Gráficos
+1109|Qualidade
+1110|Baixa: mais nítida no celular, menos partículas
+1111|Jogo e conforto
+1112|Tremor da câmera
+1113|Números de dano
+1114|Reduzir clarões
+1115|Clarões mais suaves para quem é sensível à luz
+1116|Salvar e voltar ao título
+1117|Procurar outros
+1118|A Coroa cede
+1119|Algo brilha na poeira
+1120|Escolha um Fragmento da Coroa
+1121|O poder dele dura a campanha inteira.
+1122|Juramento inimigo
+1123|Guerra de bolas de neve! Comece uma batalha e assista.
+1124|Fim da guerra de bolas de neve
+1135|Lascas
+1136|Fragmentos
+1137|Coroas
+1138|Barragem dos céus e Sigilo da chuva de estrelas
+1139|Réquiem oco e o Titã Derretido
+1140|Santuário de Solraiz contra o Rei Oco
+1141|O Fragmento queima através dele
+1142|A casca se fecha sobre as feridas
+1143|O núcleo está aberto
+1144|A coroa desperta
+1145|O último inverno
+1146|Vida
+1147|Ataque
+1148|Velocidade de ataque
+1149|Alcance
+1150|Armadura
+1151|Resistência mágica
+1152|Mana
+1154|Alta
+1155|Baixa
+1156|Escudo
+1157|Dano
+1158|PV da Carcaça
+1159|Cura
+1160|Amplificação
+1161|Vel. de ataque
+1162|Prender
+1163|Explosão
+1164|Multiplicador
+1165|Queimadura
+1166|Atordoamento
+1167|parado
+1168|andar
+1169|atacar
+1170|habilidade
+1171|morte
+1172|barragem: mirar
+1173|barragem: arremessar
+1174|chuva de estrelas: canalizar
+1175|A coroa da tela de título sente frio em dezembro. Dê uns cutucões nela.
+1176|Até o Rei Oco tem um par de luvas. Ninguém teve coragem de comentar.

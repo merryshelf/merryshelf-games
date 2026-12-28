@@ -1,0 +1,495 @@
+630|Sáu thanh theo thứ tự cầu vồng, từ đỏ đến tím. Mỗi thanh kêu một nốt riêng, nên bé học màu sắc và âm thanh cùng lúc.
+631|Chiếc đàn piano đứng màu hồng. Nhấn từng phím để mò ra giai điệu, hoặc chạm “Sing” để nghe trọn một bài hát thiếu nhi.
+632|Chiếc đàn ghi-ta cam có hình ngôi sao. Mỗi lần chạm là nốt tiếp theo của một bài hát.
+633|Quay tay cầm, và cô vũ công nhỏ xoay tròn trong khi hộp chơi nhạc. Đóng nắp lại là cô trốn đi.
+634|Sáu khối có in hình, xếp thành tháp. Đẩy đổ chúng rồi xem tháp tự xếp lại.
+635|Chiếc hộp gỗ có các lỗ hình khác nhau. Thả hình tròn, hình vuông và hình tam giác vào, và đọc tên từng hình.
+636|Các vòng xếp chồng màu cầu vồng, to ở dưới, nhỏ ở trên. Tháo ra rồi xếp lại theo đúng thứ tự.
+637|Ba chú gấu vẽ màu: to, vừa và nhỏ. Chú này trốn trong chú kia, nên bé dễ hiểu các từ chỉ kích cỡ.
+638|Bốn hàng hạt nhiều màu. Đẩy từng hạt một và đếm theo bằng tiếng Anh, đến mười hai.
+639|Một cốc bút sáp màu. Cây nào cũng nhảy ra và vẽ một vòng màu của mình trong không trung.
+640|Xoay quả địa cầu và lắng nghe: khi nó dừng, bạn nghe tiếng một con vật từ nơi nào đó trên thế giới.
+641|Chiếc kính thiên văn tím có ba chân. Nhìn vào là sao phủ kín màn hình.
+642|Ấm trà xanh cùng tách và bánh quy trên khay. Nó tự rót trà cho bạn. Rất hợp để tập nói “please” (làm ơn) và “thank you” (cảm ơn).
+643|Nhấn các nút màu, rồi mở ngăn kéo để thấy tiền xu. Giờ bé có thể chơi bán hàng ngay trong tiệm đồ chơi.
+644|Trong tiệm có bốn cô búp bê, mặc váy hồng, vàng, xanh lá và tím. Các cô vẫy tay chào và rất thích nhảy múa.
+645|Ngôi nhà hồng có bốn phòng đầy đủ đồ đạc. Gõ cửa là búp bê nhảy lên vui sướng, hoặc bạn có thể bật đèn.
+646|Cốc, cốc! Có thể một chú mèo, chú chó hay cô búp bê sẽ trả lời. Đèn ở cửa sổ cũng bật được.
+647|Lâu đài đá có các tháp đỏ, tím và xanh. Cổng hạ xuống trong cơn mưa giấy màu.
+648|Chuồng trại đỏ có cô bò và chú heo ở cửa. Hai bạn thay phiên nhau: bò nói moo, heo nói oink.
+649|Bãi đỗ xe nhiều tầng có đường dốc nối các tầng. Cho từng chiếc xe chạy xuống và nghe tiếng còi bíp bíp.
+650|Ngọn núi có căn nhà gỗ, thác nước, lửa trại và một chú gấu. Một chiếc xe jeep chạy dọc con đường quanh co xuống tận chân núi.
+651|Hiệp sĩ trong bộ giáp sáng bóng. Hiệp sĩ biết đi, nhảy và reo hò.
+652|Chàng Viking râu rậm, đội mũ lông. Khỏe mạnh, nhưng lúc nào cũng vui vẻ cổ vũ bạn.
+653|Cậu phù thủy nhỏ dưới chiếc mũ tím thật to.
+654|Chú robot tươi cười có đèn trên đầu. Robot đi, nhảy múa và tháo rời được để bạn lắp lại. Một chú robot gỗ cũng làm được những trò ấy.
+655|Quả bóng bãi biển sọc màu, mỗi lần nảy lại thấp hơn, y như bóng thật. Còn có bóng hồng và bóng xanh lá nữa.
+656|Quả bóng đá đen trắng. Tiếng Anh ở Anh gọi nó là “football”.
+657|Con diều bốn màu có đuôi ruy băng. Diều đung đưa trong gió.
+658|Chiếc xô hồng với xẻng xanh. Xúc ba lần là cát bay tung tóe.
+659|Vặn dây cót rồi thả ra. Nó quay thật nhanh, bắt đầu lảo đảo rồi từ từ dừng lại.
+660|Món đồ chơi nhún to có đôi tai thỏ. Ngoài đời bạn ngồi lên và nắm lấy hai tai. Ở đây nó nhún nhảy, xoay tròn và có nhiều màu.
+661|Chú ngựa gỗ trên đế bập bênh xanh, có yên đỏ. Ngựa đu tới đu lui, mỗi lần chậm hơn một chút.
+662|Hộp quà rung rinh, bật mở và lộ ra một món đồ chơi bất ngờ. Mở lần nữa, có thể bạn sẽ được món khác.
+663|Quả bóng vặn mở được. Hãy đoán trước: “What is inside?” (Bên trong có gì?)
+664|Vặn núm ba lần là một món đồ chơi rơi ra. Không cần tiền xu.
+665|Ngôi nhà nhỏ, hai cái cây và người tuyết dưới lớp kính. Lắc để tuyết rơi.
+666|Ngôi sao vàng xoay tròn và lấp lánh. Rất hợp để chúc ngủ ngon.
+667|Chiếc lọ trắng nắp xanh. Mở ra là các chấm màu bật lên.
+668|Củ cà rốt cam to có lá xanh. Cắn năm miếng là hết, rồi nó lại hiện ra.
+669|Tròn, đỏ, có cuống xanh. Đây là trái cây hay rau? Một câu hỏi hay cho các bé lớn hơn.
+670|Đỏ, ngọt và nhọn ở phần dưới.
+671|Miếng phô mai vàng có lỗ. Hãy cho chuột xem nhé.
+672|Bánh burger tháo rời được: bánh mì, xà lách, thịt, phô mai, cà chua và lại bánh mì. Đọc tên từng lớp khi xếp.
+673|Kem hồng trong ốc quế. Đây cũng là đáp án cho một câu đố của Cô Cú: “What is cold and sweet?” (Cái gì vừa lạnh vừa ngọt?)
+674|Kem trong ly cao, trên cùng có quả anh đào.
+675|Bánh donut hồng rắc cốm màu, có lỗ ở giữa.
+676|Chiếc bánh cupcake nhỏ trong giấy gói hồng trắng. Cô Cú dùng bánh cupcake trong trò tập đếm.
+677|Bánh nhiều tầng có nến. Hãy hát “Happy birthday” trước khi cắn một miếng.
+678|Đồ chơi kinh điển cho trẻ em và cách chúng hoạt động
+679|Khối gỗ, hộp nhạc, ngựa bập bênh: có những món đồ chơi không bao giờ lỗi thời. Đây là <1>49 món đồ chơi kinh điển và đồ ăn đồ chơi</1> với tên tiếng Anh và tiếng Việt, hình dáng và cách hoạt động của chúng ở <2>Tiny Wonder Toy Shop</2>.
+680|Muốn bé chạm vào cả 49 món đồ chơi trong 3D và nghe tên tiếng Anh của chúng? Hãy chơi <1>Tiny Wonder Toy Shop</1> miễn phí trên trình duyệt. Không quảng cáo, không cần tải về.
+681|Đồ chơi âm nhạc
+682|Trống đồ chơi màu đỏ có hai dùi
+683|Đây là một chiếc trống đỏ. Tùng, tùng, tùng!
+684|Đàn xylophone đồ chơi màu cầu vồng có hai dùi
+685|Đây là một chiếc đàn xylophone cầu vồng. Tinh, tinh, tinh!
+686|Đàn piano đồ chơi màu hồng
+687|Đây là một chiếc piano hồng. Bạn có thể chơi một bài hát.
+688|Đàn ghi-ta đồ chơi màu cam
+689|Đây là một chiếc ghi-ta đồ chơi. Ghi-ta có dây đàn.
+690|Hộp nhạc màu hồng có cô vũ công
+691|Đây là một chiếc hộp nhạc hồng. Hãy nghe nhạc!
+692|Đồ chơi xếp hình và học tập
+693|Sáu khối đồ chơi nhiều màu xếp thành tháp
+694|Đây là những khối đồ chơi. Mình cùng xây tháp nào!
+695|Hộp gỗ thả hình
+696|Đây là hộp thả hình. Tròn, vuông, tam giác!
+697|Vòng xếp chồng màu cầu vồng
+698|Đây là những chiếc vòng cầu vồng. Đỏ, cam, vàng, xanh lá, xanh dương, tím!
+699|Ba chú gấu lồng nhau màu đỏ, xanh và vàng
+700|Đây là những chú gấu lồng vào nhau. To, vừa, nhỏ!
+701|Bàn tính gỗ có hạt nhiều màu
+702|Đây là một chiếc bàn tính. Mình cùng đếm hạt nào!
+703|Cốc bút sáp màu
+704|Đây là những cây bút sáp màu. Mình cùng vẽ tranh nào!
+705|Quả địa cầu đồ chơi trên giá
+706|Đây là một quả địa cầu tròn. Đây là thế giới của chúng ta.
+707|Kính thiên văn đồ chơi màu tím trên giá ba chân
+708|Đây là một chiếc kính thiên văn tím. Hãy ngắm mặt trăng và các vì sao.
+709|Gõ trống, chơi piano hoặc mở hộp nhạc ở <1>Tiny Wonder Toy Shop</1> và nghe tên tiếng Anh của chúng.
+710|Trò chơi đóng vai
+711|Ấm trà đồ chơi màu xanh cùng tách và bánh quy
+712|Đây là một chiếc ấm trà xanh. Bạn uống chút trà nhé?
+713|Máy tính tiền đồ chơi màu xanh ngọc
+714|Đây là một chiếc máy tính tiền đồ chơi. Hãy nhấn các nút!
+715|Búp bê đồ chơi mặc váy hồng, tóc đỏ
+716|Đây là một cô búp bê mặc váy hồng. Cô ấy có mái tóc đỏ.
+717|Nhà búp bê màu hồng mở ra có bốn phòng
+718|Đây là một ngôi nhà búp bê hồng. Các búp bê sống ở đây.
+719|Ngôi nhà đồ chơi màu xanh lá và cam
+720|Đây là một ngôi nhà cao. Ngôi nhà có cửa ra vào và cửa sổ.
+721|Lâu đài đồ chơi có các tháp nhiều màu
+722|Đây là một lâu đài lớn. Vua và hoàng hậu sống ở đây.
+723|Chuồng trại đồ chơi màu đỏ có bò và heo
+724|Đây là một chuồng trại đỏ. Bò và heo sống ở đây.
+725|Bãi đỗ xe đồ chơi có đường dốc
+726|Đây là một ga-ra đồ chơi. Xe đỗ ở đây.
+727|Ngọn núi đồ chơi có nhà gỗ và thác nước
+728|Đây là một ngọn núi đồ chơi. Xe jeep chạy lên rồi chạy xuống.
+729|Hiệp sĩ đồ chơi mặc áo giáp
+730|Đây là một hiệp sĩ dũng cảm. Hiệp sĩ sống trong lâu đài.
+731|Người Viking đồ chơi có râu
+732|Đây là một người Viking khỏe mạnh. Ông ấy có bộ râu to.
+733|Phù thủy đồ chơi đội mũ tím
+734|Đây là một phù thủy nhỏ. Nhìn chiếc mũ tím to chưa kìa!
+735|Robot đồ chơi tím vàng đang cười
+736|Đây là một chú robot vui vẻ. Robot biết đi.
+737|Đồ chơi vận động và ngoài trời
+738|Bóng bãi biển có sọc
+739|Đây là một quả bóng bãi biển. Bóng nảy lên.
+740|Quả bóng đá đen trắng
+741|Đây là một quả bóng đá. Bạn có thể đá bóng.
+742|Con diều đồ chơi màu cầu vồng
+743|Đây là một con diều cầu vồng. Diều bay trong gió.
+744|Chiếc xô đồ chơi màu hồng với xẻng xanh
+745|Đây là một chiếc xô hồng. Bạn có thể đào cát.
+746|Con quay nhiều màu
+747|Đây là một con quay. Nó quay tít mù!
+748|Thỏ nhún màu hồng để ngồi lên
+749|Đây là một chú thỏ nhún màu hồng. Bạn có thể ngồi lên và nhún!
+750|Ngựa gỗ bập bênh
+751|Đây là một con ngựa bập bênh. Ngựa đu tới đu lui.
+752|Những điều bất ngờ
+753|Hộp quà đỏ thắt ruy băng vàng
+754|Đây là một món quà đỏ. Bên trong có gì?
+755|Bóng bất ngờ màu hồng trong suốt có gà con bên trong
+756|Đây là một quả bóng bất ngờ. Bên trong có gì?
+757|Máy bán đồ chơi màu hồng
+758|Đây là một chiếc máy đồ chơi hồng. Vặn núm để lấy một món đồ chơi!
+759|Quả cầu tuyết có ngôi nhà và người tuyết
+760|Đây là một quả cầu tuyết. Lắc đi để tuyết rơi!
+761|Ngôi sao đồ chơi màu vàng
+762|Đây là một ngôi sao vàng. Sao sáng vào ban đêm.
+763|Chiếc lọ trắng có nắp xanh
+764|Đây là một chiếc lọ trắng. Mở nắp ra nào!
+765|Đồ ăn đồ chơi
+766|Củ cà rốt đồ chơi màu cam
+767|Đây là một củ cà rốt cam. Thỏ thích cà rốt.
+768|Quả cà chua đồ chơi màu đỏ
+769|Đây là một quả cà chua đỏ. Cà chua hình tròn.
+770|Quả dâu tây đồ chơi màu đỏ
+771|Đây là một quả dâu tây đỏ. Dâu tây rất ngọt.
+772|Miếng phô mai vàng có lỗ
+773|Đây là phô mai vàng. Chuột thích phô mai.
+774|Bánh burger đồ chơi có phô mai, cà chua và xà lách
+775|Đây là một chiếc burger to. Măm, măm, măm!
+776|Kem ốc quế màu hồng
+777|Đây là kem hồng. Kem rất lạnh.
+778|Ly kem đồ chơi màu hồng trắng
+779|Đây là một ly kem hồng. Kem vừa lạnh vừa ngọt.
+780|Bánh donut hồng rắc cốm màu
+781|Đây là một chiếc bánh donut hồng. Bánh donut rất ngọt.
+782|Bánh cupcake trong giấy gói hồng trắng
+783|Đây là một chiếc bánh cupcake nhỏ. Trên bánh có một quả anh đào.
+784|Bánh sinh nhật có nến
+785|Đây là một chiếc bánh sinh nhật. Chúc mừng sinh nhật!
+786|Mỗi loại đồ chơi giúp bé luyện gì
+787|Loại đồ chơi
+788|Điều bé luyện tập
+789|Từ để dùng
+790|Nghe và nhịp điệu
+791|Đồ chơi xếp hình
+792|Hình dạng, kích cỡ và tập đếm
+793|Nói chuyện và chờ đến lượt
+794|Đồ chơi ngoài trời
+795|Động từ
+796|Đoán và đặt câu hỏi
+797|Màu sắc và mùi vị
+798|“Shape sorter” là gì?
+799|Là chiếc hộp có các lỗ hình khác nhau. Bé tìm lỗ vừa với từng khối. Trong tiệm nó được gọi là “shape box” (hộp thả hình).
+800|“Nesting toys” là gì?
+801|Là những món đồ chơi rỗng nhiều cỡ, lồng vừa vào nhau, như ba chú gấu lồng nhau trong tiệm.
+802|Tôi có thể mua những món đồ chơi này không?
+803|Không. Chúng là một phần của trò chơi miễn phí, và trong tiệm không có gì phải trả tiền.
+804|Hãy chơi với những món này ở <1>Tiny Wonder Toy Shop</1> và nghe tên tiếng Anh của chúng. Đây là tiệm đồ chơi 3D miễn phí cho các bé, không quảng cáo, không cần tải về và không cần đăng nhập.
+805|31 con vật có hình, tiếng kêu trong tiếng Anh, mỗi con một câu đơn giản, và câu đố để chơi cùng nhau.
+806|Tiny Wonder Toy Shop: game đồ chơi 3D miễn phí cho bé, không quảng cáo
+807|Game tiệm đồ chơi 3D miễn phí cho bé 2–5 tuổi: 105 món đồ chơi biết nói tên mình bằng tiếng Anh. Không quảng cáo, không cần tải về, không cần biết đọc, không thể thua.
+808|Game tiệm đồ chơi 3D miễn phí cho trẻ mầm non (2–5 tuổi). Đây là một thùng đồ chơi 3D tương tác: lấy bất kỳ món nào trong 105 món đồ chơi ảo xuống khỏi kệ, chơi với nó và nghe tên bằng tiếng Anh. Không quảng cáo, không cần tải về, không cần tài khoản.
+809|Giáo dục, khám phá
+810|Bé có thể chơi Tiny Wonder Toy Shop trên Smart TV hoặc bằng tay cầm không?
+811|Có. Hãy mở trang này trong trình duyệt web của TV. Không có ứng dụng nào phải tải và không cần đăng nhập. Trên điều khiển TV, các phím mũi tên để đi, OK để lấy đồ chơi và Quay lại để lùi về. Tay cầm chơi game cũng dùng được, qua Bluetooth hoặc dây, nếu trình duyệt nhận ra. Trình duyệt trên Smart TV mỗi loại một khác, và phải hiển thị được trang 3D (WebGL).
+812|Có đếm giờ hay có thể thua không?
+813|Không. Đây là trò chơi nhẹ nhàng, không thể thua, cho bé 2–5 tuổi. Không đếm giờ, và trả lời sai không bao giờ bị phạt: Cô Cú nói “Try again!” (Thử lại nào!) hoặc chỉ chỗ món đồ chơi.
+814|Bé có cần biết đọc không?
+815|Không. Các nút là hình ảnh và từ ngữ được đọc thành tiếng.
+816|Bé sẽ nghe những từ tiếng Anh nào?
+817|Tên của 105 món đồ chơi, mỗi món kèm một câu ngắn, bằng giọng Anh Mỹ. Năm trò chơi nhỏ của Cô Cú thêm màu sắc, câu đố, tập đếm và chỉ hướng. Rất hợp cho những từ tiếng Anh đầu tiên ở nhà và cho các bé học tiếng Anh như ngôn ngữ thứ hai. Có thể tắt giọng nói.
+818|Trò chơi dành cho lứa tuổi nào?
+819|Trẻ mầm non, 2–5 tuổi. Bé không cần biết đọc hay biết chút tiếng Anh nào để bắt đầu.
+820|Đây có phải game thu ngân hay bán hàng không?
+821|Không. Không có khách hàng, không có giá và không có quầy thanh toán. Đây là tiệm đồ chơi ảo, nơi bé lấy đồ chơi xuống khỏi kệ và chơi với chúng.
+822|Giá bao nhiêu?
+823|Không mất gì cả. Đây là game trực tuyến miễn phí trên trình duyệt, và trong tiệm không có gì để mua.
+824|Có quảng cáo hay trò chuyện không?
+825|Không. Không có quảng cáo trong game lẫn trên trang này, và không có trò chuyện.
+826|Có cần tải về hay tạo tài khoản không?
+827|Không. Game chạy trên trình duyệt, không phải cài ứng dụng và không cần đăng ký. Trang tải khoảng 20 MB, nên hãy dùng Wi-Fi cho lần đầu.
+828|Game lưu gì về con tôi?
+829|Không lưu gì cả. Game không bao giờ hỏi tên hay địa chỉ email, và không lưu tiến trình. Vào tháng Mười Hai, nó chỉ ghi nhớ trên chính thiết bị của bạn rằng bí mật Giáng Sinh đã được tìm thấy hay chưa. Xem thêm trong chính sách quyền riêng tư của chúng tôi.
+830|Bên trong tiệm đồ chơi hai tầng sáng sủa với tháp thú bông và cầu trượt
+831|Tải khoảng 20 MB, nên dùng Wi-Fi là tốt nhất. Có âm thanh.
+832|Đi lại bằng các nút mũi tên trên màn hình, hoặc phím mũi tên trên bàn phím.
+833|Chạm vào món đồ chơi bất kỳ để lấy xuống khỏi kệ. Hãy bóp, mở, tháo rời hoặc lên dây cót cho nó.
+834|Chạm vào Cô Cú ở góc trên bên trái để chơi các trò của cô.
+835|Nút ngôi nhà ở góc dưới bên trái đưa bạn trở lại cửa.
+836|Các nút ở góc trên bên phải bật hoặc tắt giọng tiếng Anh và nhạc.
+837|Thùng đồ chơi 3D tương tác
+838|Tiệm có hai tầng, nhìn từ tầm mắt của trẻ em. Món nào cũng lấy xuống được và biết làm gì đó: mở ra, lên dây cót, hát, chạy đi hoặc tháo rời. Còn có quà, hộp, xếp hình và sách để mở.
+839|Những từ tiếng Anh đầu tiên
+840|Món đồ chơi nào cũng nói tên mình, và các từ sáng lên trên tấm thẻ khi được đọc. Nhờ vậy bé làm quen từ vựng tiếng Anh một cách nhẹ nhàng, dù là những từ tiếng Anh đầu tiên hay đang học tiếng Anh như ngôn ngữ thứ hai (ESL). Năm trò chơi của Cô Cú là tìm đồ chơi, màu sắc, câu đố, tập đếm và truy tìm kho báu.
+841|Chơi nhẹ nhàng, không thể thua
+842|Không có gì hối thúc bé. Bé có thể đi loanh quanh, cầm một món lên, đặt lại rồi lấy món khác, hoặc chỉ nghe nhạc. Nếu bé cần thời gian cho một câu hỏi của Cô Cú, cô sẽ hỏi lại và gợi ý.
+843|Chi phí, quảng cáo và quyền riêng tư
+844|Không mất gì cả. Game không bao giờ hỏi tên hay địa chỉ email, và không lưu tiến trình. Vào tháng Mười Hai, nó chỉ ghi nhớ trên chính thiết bị của bạn rằng bí mật Giáng Sinh đã được tìm thấy hay chưa. Xem thêm trong <1>chính sách quyền riêng tư</1> của chúng tôi.
+845|Gặp gỡ các món đồ chơi
+846|Món nào cũng có một cái tên, một câu nói và một trò riêng. Đây là mười món trong số đó. Xem <1>cả 105 tên đồ chơi có hình</1>, hoặc đọc về <2>các con vật</2>, <3>các phương tiện</3> và <4>đồ chơi kinh điển</4>.
+847|Xe cứu hỏa đồ chơi màu đỏ
+848|Tàu hỏa hơi nước đồ chơi nhiều màu
+849|Robot đồ chơi màu xanh ngọc và cam
+850|Từ vựng liên quan và hướng dẫn cho cha mẹ
+851|Hướng dẫn cho cha mẹ: từ tiếng Anh đầu tiên và trò chơi
+852|105 tên đồ chơi bằng tiếng Anh cho bé
+853|Tên và tiếng kêu của 31 con vật
+854|25 tên phương tiện cho bé
+855|Hướng dẫn về đồ chơi kinh điển và đồ ăn đồ chơi
+856|Từ tiếng Anh đầu tiên cho bé: hướng dẫn Tiny Wonder cho cha mẹ
+857|Tiny Wonder: hướng dẫn cho cha mẹ
+858|Tiny Wonder Toy Shop là tiệm đồ chơi 3D miễn phí cho trẻ mầm non (2–5 tuổi) đang học tiếng Anh, dù là tiếng mẹ đẻ hay ngôn ngữ thứ hai (ESL). Tiệm nói <1>hơn 700 từ và câu ngắn</1>, và bé không cần biết đọc để chơi.
+859|Bé sẽ nghe thấy gì
+860|Khi bé cầm một món đồ chơi, tiệm gọi tên nó rồi nói một điều đơn giản về nó: “Elephant. It’s a blue elephant. An elephant has big ears.” (Voi. Đây là một con voi xanh. Voi có đôi tai to.) Các từ sáng lên trên tấm thẻ khi được đọc. Nhiều món còn đi kèm một chữ cái, như “G is for giraffe.” (G là giraffe, hươu cao cổ.)
+861|Năm trò chơi của Cô Cú
+862|Trò chơi
+863|Cô Cú nói gì
+864|Bé luyện gì
+865|Tìm đồ chơi
+866|Tên đồ vật
+867|Tìm màu
+868|Màu sắc đi với danh từ
+869|Đoán xem ai
+870|Nghe và suy nghĩ
+871|Đếm
+872|Con số
+873|Truy tìm kho báu
+874|Chỉ hướng, như lên và xuống
+875|Trả lời sai không bao giờ bị phạt. Cô Cú nói “Try again!” (Thử lại nào!) hoặc chỉ chỗ món đồ chơi.
+876|Các từ trong tiệm
+877|Để xem món đồ chơi ứng với từng từ, hãy mở <1>tên đồ chơi có hình</1>.
+878|Chủ đề
+879|Từ
+880|Con vật
+881|Những thứ biết chạy
+882|Âm nhạc và vui chơi
+883|Nhà cửa và con người
+885|Hình dạng và kích cỡ
+886|Từ về cơ thể
+887|Cách chơi cùng nhau
+888|Hỏi về món đồ chơi trước cả Cô Cú: “Can you find the red car?” (Con tìm được chiếc ô tô đỏ không?)
+889|Cùng nói câu đó sau khi tiệm đọc xong.
+890|Để bé làm Cô Cú và đặt câu hỏi cho bạn.
+891|Sau đó, hãy tìm những thứ giống thế ở nhà: thứ gì đó tròn, thứ gì đó màu xanh dương, thứ gì đó kêu “beep, beep”.
+892|Thông tin thực tế cho cha mẹ
+893|Trong tiệm không có quảng cáo, không cần tài khoản và không có gì để mua. Cũng không có trò chuyện.
+894|Tiệm không lưu gì về con bạn. Vào tháng Mười Hai, nó chỉ ghi nhớ trên chính thiết bị của bạn rằng bí mật Giáng Sinh đã được tìm thấy hay chưa.
+895|Trang tải khoảng 20 MB, nên hãy dùng Wi-Fi cho lần đầu.
+896|Dùng được với màn hình cảm ứng, chuột, phím mũi tên, tay cầm hoặc điều khiển TV.
+897|Bé có cần biết tiếng Anh không?
+898|Không. Từ nào cũng đi kèm một món đồ chơi mà bé nhìn thấy và chạm vào được.
+899|Giọng nói có nói được ngôn ngữ khác không?
+900|Không, hiện chỉ có tiếng Anh.
+901|Hãy cùng bé mở <1>Tiny Wonder Toy Shop</1> và để bé chọn món đồ chơi đầu tiên. Đây là tiệm đồ chơi 3D miễn phí trên trình duyệt cho trẻ mầm non, không quảng cáo, không cần tải về và không cần đăng nhập.
+902|Tên đồ chơi bằng tiếng Anh: 105 hình và game 3D miễn phí
+903|Học 105 tên đồ chơi bằng tiếng Anh qua hình ảnh và câu đơn giản, rồi nghe từng món tự nói tên trong game 3D miễn phí. Cho trẻ mầm non và người học tiếng Anh.
+904|Tên đồ chơi bằng tiếng Anh, có hình và game 3D miễn phí
+905|Tên đồ chơi tiếng Anh
+906|Chiếc ô tô gia đình màu đỏ có bốn bánh. Nhấn còi để nghe beep, beep, rồi cho xe chạy một vòng. Trong tiệm còn có một chiếc xanh lá và một chiếc xanh dương.
+907|Thấp, đỏ và nhanh, với bánh sau thật to. Tiếng động cơ của nó cao hơn các xe khác.
+908|Xe cảnh sát đen trắng có huy hiệu vàng trên cửa. Bật còi hụ là đèn nháy đỏ và xanh.
+909|Chiếc taxi vàng. Hãy đóng vai tài xế và hỏi bé: “Where would you like to go?” (Bạn muốn đi đâu?)
+910|Chiếc xe tải xanh lá chắc chắn có tiếng còi trầm. Hãy tìm cả những chiếc màu cam, tím và vàng.
+911|Chiếc xe cứu hỏa đỏ to. Bật còi hụ là xe phun nước và đèn nhấp nháy.
+912|Chiếc xe jeep đỏ mui trần có lốp đen dày. Xe bấm còi, phóng đi rồi quay lại.
+913|Chiếc xe máy xanh lá có động cơ sáng bóng. Trong tiếng Anh, xe máy kêu vroom, vroom.
+914|Chiếc xe scooter xanh ngọc yên tròn, giống trong phim Ý. Xe có hai bánh và tiếng còi nhỏ, cao.
+915|Xe ba bánh đỏ có yên vàng. Hãy đếm bánh xe: một bánh trước và hai bánh sau là ba.
+916|Xe kéo gỗ xanh lá chở đầy khối màu. Tháo ra rồi lắp từng mảnh lại.
+917|Chiếc máy xúc vàng chạy bánh xích. Cánh tay dài hạ xuống rồi nâng lên, đất bay khắp nơi.
+918|Máy kéo nông trại có bánh sau khổng lồ và gầu xúc phía trước. Nó vừa chạy vừa xúc đất được.
+919|Đầu máy hơi nước đỏ, vàng và xanh. Kéo còi để nghe choo, choo và xem khói bay ra.
+920|Chiếc thuyền đỏ trắng có chú gấu nhỏ trên khoang. Thuyền dập dềnh trên sóng.
+921|Chiếc thuyền buồm nhỏ có cánh buồm trắng cam. Thuyền không có động cơ, vì gió làm hết việc.
+922|Tàu ngầm vàng có cửa sổ tròn. Chân vịt quay, kính tiềm vọng nhìn quanh và bong bóng nổi lên.
+923|Trực thăng xanh ngọc có ngôi sao vàng. Cánh quạt quay, trực thăng bay thẳng lên rồi hạ xuống.
+924|Máy bay cam có hai cặp cánh vàng. Máy bay cất cánh và nhào lộn trọn một vòng.
+925|Khinh khí cầu sọc có chú gấu tí hon trong giỏ. Hãy cho nó nảy, xoay và vẫy tay chào gấu.
+926|Tên lửa gỗ có cánh đỏ. Tên lửa rung lên, phóng đi trong làn mưa tia lửa rồi đáp xuống.
+927|Chú robot xanh ngọc và cam này tự gập mình thành ô tô, từng phần một. Nhấn nút lần nữa là nó đứng dậy thành robot.
+928|Robot tím biến thành máy bay. Khi là máy bay nó nhào lộn một vòng, khi là robot nó bật nhảy như tên lửa.
+929|Robot đỏ biến thành xe cứu hỏa có thang trên nóc. Ở cả hai hình dạng nó đều có còi hụ.
+930|Chú robot khỏe nhất. Cánh tay giơ cao của nó biến thành gầu máy xúc.
+931|Tên đồ chơi bằng tiếng Anh, có hình
+932|Đây là <1>105 món đồ chơi với tên tiếng Anh</1> và hình của từng món. Tất cả đều đến từ <2>Tiny Wonder Toy Shop</2>, game 3D miễn phí nơi bé có thể cầm từng món lên, chơi với nó và nghe đọc tên. Chạm vào một hình để đọc thêm về món đồ chơi đó.
+933|Muốn bé chạm vào và nghe tên từng món đồ chơi trong 3D? Hãy chơi <1>Tiny Wonder Toy Shop</1> miễn phí trên trình duyệt. Không quảng cáo, không cần tải về.
+934|Con vật đồ chơi
+935|31 con vật, từ nông trại đến biển cả. Xem <1>tên và tiếng kêu của các con vật</1> để biết mỗi con nói gì và làm gì.
+936|Ô tô, tàu hỏa và máy bay đồ chơi
+937|25 món đồ chơi biết chạy, nổi hoặc bay. Đọc thêm ở <1>tên các phương tiện cho bé</1>.
+938|Ô tô đồ chơi màu đỏ
+939|Xe đua đồ chơi màu đỏ có bánh to
+940|Xe cảnh sát đồ chơi đen trắng
+941|Taxi đồ chơi màu vàng
+942|Xe tải đồ chơi màu xanh lá
+943|Xe jeep đồ chơi màu đỏ
+944|Xe máy đồ chơi màu xanh lá
+945|Xe scooter đồ chơi màu xanh ngọc
+946|Xe ba bánh đồ chơi màu đỏ có yên vàng
+947|Xe kéo đồ chơi màu xanh lá chở đầy khối
+948|Máy xúc đồ chơi màu vàng
+949|Máy kéo đồ chơi có gầu xúc phía trước
+950|Thuyền đồ chơi đỏ trắng có chú gấu
+951|Thuyền buồm đồ chơi có cánh buồm trắng cam
+952|Tàu ngầm đồ chơi màu vàng
+953|Trực thăng đồ chơi màu xanh ngọc
+954|Máy bay đồ chơi màu cam có cánh vàng
+955|Khinh khí cầu đồ chơi có sọc với chú gấu trong giỏ
+956|Tên lửa đồ chơi bằng gỗ
+957|Robot đồ chơi màu tím
+958|Robot đồ chơi đỏ và vàng
+959|Robot đồ chơi vàng và xanh lá
+960|Món đồ chơi nào trên trang này cũng tự nói tên và câu của mình ở <1>Tiny Wonder Toy Shop</1>.
+961|49 món đồ chơi âm nhạc, xếp hình, đóng vai và bất ngờ. Trang <1>đồ chơi kinh điển</1> giải thích cách hoạt động của từng món.
+962|A, an hay some?
+963|Ba quy tắc nhỏ là đủ cho mọi món đồ chơi trên trang này.
+964|Hầu hết tên đồ chơi đi với <1>a</1>: a ball (quả bóng), a kite (con diều), a train (tàu hỏa).
+965|Tên bắt đầu bằng âm nguyên âm đi với <1>an</1>: an elephant (voi), an octopus (bạch tuộc), an owl (cú), an abacus (bàn tính). Nhưng phải nói <2>a</2> unicorn (kỳ lân), vì từ này bắt đầu bằng âm “diu”.
+966|Đồ vật có từ hai cái trở lên dùng <1>these are</1>: “These are blocks.” (Đây là những khối gỗ.) “These are crayons.” (Đây là những cây bút sáp màu.)
+967|Tên đồ chơi ở Mỹ và ở Anh
+968|Tiệm nói tiếng Anh Mỹ. Ở Anh, một vài tên gọi khác đi.
+969|Tiếng Anh Mỹ
+970|Tiếng Anh Anh
+971|Ba cách luyện tập dễ dàng
+972|<1>Hỏi và tìm.</1> Hãy nói “Where is the kite?” (Con diều đâu?) và để bé chỉ vào hình.
+973|<1>Thêm một từ nữa.</1> Thêm màu hoặc kích cỡ: a ball (quả bóng), a big ball (quả bóng to), a big pink ball (quả bóng to màu hồng).
+974|<1>Tìm món giống ở nhà.</1> Chọn năm món đồ chơi trên trang này và tìm những món giống thế trong phòng bé.
+975|Những tên đồ chơi thông dụng nhất trong tiếng Anh là gì?
+976|Những từ đầu tiên nên học là ball (quả bóng), doll (búp bê), teddy bear (gấu bông), car (ô tô), train (tàu hỏa), blocks (khối gỗ), puzzle (xếp hình), kite (con diều), drum (cái trống) và robot. Chúng ngắn, và hầu hết các bé đã biết những món này.
+977|Bé có nghe được các từ không?
+978|Có. Mở Tiny Wonder Toy Shop và chạm vào món đồ chơi bất kỳ. Giọng nói đọc tên và một câu ngắn về món đó, còn các từ sáng lên trên tấm thẻ.
+979|Tôi có thể dùng cho tiết học tiếng Anh hoặc luyện nói không?
+980|Có. Món nào cũng nói tên và một câu ngắn, và có nút để nghe lại từ. Thỉnh thoảng giọng nói bảo “Say it with me!” (Nói cùng cô nào!) và ngừng lại một chút cho bé nói. Không cần cài đặt gì và không phải tạo tài khoản, nên dùng được cả trên máy tính hoặc máy tính bảng ở lớp học.
+981|Có miễn phí không?
+982|Có. Trò chơi miễn phí, chạy trên trình duyệt và không cần tài khoản.
+983|Khám phá cả 105 món đồ chơi ở <1>Tiny Wonder Toy Shop</1> và nghe từng tên bằng tiếng Anh. Đây là tiệm đồ chơi 3D miễn phí trên trình duyệt cho trẻ mầm non, không quảng cáo, không cần tải về và không cần đăng nhập.
+984|Phương tiện bằng tiếng Anh cho bé: 25 hình và game miễn phí
+985|Ô tô, xe tải, tàu hỏa, thuyền và máy bay: 25 phương tiện bằng tiếng Anh có hình và nghĩa. Nghe từng tên trong game 3D miễn phí cho bé, không quảng cáo.
+986|Phương tiện bằng tiếng Anh cho bé, có hình và game 3D miễn phí
+987|Tên các phương tiện bằng tiếng Anh
+988|Tên các phương tiện cho bé
+989|Ô tô, tàu hỏa, thuyền, máy bay và robot: đây là <1>25 phương tiện với tên tiếng Anh</1> và tiếng Việt, hình ảnh và những gì mỗi món làm được ở <2>Tiny Wonder Toy Shop</2>. Hầu hết đều tháo rời được, và bé có thể lắp lại bánh xe, cửa và cánh từng mảnh một.
+990|Muốn bé chạm vào cả 25 phương tiện trong 3D và nghe tên tiếng Anh của chúng? Hãy chơi <1>Tiny Wonder Toy Shop</1> miễn phí trên trình duyệt. Không quảng cáo, không cần tải về.
+991|Chúng đi ở đâu?
+992|Nơi chốn
+993|Phương tiện
+994|Trên đường
+995|Ở nông trại hoặc công trường
+996|Trên đường ray
+997|Trên mặt nước
+998|Dưới nước
+999|Trên trời
+1000|Trong vũ trụ
+1001|Đây là một chiếc ô tô đỏ. Ô tô có bốn bánh.
+1002|Đây là một chiếc xe đua chạy nhanh. Sẵn sàng, chuẩn bị, chạy!
+1003|Đây là một chiếc xe cảnh sát. Xe có còi hụ rất to.
+1004|Đây là một chiếc taxi vàng. Taxi chở bạn về nhà.
+1005|Đây là một chiếc xe tải xanh lá. Xe tải chở được đồ đạc.
+1006|Đây là một chiếc xe cứu hỏa đỏ. Xe giúp dập lửa.
+1007|Đây là một chiếc xe jeep đỏ. Xe jeep leo được lên đồi.
+1008|Đây là một chiếc xe máy xanh lá. Xe kêu brừm, brừm!
+1009|Đây là một chiếc xe scooter sáng bóng. Xe có hai bánh.
+1010|Đây là một chiếc xe ba bánh đỏ. Xe có ba bánh.
+1011|Đây là một chiếc xe kéo xanh lá. Xe chở các khối gỗ.
+1012|Máy móc làm việc và tàu hỏa
+1013|Đây là một chiếc máy xúc vàng. Nó đào những cái hố to.
+1014|Đây là một chiếc máy kéo to. Máy kéo làm việc ở nông trại.
+1015|Đây là một đoàn tàu đồ chơi. Tàu kêu xình xịch!
+1016|Còi, còi hụ và động cơ: hãy nghe ở <1>Tiny Wonder Toy Shop</1>, nơi phương tiện nào cũng tự nói tên mình bằng tiếng Anh.
+1017|Trên mặt nước và dưới nước
+1018|Đây là một chiếc thuyền đỏ. Chú gấu ở trên thuyền.
+1019|Đây là một chiếc thuyền buồm nhỏ. Gió đẩy thuyền đi.
+1020|Đây là một chiếc tàu ngầm vàng. Nó đi dưới nước.
+1021|Trên trời và trong vũ trụ
+1022|Đây là một chiếc trực thăng nhỏ. Nó bay lên và bay xuống được.
+1023|Đây là một chiếc máy bay đồ chơi. Máy bay bay trên bầu trời.
+1024|Đây là một chiếc khinh khí cầu to. Có một chú gấu nhỏ trong giỏ.
+1025|Đây là một chiếc tên lửa đồ chơi. Nó bay đến mặt trăng.
+1026|Robot biến thành phương tiện
+1027|Đây là một chú robot to. Nó biến thành ô tô được.
+1028|Đây là một chú robot tím. Nó biến thành máy bay được.
+1029|Đây là một chú robot đỏ. Nó biến thành xe cứu hỏa được.
+1030|Đây là một chú robot khỏe. Nó biến thành máy xúc được.
+1031|Âm thanh và bánh xe
+1032|Câu hỏi
+1033|“Vehicle” nghĩa là gì?
+1034|“Vehicle” nghĩa là phương tiện: một cỗ máy chở người hoặc đồ vật từ nơi này đến nơi khác, như ô tô, thuyền hoặc máy bay.
+1035|Chơi với các phương tiện trong tiệm như thế nào?
+1036|Cầm một chiếc lên và chạm vào các nút bên dưới: bấm còi hoặc còi hụ, cho nó phóng đi, hoặc tháo rời rồi lắp lại.
+1037|Hãy tìm 25 phương tiện này ở <1>Tiny Wonder Toy Shop</1> và nghe tên tiếng Anh của chúng. Đây là tiệm đồ chơi 3D miễn phí cho các bé, không quảng cáo, không cần tải về và không cần đăng nhập.
+1038|Xe Buýt Cá Voi: game bay 3D miễn phí cho bé | Merryshelf
+1039|Game bay 3D miễn phí cho bé trên trình duyệt. Bạn là cá voi, và bạn cũng là xe buýt. Bay qua những đám mây, đưa các con vật về nhà và nghe bài hát lớn dần.
+1040|Phiêu lưu, bay
+1041|Không. Không đếm giờ, không tính điểm, và va vào đồ vật cũng không sao.
+1042|Không. Hình ảnh cho biết mọi người muốn đi đâu, và một vệt sao chỉ đường.
+1043|Nếu bé chưa biết lái thì sao?
+1044|Cứ thả tay ra, cá voi sẽ tự bay theo những vì sao. Bé chỉ còn việc nhấn nút lớn.
+1045|Chuyến đi có được lưu không?
+1046|Có, trong trình duyệt bạn đang chơi, trên thiết bị đó. Muốn chơi lại từ đầu, mở sổ vé và nhấn “Bắt đầu lại”.
+1047|Chú cá voi xanh tươi cười chở trên lưng chiếc xe buýt đầy các con vật, vừa phun nước vừa bay qua ngọn núi kem
+1048|Tải trong chốc lát, dưới 1 MB. Chơi được trên điện thoại và máy tính. Có âm thanh.
+1049|Trên điện thoại, kéo ở bất cứ đâu để lái. Trên máy tính, dùng phím mũi tên hoặc kéo bằng chuột.
+1050|Đi theo những vì sao đến trạm tiếp theo. Cá voi tự ghé vào và các bạn nhảy lên xe.
+1051|Khi có bạn về đến nhà, nhấn nút lớn hoặc phím cách để phun nước. Các bạn bay vút lên, rồi thả mình xuống bằng chiếc dù nhỏ.
+1052|Bắt sao để làm đầy vòng tròn quanh nút. Khi vòng đầy, nhấn nút để phun siêu mạnh.
+1053|Phun nước gần một khu vườn nhỏ khô cằn để đánh thức nó.
+1054|Chạm vào tấm vé phía trên để xem ai còn đang đợi, và để thử những món quà của bạn.
+1055|Xe buýt số 52 đi qua mười trạm, từ ngọn núi kem đến Mặt Trăng, và có mười người bạn đang đợi. Mỗi bạn mang theo một âm thanh riêng, nên xe càng đông, nhạc càng đầy đặn. Ai được bạn đưa về nhà cũng tặng một món quà để cá voi đeo. Chuyến đi bắt đầu lúc bình minh và kết thúc vào ban đêm, khi cá voi cất tiếng hát. Sau đó bạn cứ bay tiếp bao lâu tùy thích.
+1056|Không mất gì cả. Xe Buýt Cá Voi miễn phí, chạy trên trình duyệt và không cần tài khoản. Không có quảng cáo trong game lẫn trên trang này.
+1057|Merryshelf: game miễn phí chơi ngay trên trình duyệt
+1058|Game miễn phí trên trình duyệt, không cần cài đặt, không cần tài khoản: xe buýt cá voi biết bay, làng Giáng Sinh, bàn thủ công, auto-battler, tiệm đồ chơi cho bé và game rắn.
+1059|Trò chơi trên Merryshelf
+1060|Chọn một game và chơi. Không cài đặt, không tài khoản.
+1061|Phim Giáng Sinh dài 75 giây, vẽ trực tiếp trên trình duyệt của bạn.
+1062|Xem
+1063|Bí mật Giáng Sinh
+1064|<1>Các trò chơi đã khoác áo Giáng Sinh, và trò nào cũng giấu một bí mật.</1> <2>Tìm đủ sáu bí mật để thắp sáng dây đèn.</2>
+1065|Đồ trang trí Giáng Sinh đang tắt.
+1066|Gợi ý
+1067|<1>Xe Buýt Cá Voi:</1> Tháng Mười Hai có thêm một trạm, và ở đó có người lỡ mất xe trượt tuyết.
+1068|<1>Làng Đốm Sáng Nhỏ:</1> Có ai đó ngoài trời tuyết thích được ghé thăm. Hãy chạm nhiều hơn một lần.
+1069|<1>Bạn Nhỏ Thạch Cao:</1> Đặt tên một chú tuần lộc cho bạn nhỏ đã tô xong.
+1070|<1>Shardcrown: Warhex:</1> Chọc vào vương miện ở màn hình tiêu đề.
+1071|<1>Tiny Wonder Toy Shop:</1> Cứ lắc quả cầu tuyết mãi.
+1072|<1>Rắn Trên Đảo:</1> Ăn ba món Giáng Sinh trong một lượt.
+1074|Game bay cho bé
+1075|Bạn là cá voi. Bạn cũng là xe buýt. Bay qua những đám mây và đưa mười con vật về nhà, từ ngọn núi kem đến Mặt Trăng. <1>Không đếm giờ, không cần biết đọc. Có âm thanh.</1><2>Cách chơi<3> Xe Buýt Cá Voi</3></2>
+1076|Làng Giáng Sinh để khám phá
+1077|Làm một đốm sáng nhỏ bay qua ngôi làng tối phủ tuyết. Đánh thức nó, vào từng ngôi nhà và ngắm thật gần mọi thứ. <1>Không đếm giờ, không thể thua.</1><2>Cách chơi<3> Làng Đốm Sáng Nhỏ</3></2>
+1078|Thủ công ấm cúng
+1079|Đập khối thạch cao để tìm một con vật bất ngờ, phủi sạch bụi và tô màu theo ý bạn. <1>Mười hai bạn nhỏ để tìm.</1><2>Cách chơi<3> Bạn Nhỏ Thạch Cao</3></2>
+1080|Auto-battler chiến thuật
+1081|Chiêu mộ tướng, đặt họ lên bàn đấu ô lục giác và xem trận đấu diễn ra, cho đến tận Vua Hư Vô ở vòng 20. <1>Game lớn, nên dùng Wi-Fi.</1><2>Cách chơi<3> Shardcrown: Warhex</3></2>
+1082|Cho trẻ mầm non
+1083|Dạo quanh tiệm đồ chơi nơi món nào cũng lấy xuống được. Mỗi món tự nói tên bằng tiếng Anh, và Cô Cú có năm trò chơi nhỏ. <1>Game lớn, nên dùng Wi-Fi. Có âm thanh.</1><2>Cách chơi<3> Tiny Wonder Toy Shop</3></2>
+1084|Arcade chơi nhanh
+1085|Rắn săn mồi trên hòn đảo đầy nắng, có chế độ thư giãn: rắn tự lái tránh hàng rào và đuôi của mình. <1>Tải trong chốc lát.</1><2>Cách chơi<3> Rắn Trên Đảo</3></2>
+1086|Nên chơi trò nào?
+1087|<1>Để bay:</1> <2>Xe Buýt Cá Voi</2> là chuyến đi nhẹ nhàng qua những đám mây, đưa các con vật về nhà. <3>Để ngắm nghía:</3> <4>Làng Đốm Sáng Nhỏ</4> là ngôi làng Giáng Sinh phủ tuyết, nơi bạn có thể đến gần mọi thứ. <5>Để thư giãn:</5> <6>Bạn Nhỏ Thạch Cao</6> không đếm giờ và không tính điểm. <7>Để suy nghĩ:</7> <8>Shardcrown: Warhex</8> là game chiến thuật với hai mươi vòng và bốn trùm. <9>Chơi cùng bé mầm non:</9> <10>Tiny Wonder Toy Shop</10> đọc tên từng món đồ chơi bằng tiếng Anh. <11>Khi chỉ có vài phút:</11> <12>Rắn Trên Đảo</12> bắt đầu gần như ngay lập tức.
+1088|Chuyến xe buýt, ngôi làng đã sáng đèn, các bạn nhỏ đã tô và hành trình Shardcrown đã lưu của bạn được giữ trong trình duyệt, trên thiết bị này.
+1089|Chính sách quyền riêng tư - Merryshelf
+1090|Merryshelf lưu gì trên thiết bị của bạn, xử lý gì khi bạn truy cập, và quảng cáo cùng quyền riêng tư của trẻ em được xử lý ra sao.
+1091|Chính sách quyền riêng tư
+1092|<1>Tóm tắt:</1> bạn không cần tài khoản, chúng tôi không hỏi tên hay email, và dữ liệu game của bạn nằm trong trình duyệt của chính bạn. Một số trang dùng Google AdSense, dịch vụ dùng cookie để hiển thị quảng cáo.
+1093|Những gì được lưu trên thiết bị của bạn
+1094|Xe Buýt Cá Voi, Làng Đốm Sáng Nhỏ, Bạn Nhỏ Thạch Cao và Shardcrown lưu tiến trình và cài đặt trong bộ nhớ cục bộ của trình duyệt. Thông tin này không được gửi đến chúng tôi. Bạn có thể xóa bất cứ lúc nào bằng cách xóa dữ liệu của trang này trong trình duyệt, và dữ liệu game đã lưu cũng sẽ mất theo. Tiny Wonder Toy Shop và Rắn Trên Đảo không lưu tiến trình. Nếu bạn tìm thấy một bí mật Giáng Sinh, hoặc bật hay tắt đồ trang trí Giáng Sinh ở trang chủ, điều đó cũng được ghi nhớ trên thiết bị của bạn. Nếu bạn chọn ngôn ngữ, hoặc đóng thông báo gợi ý ngôn ngữ, điều đó được ghi nhớ theo cùng cách.
+1095|Những gì được xử lý khi bạn truy cập
+1096|Trang web của chúng tôi được phân phối qua Cloudflare. Như mọi nhà cung cấp lưu trữ web, Cloudflare xử lý thông tin kỹ thuật như địa chỉ IP và loại trình duyệt của bạn để gửi trang đến bạn và bảo vệ trang web. Xem <1>chính sách quyền riêng tư của Cloudflare</1>.
+1097|Chúng tôi dùng Cloudflare Web Analytics để đếm lượt truy cập và biết trang nào được ưa thích. Dịch vụ này không dùng cookie, và chúng tôi không dùng nó để nhận dạng bạn.
+1098|Quảng cáo
+1099|Merryshelf dùng Google AdSense, nên một số trang có thể hiển thị quảng cáo. Trên những trang đó:
+1100|Các nhà cung cấp bên thứ ba, bao gồm Google, dùng cookie để phân phát quảng cáo dựa trên các lần truy cập trước của bạn vào trang web này hoặc các trang web khác.
+1101|Việc Google dùng cookie quảng cáo cho phép Google và các đối tác hiển thị quảng cáo cho bạn dựa trên các lần bạn truy cập trang này và các trang khác trên internet.
+1102|Bạn có thể tắt quảng cáo được cá nhân hóa trong <1>phần Cài đặt quảng cáo của Google</1>. Với các nhà cung cấp khác, bạn có thể từ chối tại <2>aboutads.info</2>.
+1103|Bạn có thể đọc <1>cách Google sử dụng thông tin từ những trang web dùng dịch vụ của mình</1>.
+1104|Khách truy cập ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thụy Sĩ được hỏi ý kiến đồng ý trước khi quảng cáo được cá nhân hóa được sử dụng.
+1105|Trẻ em
+1106|Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em, và không trò chơi nào hỏi những thông tin đó. Chúng tôi không đặt quảng cáo trong Xe Buýt Cá Voi hay Tiny Wonder Toy Shop, hoặc trên các trang của chúng, vì chúng được làm cho trẻ em.
+1107|Thay đổi
+1108|Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở đầu trang.
+1109|Bạn có câu hỏi về quyền riêng tư? Hãy viết đến <1>hello@merryshelf.com</1>. Nếu bạn viết cho chúng tôi, chúng tôi nhận được địa chỉ email và nội dung của bạn, và dùng chúng để trả lời bạn.
+1110|Chỉ cần các từ thôi? Xem <1>cả 105 tên đồ chơi bằng tiếng Anh có hình</1>.
+1111|Đồ chơi bằng tiếng Anh: danh sách 105 tên có hình
+1112|Ball, doll, kite, robot, train và 100 từ khác: mỗi món đồ chơi có tên tiếng Anh, hình, câu đơn giản và nghĩa. Nghe trong game 3D miễn phí.
+1113|105 tên đồ chơi bằng tiếng Anh
+1114|Mỗi món có tên tiếng Anh, hình và nghĩa. Nghe tất cả ở <1>Tiny Wonder Toy Shop</1>, game 3D miễn phí cho bé.
+1115|Chơi và nghe tên
+1116|Trên trang này
+1117|25 từ đầu tiên
+1118|Ô tô và máy bay
+1119|Đồ chơi kinh điển
+1120|Danh sách từ A đến Z
+1121|25 món đồ chơi để bắt đầu
+1122|Nhiều bé đã biết những món đồ chơi này. Hãy chỉ vào một hình và hỏi bé tên tiếng Anh của nó. Cả 105 món đồ chơi ở bên dưới, theo nhóm, rồi từ A đến Z.
+1123|Cả 105 tên tiếng Anh, từ A đến Z
+1124|Vẫn 105 món đồ chơi ấy trong một danh sách đơn giản, tiện cho tiết học và trò chơi chữ.
+1125|Cập nhật <1>28 tháng 12, 2026</1>
+1126|105 tên đồ chơi bằng tiếng Anh, có hình

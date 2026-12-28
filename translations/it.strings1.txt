@@ -1,0 +1,614 @@
+0|Nella notte più lunga dell’anno
+1|una piccola luce cadde dal cielo.
+2|Trovò un villaggio che aspettava nel buio.
+3|Buon/Natale
+4|Sii la piccola luce di qualcuno.
+5|Un momento…
+6|Questo browser non è riuscito a disegnare il film. Prova l’ultima versione di Safari, Chrome, Edge o Firefox.
+7|Prepariamo la scena…
+8|Riproduci
+9|Pausa
+10|Guarda di nuovo
+11|Caricamento della musica…
+12|La musica non si è caricata. Controlla la connessione.
+13|Riprova
+14|La piccola luce
+15|Un piccolo film di Natale per te
+16|Link copiato
+17|Copia questo link: {0}
+18|Disattiva
+19|Attiva
+20|Disattiva le sorprese di Natale
+21|Attiva le sorprese di Natale
+22|Li hai trovati tutti e sei. Buon Natale!
+23|Ne hai trovati {0} su 6.
+24|Trovali tutti e sei per accendere il filo di luci.
+25|Serpente dell’isola
+26|Punti
+27|Record
+28|Ti diamo il benvenuto sull’isola
+29|Tocca a sinistra o a destra per girare. Il serpente schiva i muri per te.
+30|Inizia a giocare
+31|Modalità relax: il serpente si allontana da solo dai muri e dalla sua coda.
+32|GNAM!
+33|Gnam gnam gnam!
+34|Chomp!
+35|Mmm, che buono!
+36|Ancora!
+37|Hic!
+38|Squisito!
+39|Bonk! Ha vinto il recinto.
+40|Quel recinto è spuntato dal nulla!
+41|Fine della spiaggia. Hai preso in pieno il recinto!
+42|Ahi! I recinti fanno male.
+43|Hai provato a mangiarti la coda!
+44|Serpente contro serpente. Il serpente ha perso.
+45|Che imbarazzo… era la tua coda.
+46|Ti sei mangiato da solo. Errore da principiante.
+47|3D non disponibile
+48|Questo dispositivo non supporta WebGL.
+49|😅 Fiuu! Schivato!
+50|😬 Uh, c’è mancato poco!
+51|🙈 Quasi!
+52|😎 Che classe!
+53|BURP!
+54|Hai fatto {0} punti: nuovo record!
+55|Hai fatto {0} punti.
+56|Ricomincia
+57|❄️ Giornata di neve!
+58|Giornata di neve! Ora sei un bastoncino di zucchero.
+59|Segreto di Natale {0} di {1}
+60|Il villaggio della piccola luce
+61|Il villaggio. Trascina per guardarti intorno, tocca qualsiasi cosa per vederla da vicino.
+62|0 luci su 24
+63|per svegliare l’albero
+64|Vedi tutto
+65|Audio disattivato
+66|Esci dal gioco
+67|Guarda da vicino
+68|Vola in alto
+69|Vola in basso
+70|Entra
+71|Continua il volo
+72|Cosa precedente
+73|Cosa successiva
+74|Il villaggio è buio. Tu sei la piccola luce che lo sveglia. Vola dove vuoi, entra in ogni casa e guarda tutto quello che ti piace.
+75|Gioca
+76|Questo browser non è riuscito a disegnare il villaggio. Prova l’ultima versione di Safari, Chrome, Edge o Firefox.
+77|Buon Natale
+78|Continua a esplorare
+79|Vedi tutta la palla di vetro
+80|Mandalo a qualcuno
+81|Tutto quello che c’è nel villaggio
+82|Chiudi
+83|Tocca un’immagine per andare lì a guardare.
+84|Ricomincia da capo
+85|Il panificio
+86|Ogni ora esce dal forno qualcosa di dolce.
+87|Una casetta di pan di zenzero si raffredda sul tavolo. Il fornaio ti tiene d’occhio.
+88|La bottega dei giocattoli
+89|La luce di questa finestra è sempre l’ultima a spegnersi.
+90|Il cavallo a dondolo è asciutto. L’orso aspetta un nome.
+91|La casa della musica
+92|Il pianoforte si sente fino in piazza.
+93|Si prova prima della grande serata. Il grammofono sa le parti difficili.
+94|La casa dei libri
+95|Dentro, ogni parete è fatta di storie.
+96|Due poltrone, un camino e un gatto che non ha mai letto niente.
+97|La casa addormentata
+98|Vola piano. Qualcuno sta sognando.
+99|Due bambini fanno finta di dormire. Le calze sono già appese, non si sa mai.
+100|La casa della nonna
+101|Lana rossa, lana verde e tè per chiunque bussi.
+102|La sciarpa è quasi finita. È più lunga del gatto.
+103|La casa del pittore
+104|Guarda la vernice sulla soglia.
+105|Un quadro di questo stesso villaggio, con le lampade già accese.
+106|L’ufficio postale
+107|Tutte le lettere partono stanotte.
+108|A sinistra le lettere per il Nord. Nel sacco quelle che arrivano dal Nord.
+109|La lunga tavola
+110|C’è una sedia in più rispetto agli ospiti.
+111|La cena è pronta. I posti migliori sono vicino al dolce.
+112|La casa di chi guarda le stelle
+113|Qui abita la persona che ti ha visto cadere.
+114|L’ha scritto: una piccola luce, in arrivo da questa parte.
+115|Il grande albero
+116|Venticinque metri di rami scuri, in attesa di una luce.
+117|Gli hai girato intorno fino in cima. Il villaggio lo vede da ogni finestra.
+118|La stella
+119|Ottone freddo, proprio in cima all’albero.
+120|È qui il posto della piccola luce.
+121|I regali sotto l’albero
+122|Sono ventisei. Vietato sbirciare fino a domattina.
+123|Il banco della cioccolata
+124|Cinque tazze calde sul bancone.
+125|Il pupazzo di neve
+126|Ti saluta quando ti avvicini.
+127|La torre dell’orologio
+128|La campana suona quando la svegli.
+129|Ben sveglia, e in perfetto orario.
+130|Un lampione
+131|Nel villaggio ce ne sono sedici.
+132|Il cervo e il suo cerbiatto
+133|Avvicinati e alzeranno la testa.
+134|Il laghetto ghiacciato
+135|Sveglialo e arrivano i pattinatori.
+136|I pattinatori sono in pista. Resteranno tutta la notte.
+137|Il treno notturno
+138|Fa tutto il giro del villaggio.
+139|La slitta
+140|Parcheggiata dietro la torre dell’orologio. Parte quando si accende il grande albero.
+141|In viaggio, con il sacco pieno.
+142|Un pino innevato
+143|Uno degli alberi del bosco intorno al villaggio.
+144|La luna
+145|Stanotte è piena.
+146|L’aurora boreale
+147|Diventa più luminosa quando l’albero è acceso.
+148|La palla di vetro con la neve
+149|Tutto il villaggio vive in una palla di vetro, sul davanzale di una finestra.
+150|La candela
+151|Brucia sul davanzale, proprio accanto alla palla di vetro.
+152|I regali sul davanzale
+153|Questi sono per chi vive fuori dalla palla di vetro.
+155|Ti ha tenuto da parte l’ultimo biscotto allo zenzero.
+157|Ha portato la scala. Nessuno l’ha ringraziato.
+159|Ha contato le lampade. Sedici, dice.
+161|Il suo cappello è nuovo. Nota il suo cappello, per favore.
+163|Canticchia la stessa canzone da lunedì.
+164|Felix
+165|Non si sente più il naso.
+167|Fa i dolci. Si sente il profumo di cannella.
+169|Ha chiesto un treno. Uno vero.
+170|Ines
+171|Ha scritto una lettera lunghissima al Nord.
+172|Jonas
+173|Ha fatto tre pupazzi di neve. Questo è il migliore.
+175|Ti ha visto per prima.
+176|Levi
+177|Non ha freddo. Lo dice ogni minuto.
+179|Sa cosa c’è nella scatola blu.
+181|La domenica guida il treno.
+183|Canta la parte acuta.
+185|Canta la parte grave.
+187|I fiocchi li ha annodati tutti Quinn.
+189|Ha dipinto le persiane di verde, poi di rosso.
+191|Tiene la cioccolata per dopo.
+193|Ha perso una muffola. È sul recinto.
+195|Ha riparato l’orologio con un cucchiaio.
+197|Ha centouno anni e mezzo.
+199|È venuto per il dolce.
+201|A quest’ora dovrebbe già essere a letto.
+202|Zeno
+203|Racconta a tutti che la stella si accenderà.
+205|Nasconde una palla di neve dietro la schiena.
+207|Cerca la muffola di Tove.
+209|Spera di essere la prossima sulla slitta.
+211|Ha provato il suo ballo tutta la settimana.
+213|Pensa che tu sia una lucciola.
+215|Pensa che tu sia una luna piccolissima.
+217|Ha spento i forni. Crede.
+219|Kit sa tutti i canti di Natale tranne uno.
+221|Ti ha salutato. Saluta anche tu.
+223|Pattina all’indietro quando nessuno guarda.
+225|Stasera è caduta solo due volte.
+227|È più veloce di Timo. Chiediglielo.
+229|Wren pattina a tempo con le campane.
+231|Aspetta che comincino le danze.
+233|È stata lei a mettere lassù la stella, anni fa.
+234|Riesci a trovare la stellina?
+235|Esci
+236|Trascina per girarti. Tocca qualcosa per avvicinarti.
+237|Trascina per guardarti intorno. Pizzica o scorri per lo zoom.
+238|Trascina per girarla. Pizzica o scorri per lo zoom.
+239|Tutte le luci del villaggio sono accese. Grazie.
+240|Il grande albero è pronto. Vola da lui!
+241|Così. Tocca qualsiasi cosa per vederla da vicino.
+242|Sei a metà. Il villaggio si sta svegliando.
+243|{0} luci su {1}
+244|accese
+245|Vola fino all’albero!
+246|{0} stelline su 10
+247|Segreto di Natale {0} di {1}.
+248|Che naso luminoso! Ora nessuno si perde più nella neve.
+249|Tutte e dieci le stelline. Ora la tua scia è un arcobaleno.
+250|Una stellina! Ne mancano {0}.
+251|Il grande albero ha bisogno di {0} luci. Ne hai {1}.
+252|dopo l’albero
+253|al buio
+254|ancora al buio
+255|Tocca il cielo per lanciare un fuoco d’artificio. Babbo Natale sta per partire.
+256|Sveglia un minuscolo villaggio di Natale
+257|Spegnere tutte le luci?
+258|Eccoti di nuovo qui.
+259|Spingi la levetta per volare. Avvicinati a una lampada per accenderla.
+260|Vola con W A S D e trascina per guardare. Avvicinati a una lampada per accenderla.
+261|Continua
+262|Le case
+263|La piazza
+264|Più lontano
+265|Il cielo
+266|Fuori dal vetro
+267|Amici di gesso
+268|Tavolo da lavoro
+269|Fasi
+270|Rompi
+271|Spolvera
+272|Dipingi
+273|I miei amici e la collezione
+274|I miei amici
+275|Luce della sera
+276|Audio
+277|Nuovo kit
+278|Musica
+279|Effetti sonori
+280|Ingrandisci
+281|Rimpicciolisci
+282|Set di colori
+283|Soffia via la polvere
+284|Sorprendimi
+285|Fatto
+286|Strumenti
+287|Colori
+288|Nome
+289|Un altro nome
+290|Dipingi ancora
+291|Foto
+292|Gli amici che finisci ti aspetteranno qui.
+293|Kit
+294|Vuoi iniziare qualcosa di nuovo?
+295|Prima salva tra i miei amici
+296|Inizia senza salvare
+297|Continua a dipingere
+298|Salva la foto
+299|Caricamento
+300|Prepariamo il tavolo da lavoro
+301|Riprova
+302|Bianco
+303|Nero
+304|Grigio pallido
+305|Grigio scuro
+306|Grigio
+307|Marrone scuro
+308|Marrone
+309|Crema
+310|Nocciola
+311|rosa
+312|rosso
+313|arancione
+314|giallo
+315|lime
+316|verde
+317|ottanio
+318|blu
+319|viola
+320|{0} pallido
+321|{0} chiaro
+322|{0} scuro
+323|Amici
+324|di gesso
+325|Libera un amico a sorpresa
+326|Aprimi
+327|Annulla
+328|Ripeti
+329|Motivo
+330|Timbro
+331|Dimensione
+332|Si illumina al buio. Provalo alla luce della lampada
+333|Dipingi entrambi i lati
+334|Entrambi i lati insieme
+335|Un lato alla volta
+336|Resta dentro la parte
+337|Il colore resta nella parte in cui inizi
+338|Il colore va ovunque
+339|Set di colori: {0}
+340|Un colore tutto tuo
+341|{0} colori
+344|Chomp
+345|Minuscolo
+346|Duca
+347|Cucciolo
+348|Biscotto
+349|Waffle
+351|Cetriolino
+352|Porcellino
+353|Tartufo
+354|Raviolo
+355|Pesca
+357|Coniglietto
+358|Trifoglio
+359|Marshmallow
+360|Cardo
+361|Rosicchio
+362|Gattino
+364|Pepe
+365|Baffo
+367|Orsacchiotto
+368|Barnaba
+369|Bottone
+370|Acero
+371|Volpe
+372|Ruggine
+373|Nocciola
+374|Brace
+375|Ginepro
+376|Pinguino
+377|Dondolino
+378|Sassolino
+381|Gufo
+382|Uhu
+383|Oliva
+384|Archie
+386|Elefante
+387|Nocciolina
+388|Ellie
+390|Tulipano
+391|Tartaruga
+393|Muschietto
+394|Lentina
+395|Alga
+396|Draghetto
+397|Scintilla
+398|Germoglio
+399|Macchia
+400|Zefiro
+401|Continua così
+402|Ancora una
+403|È {0}! Li hai trovati tutti e dodici
+404|È {0}!
+405|Togli la polvere con il pennello morbido
+406|{0}. Premi Invio per dipingere
+407|Arriva il tuo amico
+408|Arriva il prossimo kit
+409|Tocca la scatola per aprirla
+410|Tocca il gesso per romperlo
+411|Fai clic sul gesso per romperlo
+412|Scegli un colore, poi tocca una parte per dipingerla
+413|Scegli un colore e inizia a dipingere
+414|Trascina accanto al tuo amico per girarlo. Pizzica per lo zoom
+415|Dai un nome: {0}
+416|Il tuo scaffale è pieno. Togli un amico per tenere questo
+417|Ora è sul tuo scaffale. Tocca qui: {0}!
+418|Non ancora sul tuo scaffale: {0}.
+419|Il tuo scaffale è pieno. Togli un amico per fare posto
+420|Il kit non si è caricato. Controlla la connessione e riprova
+421|Non ancora trovato
+422|Apri un altro kit: {0}
+423|Tutti e 12 trovati
+424|{0} su {1} trovati
+425|{0}, {1}
+426|Dipinto prima che si potesse ridipingere
+427|Togli
+428|Togli per sempre
+429|Foto: {0}, {1}
+430|Tieni premuta l’immagine per salvarla
+431|Fai clic destro sull’immagine per salvarla
+432|Foto salvata
+433|Un momento, poi riprova
+434|Qui non si può salvare. Tieni premuta l’immagine o fai clic destro
+435|La lampada non si è caricata. Riprova
+436|L’immagine è andata persa. Ricarica per riprendere da dove eri
+437|Mescoliamo il gesso
+438|Prepariamo i pennelli
+439|Il tavolo da lavoro non si è caricato. Controlla la connessione e riprova.
+440|Una renna! Guarda come brilla quel naso.
+441|Riempi una parte
+442|Pennello
+443|Spugna
+444|Gomma
+445|Tocca una parte per riempirla
+446|Trascina sul tuo amico per dipingere
+447|Tampona o trascina per colorare con la spugna
+448|Tocca per timbrare
+449|Trascina per togliere il colore
+450|Tinta unita
+451|Sfumatura
+452|Macchie
+453|Righe
+454|Puntini
+455|Quadretti
+456|Stella
+457|Cuore
+458|Fiore
+459|Punto
+460|Anello
+461|Luna
+462|Zampa
+463|Scintilla
+464|Fiocco di neve
+465|Albero
+466|Piccolo
+467|Medio
+468|Grande
+469|Opaco
+470|Lucido
+471|Metallizzato
+472|Glitter
+473|Si illumina al buio
+474|Classico
+475|Fauna selvatica
+476|Pastello
+477|Foresta
+478|Oceano
+479|Tramonto
+480|Caramella
+481|Autunno
+482|Gioiello
+483|Galassia
+484|Natale
+485|Agrifoglio
+487|Blitzen
+488|Dinosauro
+489|piedi
+490|corpo
+491|coda
+492|testa
+493|orecchie
+494|zampe
+495|guance
+496|muso
+497|denti
+498|naso
+499|baffi
+500|ali
+501|macchie
+502|spine
+503|corna
+504|artigli
+505|placche
+506|pancia
+507|musetto
+508|mascella
+509|unghie
+510|proboscide
+511|bocca
+512|calzini
+513|petto
+514|gambe
+515|righe
+516|collare
+517|campanellino
+518|tronco
+519|piume
+520|faccia
+521|becco
+522|sciarpa
+523|zoccoli
+524|lingua
+525|braccia
+526|guscio
+527|placche del guscio
+528|capelli
+529|interno delle orecchie
+530|punta della coda
+531|estremità del tronco
+532|righe della sciarpa
+533|anelli della proboscide
+534|membrana delle ali
+535|ciuffi delle orecchie
+536|cuscinetti delle zampe
+537|cuscinetti delle dita
+538|medaglietta
+539|papillon
+540|Bus Balena
+541|Il cielo. Trascina per guidare la balena, tocca per spruzzare.
+542|0 su 10
+543|amici a casa. Apri il blocchetto dei biglietti
+544|Spruzza
+545|Bus
+546|Balena
+547|Sei una balena. E sei anche il bus.
+548|Questo browser non è riuscito a disegnare il cielo. Prova l’ultima versione di Safari, Chrome, Edge o Firefox.
+549|Qualcuno ha sentito.
+550|Che bel canto, Numero 52. Puoi continuare a volare quanto vuoi.
+551|Continua a volare
+552|Canta!
+553|Biglietti, prego!
+554|Chi porti a casa ti fa un regalo. Tocca un regalo per metterlo o toglierlo.
+555|Sì, ricomincia dall’inizio
+556|Audio attivato
+557|Audio disattivato
+558|{0} su 10
+559|a casa
+560|BUS BALENA
+561|Continua così
+562|Mamma Anatra
+563|Hai visto la mia Pallina? È piccolissima e giallissima.
+564|Segui le <b>stelle</b>
+565|Alla fermata {0}, per favore!
+566|È questo il bus? Oh, bene.
+567|Un biglietto, per favore!
+568|Premi il pulsante grande per <b>spruzzare!</b>
+569|Premi <b>Spazio</b> per spruzzare!
+570|Ancora! Ancora!
+571|Uiiiiii!
+572|Il bus più bello di sempre.
+573|Grazie, Numero 52!
+574|Hai dato un passaggio a Babbo Natale!
+575|Un regalo per te: {0}
+576|Tutto il cielo è in <b>fiore!</b>
+577|La mia Pallina! Grazie, Numero 52.
+578|Erano tutti a casa.
+579|Così la balena fece quello che faceva ogni notte.
+580|Cantò.
+581|Nessuno aveva mai risposto.
+582|Ma stanotte aveva una banda.
+583|Trascina ovunque per <b>guidare</b>
+584|<b>Frecce</b> o <b>trascina</b> per guidare
+585|Indossi: {0}
+586|Indossa: {0}
+587|Sul bus per la fermata {0}
+588|In attesa alla fermata {0}
+589|Pieno di stelle! <b>Super spruzzo!</b>
+590|Porta {0} alla fermata {1}
+591|Fai salire {0} alla fermata {1}
+592|C/’era una volta|una balena|piccolina.
+593|Cantava e cantava,|ma il suo canto era così alto|che nessuno|le rispondeva mai.
+594|Così la balena diventò un bus.|Perché su un bus|c’è sempre qualcuno|con cui parlare.
+595|(Continua)
+596|TRAGUARDO
+597|TEMPO DI GARA
+598|3 anni
+599|2 minuti
+600|A NORD, CIRCA
+601|Picco Gelato
+602|Colle del Miele
+603|Terme delle Tazze
+604|Angolo delle Fiabe
+605|Isola Pioggerella
+606|Colline Lanose
+607|Traguardo
+608|Baia dei Palloncini
+609|Grande Nido
+610|Luna
+611|Polo Nord
+612|sciarpa a righe
+613|collana di margherite
+614|arancia
+615|lanterna di formaggio
+616|occhiali da lettura
+617|cappello da pioggia
+618|berretto col pompon
+619|bandierine della vittoria
+620|palloncini
+621|salvagente a papera
+622|cappello di Babbo Natale
+624|Mi sto sciogliendo! Al Picco Gelato, per favore!
+625|Brrr-avissimo!
+626|La sciarpa non mi serve più. Tienila tu!
+627|La mia pancia dice Colle del Miele.
+628|Zampe appiccicose! Il giorno più bello di sempre!
+629|Una collana di margherite. Ho mangiato solo un petalo.
+631|Ora del bagno. Senza fretta.
+632|Ahhhhhhh.
+633|Un’arancia. Va sulla testa.
+634|Briciola
+635|La Luna è fatta di formaggio. Vado a controllare.
+636|È DAVVERO formaggio!
+637|Te ne ho tenuta una fetta!
+638|Prof. Piuma
+639|Shhh. Il mio libro della biblioteca è in ritardo di cent’anni.
+640|Mi hanno tolto la multa!
+641|I miei occhiali di riserva. Per leggere le nuvole.
+642|Pozzanghera
+643|C’è troppo sole. Non c’è un po’ di pioggia?
+644|Che meraviglioso tempaccio!
+645|Un cappello da pioggia, in caso di sole.
+646|Vorrei TUTTA la lana.
+647|Purrrr-fetto!
+648|Ho fatto un berretto a maglia. Poi mi ci sono seduta sopra.
+650|Sono in questa gara da tre anni. Non dire a nessuno del bus.
+651|HO VINTO! HO VINTO!
+652|Le mie bandierine. Te le sei meritate anche tu.
+653|Tutti dicono che peso troppo per volare.
+654|GUARDATEMIIII!
+655|Palloncini! Tieniti forte.
+656|Pallina
+657|Ho solo sbattuto le palpebre, e la mamma non c’era più.
+658|Mamma! Sono salita su una BALENA!
+659|Puoi tenere il mio salvagente.
+660|Babbo Natale
+661|Oh oh… povero me. La slitta è partita senza di me!
+662|Buon Natale a tutti!
+663|Un cappello come il mio. Te lo sei meritato.

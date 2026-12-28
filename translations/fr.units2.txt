@@ -1,0 +1,641 @@
+484|Animaux en anglais pour enfants~: 31 images et jeu gratuit
+485|31 animaux en anglais avec leur image, leur cri, des phrases simples et des devinettes. Écoutez chaque nom dans un jeu 3D gratuit pour enfants, sans publicité.
+486|Noms et cris des animaux
+487|Animaux en anglais pour enfants~: cris, images et un jeu 3D gratuit
+488|Noms et cris des animaux en anglais
+489|Une vache blanche avec de petites cornes et une tache sombre sur un œil. Touchez la cloche~: elle meugle et hoche la tête pendant que la cloche sonne.
+490|Rond, rose et joyeux. Le cochon grogne, fait trois tours sur lui-même et finit sous une pluie de cœurs.
+491|Une toison blanche toute douce et une tête noire. Ce mouton adore sauter, et vous pouvez compter les sauts ensemble.
+492|Un petit poussin jaune au bec orange. Il bat de ses petites ailes aussi vite qu’il peut.
+493|Un canard mécanique. Tournez la clé~: il se dandine et fait coin-coin. Donnez-lui ensuite un bain et regardez les bulles.
+494|Un chat orange avec des rayures sur la tête. Il fait une roulade et dit miaou. Il y a aussi un chat gris et un chat noir dans le magasin.
+495|Un chien en bois à tirer, avec des oreilles tombantes et quatre roues. Il aboie, file à toute allure et revient vers vous.
+496|Un lapin blanc avec un nœud papillon bleu et de très longues oreilles. Il fait trois bonds de suite. Cherchez ses amis marron, vert et violet.
+497|Une souris grise avec de grandes oreilles rondes et un nœud papillon rouge. En un éclair, elle court d’un côté à l’autre en couinant.
+498|Un escargot à tirer avec une coquille rose. Les vrais escargots sont lents, mais celui-ci a des roues~: il peut faire la course.
+499|La plus grande peluche du magasin, jaune avec des taches orange. Demandez-lui gentiment et elle courbe son long cou pour saluer bien bas.
+500|Un éléphant bleu avec de grandes oreilles roses. Il lève la trompe et souffle un nuage de bulles.
+501|Un lion jaune avec une crinière orange toute douce. Il a l’air gentil jusqu’à ce qu’il ouvre la gueule~: grrr~!
+502|Orange avec des rayures noires et le ventre blanc. Comme le lion, le tigre rugit très fort. Essayez de lui répondre.
+503|Un singe marron qui ne tient pas en place. Il fait deux galipettes d’un coup.
+504|Oreilles noires, bras noirs et taches noires autour des yeux. Le panda fait une seule galipette, avec précaution.
+505|L’ours en peluche classique, doux et marron, avec un nœud papillon rouge. Il sait chanter, faire une pirouette et jouer à coucou derrière ses pattes. L’ours rose et l’ours marron foncé font pareil.
+506|Un ours polaire blanc, emmitouflé dans une écharpe bleue. Il joue à coucou et fait une galipette.
+507|Un koala gris avec de grandes oreilles duveteuses et un nez noir. Dites-lui bonne nuit, et il s’endort.
+508|Le jouet le plus endormi de l’étagère. Son meilleur tour, c’est la sieste~: parfait comme dernier jouet avant d’aller au lit.
+509|Le capybara est assis tranquillement avec une orange sur la tête, la lance très haut et la rattrape.
+510|Rose vif, avec de très longues pattes et un long cou. Le flamant rose bat des ailes.
+511|Un perroquet rouge avec des ailes bleues et jaunes et un bec courbé. Touchez ses ailes pour le voir voleter.
+512|Un hibou marron avec de grands yeux ronds. Il peut tourner la tête d’un tour complet. (Un vrai hibou la tourne très loin, mais pas jusqu’au bout.)
+513|Une baleine bleue au ventre blanc. Elle agite la queue et projette de l’eau très haut.
+514|Une pieuvre qui montre ce qu’elle ressent. Retournez-la~: de joyeuse elle devient triste, et de bleue, rouge. Retournez-la encore pour lui remonter le moral.
+515|Une tortue verte à la carapace dure. Touchez-la~: elle rentre la tête et les pattes, attend un peu et ressort le bout du nez.
+516|Une grenouille verte avec les yeux au sommet de la tête. Elle chante, dit coâ et saute trois fois.
+517|Un manchot bleu avec une écharpe orange. Il se dandine d’un pied sur l’autre.
+518|Un gentil dinosaure vert avec de petites pointes et un gros rugissement. Il y en a aussi un violet.
+519|Une licorne blanche à la corne dorée. Elle tourne, saute et laisse autour d’elle un arc-en-ciel d’étincelles.
+520|Animaux en anglais pour enfants~: noms et cris
+521|Mis à jour le <1>25 décembre 2026</1>
+522|Découvrez les <1>31 animaux</1> de <2>Tiny Wonder Toy Shop</2>. Pour chacun~: son nom en anglais, les phrases que dit le magasin avec leur sens, et le tour qu’il fait quand votre enfant le prend. Presque toutes les peluches chantent et jouent aussi à coucou.
+523|Envie que votre enfant touche les 31 animaux en 3D et entende leur nom en anglais~? Jouez gratuitement à <1>Tiny Wonder Toy Shop</1> dans le navigateur. Sans publicité et sans téléchargement.
+524|Que disent les animaux~?
+525|Animal
+526|En anglais
+527|En français
+528|meuh
+529|groin
+530|bêê
+531|coin
+532|miaou
+533|ouaf
+534|coâ
+535|couic
+536|grrr
+537|Le cri des animaux change d’une langue à l’autre. Comparez ceux de l’anglais et du français~: cela fait rire les enfants, et ils retiennent mieux le mot.
+538|Animaux de la ferme
+539|Vache jouet blanche avec une oreille sombre
+540|C’est une vache blanche. La vache fait meuh.
+541|Cochon jouet rose assis
+542|C’est un cochon rose. Le cochon fait groin.
+543|Mouton jouet blanc et duveteux à la tête noire
+544|C’est un mouton blanc. Le mouton fait bêê.
+545|Poussin jouet jaune
+546|C’est un poussin jaune. Le poussin est un bébé oiseau.
+547|Canard mécanique jaune
+548|C’est un canard jaune. Le canard fait coin.
+549|Animaux de compagnie et petites bêtes
+550|Chat jouet orange à rayures
+551|C’est un chat orange. Le chat fait miaou.
+552|Chien en bois à roulettes à tirer
+553|C’est un chien marron. Le chien fait ouaf.
+554|Lapin jouet blanc avec un nœud papillon bleu
+555|C’est un lapin blanc. Le lapin a de longues oreilles.
+556|Souris jouet grise avec un nœud papillon rouge
+557|C’est une souris grise. La souris est toute petite.
+558|Escargot jouet à tirer avec une coquille rose
+559|C’est un escargot rose. L’escargot est très lent.
+560|Touchez l’un de ces animaux dans <1>Tiny Wonder Toy Shop</1> pour entendre son nom et sa phrase en anglais.
+561|Animaux sauvages
+562|Grande girafe jouet jaune à taches orange
+563|C’est une grande girafe jaune. La girafe a un long cou.
+564|Éléphant jouet bleu aux oreilles roses
+565|C’est un éléphant bleu. L’éléphant a de grandes oreilles.
+566|Lion jouet jaune à la crinière orange
+567|C’est un lion jaune. Le lion sait rugir.
+568|Tigre jouet orange à rayures noires
+569|C’est un tigre orange. Le tigre a des rayures.
+570|Singe jouet marron
+571|C’est un singe marron. Le singe sait grimper aux arbres.
+572|Panda jouet noir et blanc
+573|C’est un panda noir et blanc. Le panda mange du bambou.
+574|Ours en peluche marron avec un nœud papillon rouge
+575|C’est un ours marron. L’ours est doux et chaud.
+576|Ours polaire jouet blanc avec une écharpe bleue
+577|C’est un ours polaire blanc. L’ours polaire aime la neige.
+578|Koala jouet gris avec un gros nez noir
+579|C’est un koala gris. Le koala dort dans un arbre.
+580|Paresseux jouet marron clair
+581|C’est un paresseux qui a sommeil. Le paresseux est très lent.
+582|Capybara jouet marron avec une orange sur la tête
+583|C’est un capybara marron. Il a une orange sur la tête~!
+584|Flamant rose jouet aux longues pattes
+585|C’est un flamant rose. Le flamant rose a de longues pattes.
+586|Perroquet jouet rouge aux ailes bleues et jaunes
+587|C’est un perroquet rouge. Le perroquet sait voler.
+588|Hibou jouet marron aux yeux jaunes
+589|C’est un hibou marron. Le hibou a de grands yeux.
+590|Animaux de l’eau et du rivage
+591|Baleine jouet bleue au ventre blanc
+592|C’est une baleine bleue. La baleine vit dans la mer.
+593|Pieuvre jouet bleue
+594|C’est une pieuvre bleue. La pieuvre a huit bras.
+595|Tortue jouet verte
+596|C’est une tortue verte. La tortue a une carapace dure.
+597|Grenouille jouet verte
+598|C’est une grenouille verte. La grenouille sait sauter.
+599|Manchot jouet bleu foncé avec une écharpe orange
+600|C’est un manchot bleu. Le manchot sait nager.
+601|Dinosaures et licornes
+602|Dinosaure jouet vert
+603|C’est un dinosaure vert. Les dinosaures vivaient il y a très longtemps.
+604|Licorne jouet blanche à la corne dorée
+605|C’est une licorne blanche. La licorne a une corne.
+606|Devinettes d’animaux
+607|Madame Hibou s’en sert dans son jeu de devinettes. Essayez-les aussi à table.
+608|Devinette
+609|Réponse
+610|Quels noms d’animaux apprendre en premier~?
+611|Commencez par des animaux au cri facile, comme cow (vache), cat (chat), dog (chien), duck (canard) et sheep (mouton). Votre enfant a ainsi quelque chose à dire avant même de savoir prononcer le nom.
+612|Les jouets font-ils de vrais cris d’animaux~?
+613|Ils font de drôles de bruits de jouet, et la voix dit le nom de l’animal et une courte phrase en anglais.
+614|Retrouvez ces 31 animaux dans <1>Tiny Wonder Toy Shop</1> et écoutez leur nom en anglais. C’est un magasin de jouets 3D gratuit pour les tout-petits, sans publicité, sans téléchargement et sans connexion.
+615|Jouer à Tiny Wonder Toy Shop
+616|Guide pour les parents
+617|Ce que les tout-petits apprennent dans Tiny Wonder Toy Shop~: les mots anglais par thème, les cinq jeux de Madame Hibou et des idées pour jouer ensemble.
+618|Noms de jouets avec images
+619|105 noms de jouets en anglais, chacun avec une image et une phrase simple~: animaux, voitures, musique, jeux de construction et dînette. Un jeu gratuit pour entendre chaque mot.
+620|Noms de véhicules
+621|Voitures, camions, trains, bateaux et avions avec leur nom en anglais, des images, des bruits et une courte description de chaque véhicule jouet.
+622|Jouets classiques et dînette
+623|Cubes, boîtes à musique, toupies, poupées, jeux d’imitation et dînette~: des jouets classiques en images et ce que les enfants en apprennent.
+624|À propos de Tiny Wonder Toy Shop
+625|Jouets classiques en anglais~: 49 images et jeu gratuit
+626|Cubes, boîtes à musique, poupées et dînette~: 49 noms en anglais avec image et traduction. Écoutez chacun dans un jeu 3D gratuit pour enfants, sans publicité.
+627|Jouets classiques et dînette en anglais, avec images et un jeu 3D gratuit
+628|Noms anglais des jouets classiques et de la dînette
+629|Un tambour rouge avec deux baguettes. Touchez-le pour taper votre propre rythme, ou laissez-le jouer tout seul.
+630|Six lames dans l’ordre de l’arc-en-ciel, du rouge au violet. Chacune joue sa note~: on apprend les couleurs et les sons en même temps.
+631|Un piano droit rose. Appuyez sur les touches une par une pour trouver un air, ou touchez «~Sing~» pour entendre une comptine entière.
+632|Une guitare orange décorée d’étoiles. Chaque touche joue la note suivante d’une chanson.
+633|Tournez la manivelle~: la petite danseuse tourne pendant que la boîte joue. Fermez le couvercle et elle se cache.
+634|Six cubes avec des formes dessus, empilés en tour. Renversez-les, puis regardez la tour se reconstruire.
+635|Une boîte en bois avec des trous de formes différentes. Glissez-y le cercle, le carré et le triangle en disant leur nom.
+636|Des anneaux à empiler aux couleurs de l’arc-en-ciel, grands en bas et petits en haut. Enlevez-les et remettez-les dans l’ordre.
+637|Trois ours peints~: grand, moyen et petit. Chacun se cache dans le suivant, ce qui rend les mots de taille faciles à comprendre.
+638|Quatre rangées de perles colorées. Déplacez une perle à la fois et comptez en anglais, jusqu’à douze.
+639|Un pot de crayons de cire. Chacun bondit et dessine en l’air une boucle de sa couleur.
+640|Faites tourner le globe et écoutez~: quand il s’arrête, on entend un animal de quelque part dans le monde.
+641|Un télescope violet sur trois pieds. Regardez dedans et l’écran se remplit d’étoiles.
+642|Une théière bleue avec des tasses et des biscuits sur un plateau. Elle vous sert le thé. Idéal pour s’exercer à dire «~please~» et «~thank you~».
+643|Appuyez sur les boutons colorés, puis ouvrez le tiroir pour voir les pièces. Voilà de quoi jouer à la marchande dans un magasin de jouets.
+644|Quatre poupées vivent dans le magasin, en robe rose, jaune, verte et violette. Elles saluent de la main et adorent danser.
+645|Une maison rose avec quatre pièces meublées. Frappez à la porte et la poupée saute de joie, ou allumez les lumières.
+646|Toc, toc~! Un chat, un chien ou une poupée répondra peut-être. Les lumières des fenêtres marchent aussi.
+647|Un château de pierre avec des tours rouge, violette et bleue. La porte s’ouvre sous une pluie de confettis.
+648|Une grange rouge avec une vache et un cochon à la porte. Ils parlent chacun leur tour~: la vache dit moo et le cochon dit oink.
+649|Un garage avec des rampes entre les étages. Faites descendre les voitures une par une et écoutez-les klaxonner.
+650|Une montagne avec une cabane, une cascade, un feu de camp et un ours. Une jeep descend toute la route en lacets.
+651|Un chevalier en armure étincelante. Il sait marcher, sauter et acclamer.
+652|Un viking avec une grande barbe et un bonnet de fourrure. Costaud, mais toujours content de vous encourager.
+653|Un petit magicien sous un très grand chapeau violet.
+654|Un robot souriant avec une lumière sur la tête. Il marche, danse et se démonte pour qu’on le reconstruise. Un robot en bois fait les mêmes tours.
+655|Un ballon de plage rayé qui rebondit de moins en moins haut, comme un vrai. Il y a aussi un ballon rose et un vert.
+656|Un ballon de foot noir et blanc. En anglais britannique, on dit «~football~».
+657|Un cerf-volant de quatre couleurs avec une queue de rubans. Il se balance d’un côté à l’autre dans le vent.
+658|Un seau rose avec une pelle bleue. Creusez trois fois et le sable vole.
+659|Remontez-la et lâchez. Elle tourne vite, se met à vaciller et s’arrête doucement.
+660|Un gros jouet sauteur avec des oreilles de lapin. En vrai, on s’assoit dessus en tenant les oreilles. Ici, il rebondit et tourne, et existe en plein de couleurs.
+661|Un cheval en bois sur des patins bleus, avec une selle rouge. Il va d’avant en arrière, un peu plus lentement à chaque fois.
+662|Il tremble, s’ouvre d’un coup et montre un jouet surprise. Ouvrez-le encore et vous aurez peut-être autre chose.
+663|Une boule qui s’ouvre en tournant. Devinez d’abord~: «~What is inside?~» (Qu’y a-t-il dedans~?)
+664|Tournez le bouton trois fois et un jouet tombe. Pas besoin de pièces.
+665|Une petite maison, deux arbres et un bonhomme de neige sous verre. Secouez pour faire neiger.
+666|Une étoile jaune qui tourne et scintille. Parfaite pour dire bonne nuit.
+667|Un bocal blanc avec un couvercle bleu. Ouvrez-le et des pastilles colorées en jaillissent.
+668|Une grosse carotte orange avec des fanes vertes. En cinq bouchées elle disparaît, puis elle revient.
+669|Ronde et rouge avec une queue verte. Est-ce un fruit ou un légume~? Une bonne question pour les plus grands.
+670|Rouge, sucrée et pointue en bas.
+671|Un morceau de fromage jaune avec des trous. Montrez-le à la souris.
+672|Un hamburger qui se démonte~: pain, salade, viande, fromage, tomate et encore du pain. Nommez chaque couche en l’empilant.
+673|Une glace rose dans un cornet. C’est aussi la réponse à une devinette de Madame Hibou~: «~What is cold and sweet?~» (Qu’est-ce qui est froid et sucré~?)
+674|De la glace dans un grand verre avec une cerise dessus.
+675|Un donut rose avec des vermicelles et un trou au milieu.
+676|Un petit cupcake dans une caissette rose et blanche. Madame Hibou s’en sert dans son jeu pour compter.
+677|Un gâteau à étages avec des bougies. Chantez «~Happy birthday~» avant d’en prendre une bouchée.
+678|Les jouets classiques pour enfants et leur fonctionnement
+679|Des cubes en bois, une boîte à musique, un cheval à bascule~: certains jouets ne se démodent jamais. Voici <1>49 jouets classiques et aliments de dînette</1> avec leur nom en anglais et en français, à quoi ils ressemblent et comment ils marchent dans <2>Tiny Wonder Toy Shop</2>.
+680|Envie que votre enfant touche les 49 jouets en 3D et entende leur nom en anglais~? Jouez gratuitement à <1>Tiny Wonder Toy Shop</1> dans le navigateur. Sans publicité et sans téléchargement.
+681|Jouets musicaux
+682|Tambour jouet rouge avec deux baguettes
+683|C’est un tambour rouge. Boum, boum, boum~!
+684|Xylophone jouet arc-en-ciel avec deux baguettes
+685|C’est un xylophone arc-en-ciel. Ding, ding, ding~!
+686|Piano jouet rose
+687|C’est un piano rose. Tu peux jouer une chanson.
+688|Guitare jouet orange
+689|C’est une guitare jouet. La guitare a des cordes.
+690|Boîte à musique rose avec une danseuse
+691|C’est une boîte à musique rose. Écoute la musique~!
+692|Jouets pour construire et apprendre
+693|Six cubes colorés empilés en tour
+694|Ce sont des cubes. Construisons une tour~!
+695|Boîte à formes en bois
+696|C’est une boîte à formes. Cercle, carré, triangle~!
+697|Anneaux à empiler arc-en-ciel
+698|Ce sont des anneaux arc-en-ciel. Rouge, orange, jaune, vert, bleu, violet~!
+699|Trois ours gigognes rouge, bleu et jaune
+700|Ce sont des ours gigognes. Grand, moyen, petit~!
+701|Boulier en bois avec des perles colorées
+702|C’est un boulier. Comptons les perles~!
+703|Pot de crayons de cire colorés
+704|Ce sont des crayons de cire. Faisons un dessin~!
+705|Globe terrestre jouet sur pied
+706|C’est un globe tout rond. Voici notre monde.
+707|Télescope jouet violet sur trépied
+708|C’est un télescope violet. Regarde la lune et les étoiles.
+709|Touchez le tambour, le piano ou la boîte à musique dans <1>Tiny Wonder Toy Shop</1> et écoutez leur nom en anglais.
+710|Jeux d’imitation
+711|Théière jouet bleue avec des tasses et des biscuits
+712|C’est une théière bleue. Tu veux un peu de thé~?
+713|Caisse enregistreuse jouet bleu canard
+714|C’est une caisse enregistreuse jouet. Appuie sur les boutons~!
+715|Poupée en robe rose aux cheveux roux
+716|C’est une poupée en robe rose. Elle a les cheveux roux.
+717|Maison de poupée rose ouverte avec quatre pièces
+718|C’est une maison de poupée rose. Les poupées habitent ici.
+719|Maison jouet verte et orange
+720|C’est une haute maison. Une maison a une porte et des fenêtres.
+721|Château jouet aux tours colorées
+722|C’est un grand château. Un roi et une reine habitent ici.
+723|Grange jouet rouge avec une vache et un cochon
+724|C’est une grange rouge. La vache et le cochon habitent ici.
+725|Garage jouet avec des rampes
+726|C’est un garage jouet. Les voitures se garent ici.
+727|Montagne jouet avec une cabane et une cascade
+728|C’est une montagne jouet. La jeep monte et descend.
+729|Chevalier jouet en armure
+730|C’est un brave chevalier. Le chevalier habite dans un château.
+731|Viking jouet avec une barbe
+732|C’est un viking très fort. Il a une grande barbe.
+733|Magicien jouet au chapeau violet
+734|C’est un petit magicien. Regarde son grand chapeau violet~!
+735|Robot jouet violet et jaune souriant
+736|C’est un robot joyeux. Le robot sait marcher.
+737|Jouets pour bouger et jouer dehors
+738|Ballon de plage rayé
+739|C’est un ballon de plage. Le ballon rebondit.
+740|Ballon de foot noir et blanc
+741|C’est un ballon de foot. Tu peux taper dans le ballon.
+742|Cerf-volant jouet arc-en-ciel
+743|C’est un cerf-volant arc-en-ciel. Le cerf-volant vole dans le vent.
+744|Seau jouet rose avec une pelle bleue
+745|C’est un seau rose. Tu peux creuser dans le sable.
+746|Toupie colorée
+747|C’est une toupie. Elle tourne, tourne, tourne~!
+748|Lapin sauteur rose pour s’asseoir dessus
+749|C’est un lapin sauteur rose. Tu peux t’asseoir et sauter~!
+750|Cheval à bascule en bois
+751|C’est un cheval à bascule. Le cheval va d’avant en arrière.
+752|Surprises
+753|Cadeau rouge avec un ruban jaune
+754|C’est un cadeau rouge. Qu’y a-t-il dedans~?
+755|Boule surprise rose et transparente avec un poussin dedans
+756|C’est une boule surprise. Qu’y a-t-il dedans~?
+757|Distributeur de jouets rose
+758|C’est une machine à jouets rose. Tourne le bouton et gagne un jouet~!
+759|Boule à neige avec une maison et un bonhomme de neige
+760|C’est une boule à neige. Secoue-la pour faire neiger~!
+761|Étoile jouet jaune
+762|C’est une étoile jaune. Les étoiles brillent la nuit.
+763|Bocal blanc avec un couvercle bleu
+764|C’est un bocal blanc. Ouvre le couvercle~!
+765|Dînette
+766|Carotte jouet orange
+767|C’est une carotte orange. Les lapins aiment les carottes.
+768|Tomate jouet rouge
+769|C’est une tomate rouge. La tomate est ronde.
+770|Fraise jouet rouge
+771|C’est une fraise rouge. Les fraises sont sucrées.
+772|Morceau de fromage jaune avec des trous
+773|C’est du fromage jaune. La souris aime le fromage.
+774|Hamburger jouet avec fromage, tomate et salade
+775|C’est un gros hamburger. Miam, miam, miam~!
+776|Glace rose dans un cornet
+777|C’est une glace rose. La glace est froide.
+778|Coupe glacée rose et blanche dans un verre
+779|C’est une coupe glacée rose. Elle est froide et sucrée.
+780|Donut rose avec des vermicelles
+781|C’est un donut rose. Le donut est sucré.
+782|Cupcake dans une caissette rose et blanche
+783|C’est un petit cupcake. Il a une cerise dessus.
+784|Gâteau d’anniversaire avec des bougies
+785|C’est un gâteau d’anniversaire. Joyeux anniversaire~!
+786|À quoi sert chaque type de jouet
+787|Type de jouet
+788|Ce que les enfants exercent
+789|Mots à utiliser
+790|L’écoute et le rythme
+791|Jouets de construction
+792|Les formes, les tailles et le calcul
+793|Parler et attendre son tour
+794|Jouets d’extérieur
+795|Les verbes
+796|Deviner et poser des questions
+797|Les couleurs et les goûts
+798|Qu’est-ce qu’un «~shape sorter~»~?
+799|Une boîte avec des trous de formes différentes. L’enfant cherche le trou qui correspond à chaque pièce. Dans le magasin, elle s’appelle «~shape box~» (boîte à formes).
+800|Que sont les «~nesting toys~»~?
+801|Des jouets creux de tailles différentes qui s’emboîtent les uns dans les autres, comme les trois ours gigognes du magasin.
+802|Peut-on acheter ces jouets~?
+803|Non. Ils font partie d’un jeu gratuit, et rien ne coûte d’argent dans le magasin.
+804|Jouez avec ces jouets dans <1>Tiny Wonder Toy Shop</1> et écoutez leur nom en anglais. C’est un magasin de jouets 3D gratuit pour les tout-petits, sans publicité, sans téléchargement et sans connexion.
+805|31 animaux en images, leur cri en anglais, une phrase simple pour chacun et des devinettes à faire ensemble.
+806|Tiny Wonder Toy Shop~: jeu de jouets 3D gratuit pour tout-petits
+807|Un magasin de jouets 3D gratuit pour les 2 à 5 ans~: 105 jouets qui disent leur nom en anglais. Sans publicité, sans téléchargement, rien à lire, impossible de perdre.
+808|Un magasin de jouets 3D gratuit pour les enfants de 2 à 5 ans. C’est un coffre à jouets interactif~: votre enfant prend l’un des 105 jouets sur l’étagère, joue avec et entend son nom en anglais. Sans publicité, sans téléchargement, sans compte.
+809|Éducatif, exploration
+810|Peut-on jouer à Tiny Wonder Toy Shop sur une Smart TV ou avec une manette~?
+811|Oui. Ouvrez cette page dans le navigateur web de la télé. Il n’y a ni appli à télécharger ni connexion. Avec la télécommande, les flèches font marcher, OK prend un jouet et Retour revient en arrière. Une manette fonctionne aussi, en Bluetooth ou par câble, si le navigateur la reconnaît. Les navigateurs de Smart TV sont différents, et le vôtre doit pouvoir afficher des pages 3D (WebGL).
+812|Y a-t-il un chrono, ou une façon de perdre~?
+813|Non. C’est un jeu calme pour les 2 à 5 ans, où l’on ne peut pas perdre. Il n’y a pas de chrono, et une mauvaise réponse n’est jamais punie~: Madame Hibou dit «~Try again!~» (Essaie encore~!) ou montre où est le jouet.
+814|Mon enfant doit-il savoir lire~?
+815|Non. Les boutons sont des images et les mots sont dits à voix haute.
+816|Quels mots anglais mon enfant entendra-t-il~?
+817|Les noms de 105 jouets, chacun avec une courte phrase, en anglais américain. Les cinq petits jeux de Madame Hibou ajoutent les couleurs, les devinettes, les nombres et les directions. C’est idéal pour les premiers mots d’anglais à la maison. La voix peut être coupée.
+818|C’est pour quel âge~?
+819|Les tout-petits et les enfants de maternelle, de 2 à 5 ans. Pas besoin de savoir lire ni de connaître l’anglais pour commencer.
+820|Est-ce un jeu de caisse ou de marchande~?
+821|Non. Il n’y a ni clients, ni prix, ni caisse. C’est un magasin de jouets virtuel où les enfants prennent les jouets sur l’étagère et jouent avec.
+822|Combien ça coûte~?
+823|Rien. C’est un jeu gratuit dans le navigateur, et il n’y a rien à acheter dans le magasin.
+824|Y a-t-il de la publicité ou un chat~?
+825|Non. Il n’y a pas de publicité dans le jeu ni sur cette page, et il n’y a pas de chat.
+826|Faut-il télécharger quelque chose ou créer un compte~?
+827|Non. Le jeu fonctionne dans le navigateur, sans appli à installer ni inscription. La page charge environ 20 Mo~: utilisez le Wi-Fi la première fois.
+828|Qu’est-ce que le jeu enregistre sur mon enfant~?
+829|Rien. Il ne demande jamais de nom ni d’adresse e-mail et n’enregistre pas la progression. En décembre, il se souvient seulement, sur votre propre appareil, si son secret de Noël a été trouvé. Plus de détails dans notre politique de confidentialité.
+830|L’intérieur d’un magasin de jouets lumineux à deux étages, avec une tour de peluches et un toboggan
+831|Environ 20 Mo à charger~: mieux vaut le Wi-Fi. Avec du son.
+832|Marchez avec les flèches affichées à l’écran ou celles du clavier.
+833|Touchez un jouet pour le prendre sur l’étagère. Pressez-le, ouvrez-le, démontez-le ou remontez-le.
+834|Touchez Madame Hibou, en haut à gauche, pour ses jeux.
+835|Le bouton maison, en bas à gauche, ramène à la porte.
+836|Les boutons en haut à droite activent ou coupent la voix anglaise et la musique.
+837|Un coffre à jouets 3D interactif
+838|Le magasin a deux étages, vus à hauteur d’enfant. Chaque jouet se prend sur l’étagère et fait quelque chose~: il s’ouvre, se remonte, chante, s’en va ou se démonte. Il y a aussi des cadeaux, des boîtes, des puzzles et des livres à ouvrir.
+839|Premiers mots d’anglais
+840|Chaque jouet dit son nom, et les mots s’allument sur une carte à mesure qu’on les entend. C’est une façon douce de découvrir le vocabulaire anglais. Les cinq jeux de Madame Hibou~: trouver un jouet, les couleurs, les devinettes, compter et une chasse au trésor.
+841|Un jeu calme, où l’on ne perd pas
+842|Rien ne presse votre enfant. Il peut se promener, prendre un jouet, le reposer et passer au suivant, ou simplement écouter la musique. Si une question de Madame Hibou prend du temps, elle la répète et donne un indice.
+843|Prix, publicité et vie privée
+844|Rien. Il ne demande jamais de nom ni d’adresse e-mail et n’enregistre pas la progression. En décembre, il se souvient seulement, sur votre propre appareil, si son secret de Noël a été trouvé. Plus de détails dans notre <1>politique de confidentialité</1>.
+845|Découvrez les jouets
+846|Chaque jouet a un nom, une phrase et quelque chose à faire. En voici dix. Voyez <1>les 105 noms de jouets avec images</1>, ou lisez les pages sur les <2>animaux</2>, les <3>véhicules</3> et les <4>jouets classiques</4>.
+847|Camion de pompiers jouet rouge
+848|Train à vapeur jouet coloré
+849|Robot jouet bleu canard et orange
+850|Vocabulaire et guides pour les parents
+851|Guide pour les parents~: premiers mots d’anglais et jeux
+852|105 noms de jouets en anglais pour tout-petits
+853|31 noms et cris d’animaux
+854|25 noms de véhicules pour enfants
+855|Guide des jouets classiques, avec la dînette
+856|Premiers mots d’anglais~: guide Tiny Wonder pour les parents
+857|Tiny Wonder~: le guide des parents
+858|Tiny Wonder Toy Shop est un magasin de jouets 3D gratuit pour les enfants de 2 à 5 ans qui découvrent l’anglais. On y entend <1>plus de 700 mots et phrases courtes</1>, et les enfants n’ont pas besoin de savoir lire.
+859|Ce que votre enfant entendra
+860|Quand un enfant prend un jouet, le magasin dit son nom puis une chose simple à son sujet~: «~Elephant. It’s a blue elephant. An elephant has big ears.~» (Éléphant. C’est un éléphant bleu. L’éléphant a de grandes oreilles.) Les mots s’allument sur une carte à mesure qu’on les entend. Beaucoup de jouets ont aussi une lettre, comme «~G is for giraffe.~» (G comme giraffe, la girafe.)
+861|Les cinq jeux de Madame Hibou
+862|Jeu
+863|Ce que dit Madame Hibou
+864|Ce qu’on y travaille
+865|Trouver le jouet
+866|Le nom des choses
+867|Trouver la couleur
+868|Les couleurs avec des noms
+869|Devine qui
+870|Écouter et réfléchir
+871|Compter
+872|Les nombres
+873|Chasse au trésor
+874|Les directions, comme en haut et en bas
+875|Une mauvaise réponse n’est jamais punie. Madame Hibou dit «~Try again!~» (Essaie encore~!) ou montre où est le jouet.
+876|Les mots du magasin
+877|Pour voir les jouets derrière les mots, ouvrez les <1>noms de jouets avec images</1>.
+878|Thème
+879|Mots
+880|Animaux
+881|Ce qui roule, vole ou flotte
+882|Musique et jeux
+883|Maisons et personnages
+885|Formes et tailles
+886|Le corps
+887|Des façons de jouer ensemble
+888|Demandez le jouet avant Madame Hibou~: «~Can you find the red car?~» (Peux-tu trouver la voiture rouge~?)
+889|Répétez la phrase ensemble après le magasin.
+890|Laissez votre enfant être Madame Hibou et vous poser les questions.
+891|Ensuite, cherchez les mêmes choses à la maison~: quelque chose de rond, quelque chose de bleu, quelque chose qui fait «~beep, beep~».
+892|Informations pratiques pour les parents
+893|Pas de publicité, pas de compte et rien à acheter dans le magasin. Pas de chat non plus.
+894|Le magasin n’enregistre rien sur votre enfant. En décembre, il se souvient seulement, sur votre propre appareil, si son secret de Noël a été trouvé.
+895|Il charge environ 20 Mo~: utilisez le Wi-Fi la première fois.
+896|Il fonctionne au doigt, à la souris, avec les flèches du clavier, une manette ou une télécommande de télé.
+897|Mon enfant doit-il connaître un peu d’anglais~?
+898|Non. Chaque mot vient avec un jouet que votre enfant peut voir et toucher.
+899|La voix peut-elle parler une autre langue~?
+900|Non, seulement l’anglais pour l’instant.
+901|Ouvrez <1>Tiny Wonder Toy Shop</1> ensemble et laissez votre enfant choisir le premier jouet. C’est un magasin de jouets 3D gratuit pour les tout-petits, sans publicité, sans téléchargement et sans connexion.
+902|Jouets en anglais~: 105 noms en images et jeu 3D gratuit
+903|105 noms de jouets en anglais avec image, phrase simple et sens en français. Écoutez chacun dans un jeu 3D gratuit, sans publicité ni téléchargement.
+904|Jouets en anglais, avec images et un jeu 3D gratuit
+905|Noms de jouets en anglais
+906|Une voiture familiale rouge à quatre roues. Appuyez sur le klaxon pour entendre beep, beep, puis envoyez-la faire un tour. Le magasin en a aussi une verte et une bleue.
+907|Basse, rouge et rapide, avec de grandes roues à l’arrière. Son moteur est plus aigu que celui des autres voitures.
+908|Une voiture de police noire et blanche avec un insigne doré sur la portière. Allumez la sirène et les gyrophares clignotent en rouge et bleu.
+909|Un taxi jaune. Faites semblant d’être le chauffeur et demandez à votre enfant~: «~Where would you like to go?~» (Où veux-tu aller~?)
+910|Un solide camion vert au klaxon grave. Cherchez aussi l’orange, le violet et le jaune.
+911|Un gros camion de pompiers rouge. Lancez la sirène~: il projette de l’eau pendant que les lumières clignotent.
+912|Une jeep rouge décapotée aux gros pneus noirs. Elle klaxonne, file et revient.
+913|Une moto verte au moteur rutilant. En anglais, une moto fait vroom, vroom.
+914|Un scooter bleu canard à la selle ronde, comme dans les films italiens. Il a deux roues et un petit klaxon aigu.
+915|Un tricycle rouge avec une selle jaune. Comptez les roues~: une devant et deux derrière, ça fait trois.
+916|Un chariot en bois vert rempli de cubes colorés. Démontez-le et remettez chaque pièce à sa place.
+917|Une pelleteuse jaune sur chenilles. Son long bras descend et remonte, et la terre vole partout.
+918|Un tracteur de ferme avec d’énormes roues arrière et un chargeur à l’avant. Il sait creuser autant que rouler.
+919|Une locomotive à vapeur rouge, jaune et bleue. Tirez le sifflet pour entendre choo, choo, et regardez sortir la fumée.
+920|Un bateau rouge et blanc avec un petit ours à bord. Il monte et descend sur les vagues.
+921|Un petit voilier avec une voile blanche et orange. Il n’a pas de moteur~: c’est le vent qui travaille.
+922|Un sous-marin jaune aux hublots ronds. L’hélice tourne, le périscope regarde autour et des bulles remontent.
+923|Un hélicoptère bleu canard avec une étoile jaune. Les pales tournent, il monte tout droit et redescend.
+924|Un avion orange avec deux paires d’ailes jaunes. Il décolle et fait un looping complet.
+925|Une montgolfière rayée avec un tout petit ours dans la nacelle. Faites-la rebondir, faites-la tourner et saluez l’ours.
+926|Une fusée en bois aux ailerons rouges. Elle tremble, décolle dans une pluie d’étincelles et se repose.
+927|Ce robot bleu canard et orange se replie en voiture, une pièce à la fois. Appuyez encore sur le bouton et il se relève en robot.
+928|Le robot violet se change en avion. En avion, il fait un looping~; en robot, il s’envole d’un bond de fusée.
+929|Le robot rouge devient un camion de pompiers avec une échelle sur le toit. Il a une sirène dans les deux formes.
+930|Le costaud. Son bras levé devient le godet d’une pelleteuse.
+931|Noms de jouets en anglais, avec images
+932|Voici <1>105 jouets avec leur nom en anglais</1>, une image et leur sens en français. Ils viennent tous de <2>Tiny Wonder Toy Shop</2>, un jeu 3D gratuit où les enfants peuvent prendre chacun d’eux, jouer avec et entendre son nom. Touchez une image pour en savoir plus sur le jouet.
+933|Envie que votre enfant touche chaque jouet en 3D et entende son nom en anglais~? Jouez gratuitement à <1>Tiny Wonder Toy Shop</1> dans le navigateur. Sans publicité et sans téléchargement.
+934|Animaux jouets
+935|31 animaux, de la ferme à la mer. Voyez <1>les noms et cris des animaux</1> pour savoir ce que dit et fait chacun.
+936|Voitures, trains et avions jouets
+937|25 jouets qui roulent, flottent ou volent. Plus de détails dans <1>les noms de véhicules pour enfants</1>.
+938|Voiture jouet rouge
+939|Voiture de course jouet rouge aux grandes roues
+940|Voiture de police jouet noire et blanche
+941|Taxi jouet jaune
+942|Camion jouet vert
+943|Jeep jouet rouge
+944|Moto jouet verte
+945|Scooter jouet bleu canard
+946|Tricycle jouet rouge avec une selle jaune
+947|Chariot jouet vert rempli de cubes
+948|Pelleteuse jouet jaune
+949|Tracteur jouet avec un chargeur à l’avant
+950|Bateau jouet rouge et blanc avec un ours à bord
+951|Voilier jouet avec une voile blanche et orange
+952|Sous-marin jouet jaune
+953|Hélicoptère jouet bleu canard
+954|Avion jouet orange aux ailes jaunes
+955|Montgolfière jouet rayée avec un ours dans la nacelle
+956|Fusée jouet en bois
+957|Robot jouet violet
+958|Robot jouet rouge et jaune
+959|Robot jouet jaune et vert
+960|Chaque jouet de cette page dit son nom et sa phrase à voix haute dans <1>Tiny Wonder Toy Shop</1>.
+961|49 jouets pour la musique, la construction, l’imitation et les surprises. La page sur les <1>jouets classiques</1> explique comment chacun fonctionne.
+962|A, an ou these are~?
+963|Trois petites règles suffisent pour tous les jouets de cette page.
+964|La plupart des noms prennent <1>a</1>~: a ball (ballon), a kite (cerf-volant), a train (train).
+965|Les noms qui commencent par un son de voyelle prennent <1>an</1>~: an elephant (éléphant), an octopus (pieuvre), an owl (hibou), an abacus (boulier). Mais on dit <2>a</2> unicorn (licorne), car le mot commence par le son de «~you~».
+966|Pour les choses qui vont en groupe, on dit <1>these are</1>~: «~These are blocks.~» (Ce sont des cubes.) «~These are crayons.~» (Ce sont des crayons de cire.)
+967|Noms de jouets américains et britanniques
+968|Le magasin parle l’anglais américain. Quelques noms sont différents au Royaume-Uni.
+969|Anglais américain
+970|Anglais britannique
+971|Trois façons simples de s’exercer
+972|<1>Demander et chercher.</1> Dites «~Where is the kite?~» (Où est le cerf-volant~?) et laissez votre enfant montrer l’image.
+973|<1>Un mot de plus.</1> Ajoutez une couleur ou une taille~: a ball (un ballon), a big ball (un grand ballon), a big pink ball (un grand ballon rose).
+974|<1>La même chose à la maison.</1> Choisissez cinq jouets de cette page et cherchez les mêmes dans la chambre de votre enfant.
+975|Quels sont les noms de jouets les plus courants en anglais~?
+976|Pour commencer, prenez ball (ballon), doll (poupée), teddy bear (ours en peluche), car (voiture), train (train), blocks (cubes), puzzle (puzzle), kite (cerf-volant), drum (tambour) et robot (robot). Ces mots sont courts, et la plupart des enfants connaissent déjà ces jouets.
+977|Mon enfant peut-il entendre les mots~?
+978|Oui. Ouvrez Tiny Wonder Toy Shop et touchez un jouet. La voix dit son nom et une courte phrase, et les mots s’allument sur une carte.
+979|Puis-je l’utiliser en cours d’anglais ou en orthophonie~?
+980|Oui. Chaque jouet dit son nom et une courte phrase, et un bouton répète le mot. De temps en temps, la voix dit «~Say it with me!~» (Dis-le avec moi~!) et laisse une pause pour l’enfant. Rien à installer et aucun compte à créer~: cela marche aussi sur l’ordinateur ou la tablette de la classe.
+981|Est-ce gratuit~?
+982|Oui. Le jeu est gratuit, fonctionne dans le navigateur et ne demande pas de compte.
+983|Découvrez les 105 jouets dans <1>Tiny Wonder Toy Shop</1> et écoutez chaque nom en anglais. C’est un magasin de jouets 3D gratuit pour les tout-petits, sans publicité, sans téléchargement et sans connexion.
+984|Véhicules en anglais pour enfants~: 25 images et jeu gratuit
+985|Voitures, camions, trains, bateaux et avions~: 25 véhicules en anglais avec image et traduction. Écoutez chaque nom dans un jeu 3D gratuit pour enfants, sans publicité.
+986|Véhicules en anglais pour enfants, avec images et un jeu 3D gratuit
+987|Noms de véhicules en anglais
+988|Noms de véhicules en anglais pour enfants
+989|Voitures, trains, bateaux, avions et robots~: voici <1>25 véhicules avec leur nom en anglais</1> et en français, des images et ce que fait chacun dans <2>Tiny Wonder Toy Shop</2>. Presque tous se démontent, et votre enfant peut remettre les roues, les portières et les ailes une par une.
+990|Envie que votre enfant touche les 25 véhicules en 3D et entende leur nom en anglais~? Jouez gratuitement à <1>Tiny Wonder Toy Shop</1> dans le navigateur. Sans publicité et sans téléchargement.
+991|Où se déplace-t-il~?
+992|Endroit
+993|Véhicules
+994|Sur la route
+995|À la ferme ou sur un chantier
+996|Sur des rails
+997|Sur l’eau
+998|Sous l’eau
+999|Dans les airs
+1000|Dans l’espace
+1001|C’est une voiture rouge. La voiture a quatre roues.
+1002|C’est une voiture de course très rapide. À vos marques, prêts, partez~!
+1003|C’est une voiture de police. Elle a une sirène très forte.
+1004|C’est un taxi jaune. Le taxi te ramène à la maison.
+1005|C’est un camion vert. Le camion peut transporter des choses.
+1006|C’est un camion de pompiers rouge. Il aide à éteindre les incendies.
+1007|C’est une jeep rouge. La jeep peut grimper les côtes.
+1008|C’est une moto verte. Elle fait vroum, vroum~!
+1009|C’est un scooter qui brille. Il a deux roues.
+1010|C’est un tricycle rouge. Il a trois roues.
+1011|C’est un chariot vert. Il transporte les cubes.
+1012|Engins de chantier et trains
+1013|C’est une pelleteuse jaune. Elle creuse de grands trous.
+1014|C’est un gros tracteur. Le tracteur travaille à la ferme.
+1015|C’est un train jouet. Le train fait tchou, tchou~!
+1016|Klaxons, sirènes et moteurs~: écoutez-les dans <1>Tiny Wonder Toy Shop</1>, où chaque véhicule dit aussi son nom en anglais.
+1017|Sur l’eau et sous l’eau
+1018|C’est un bateau rouge. L’ours est dans le bateau.
+1019|C’est un petit voilier. Le vent pousse le bateau.
+1020|C’est un sous-marin jaune. Il va sous l’eau.
+1021|Dans les airs et dans l’espace
+1022|C’est un petit hélicoptère. Il peut monter et descendre.
+1023|C’est un avion jouet. L’avion vole dans le ciel.
+1024|C’est une grande montgolfière. Il y a un petit ours dans la nacelle.
+1025|C’est une fusée jouet. Elle vole jusqu’à la Lune.
+1026|Robots qui se changent en véhicules
+1027|C’est un grand robot. Il peut se changer en voiture.
+1028|C’est un robot violet. Il peut se changer en avion.
+1029|C’est un robot rouge. Il peut se changer en camion de pompiers.
+1030|C’est un robot très fort. Il peut se changer en pelleteuse.
+1031|Bruits et roues
+1032|Question
+1033|Que veut dire «~vehicle~»~?
+1034|«~Vehicle~» veut dire véhicule~: une machine qui transporte des gens ou des choses d’un endroit à un autre, comme une voiture, un bateau ou un avion.
+1035|Comment joue-t-on avec les véhicules du magasin~?
+1036|Prenez-en un et touchez les boutons en dessous~: faites sonner le klaxon ou la sirène, laissez-le filer, ou démontez-le et remontez-le.
+1037|Retrouvez ces 25 véhicules dans <1>Tiny Wonder Toy Shop</1> et écoutez leur nom en anglais. C’est un magasin de jouets 3D gratuit pour les tout-petits, sans publicité, sans téléchargement et sans connexion.
+1038|Bus Baleine~: jeu de vol 3D gratuit pour enfants
+1039|Un jeu de vol 3D gratuit pour enfants. Tu es une baleine, et tu es aussi le bus. Vole entre les nuages, ramène les animaux chez eux et écoute la chanson grandir.
+1040|Aventure, vol
+1041|Non. Il n’y a ni chrono ni score, et se cogner n’a aucune conséquence.
+1042|Non. Des images montrent où chacun veut aller, et une traînée d’étoiles indique le chemin.
+1043|Et si mon enfant ne sait pas encore diriger~?
+1044|Il suffit de lâcher~: la baleine suit les étoiles toute seule. Il ne reste plus qu’à appuyer sur le gros bouton.
+1045|Le voyage est-il sauvegardé~?
+1046|Oui, dans le navigateur où tu joues, sur cet appareil. Pour tout reprendre, ouvre les tickets et appuie sur «~Recommencer~».
+1047|Une baleine bleue souriante avec un bus rempli d’animaux sur le dos, qui souffle de l’eau en passant devant une montagne de glace
+1048|Se charge en un instant, moins de 1 Mo. Fonctionne sur téléphone et ordinateur. Avec du son.
+1049|Sur téléphone, fais glisser n’importe où pour tourner. Sur ordinateur, utilise les flèches ou fais glisser avec la souris.
+1050|Suis les étoiles jusqu’au prochain arrêt. La baleine s’arrête toute seule et les amis montent à bord.
+1051|Quand quelqu’un est arrivé, appuie sur le gros bouton, ou sur Espace, pour souffler. Hop, il s’envole et redescend sous une ombrelle.
+1052|Attrape des étoiles pour remplir l’anneau autour du bouton. Quand il est plein, appuie dessus pour un super souffle.
+1053|Souffle près d’un petit jardin tout sec pour le réveiller.
+1054|Touche le ticket en haut pour voir qui attend encore, et pour essayer tes cadeaux.
+1055|Le bus numéro 52 dessert dix arrêts, d’une montagne de glace jusqu’à la Lune, et dix amis l’attendent. Chacun apporte un son différent~: la musique grandit à mesure que le bus se remplit. Tous ceux que tu ramènes t’offrent un cadeau que la baleine peut porter. Le voyage commence au lever du soleil et finit la nuit, quand la baleine chante. Après, tu peux continuer à voler aussi longtemps que tu veux.
+1056|Rien. Bus Baleine est gratuit, fonctionne dans le navigateur et ne demande pas de compte. Il n’y a pas de publicité dans le jeu ni sur cette page.
+1057|Merryshelf~: jeux gratuits dans le navigateur
+1058|Jeux gratuits dans le navigateur, sans installation ni compte~: une baleine-bus volante, un village de Noël, une table de bricolage, un auto-battler, un magasin de jouets et un serpent.
+1059|Les jeux de Merryshelf
+1060|Choisis un jeu et joue. Rien à installer, pas de compte.
+1061|Un film de Noël de 75 secondes, dessiné en direct dans ton navigateur.
+1062|Regarder
+1063|Secrets de Noël
+1064|<1>Les jeux ont mis leurs habits de Noël, et chacun cache un secret.</1> <2>Trouve les six pour allumer la guirlande.</2>
+1065|Les surprises de Noël sont désactivées.
+1066|Indices
+1067|<1>Bus Baleine~:</1> En décembre, il y a un arrêt de plus, et quelqu’un y a raté son traîneau.
+1068|<1>Le village de la petite lumière~:</1> Quelqu’un dehors, dans la neige, aime les visites. Touche plusieurs fois.
+1069|<1>Copains de plâtre~:</1> Donne à un copain terminé le nom d’un renne.
+1070|<1>Shardcrown: Warhex~:</1> Tapote la couronne de l’écran titre.
+1071|<1>Tiny Wonder Toy Shop~:</1> Continue de secouer la boule à neige.
+1072|<1>Le serpent de l’île~:</1> Mange trois friandises de Noël dans la même partie.
+1074|Jeu de vol pour enfants
+1075|Tu es une baleine. Et tu es aussi le bus. Vole entre les nuages et ramène dix animaux chez eux, d’une montagne de glace jusqu’à la Lune. <1>Pas de chrono, rien à lire. Avec du son.</1><2>Comment jouer<3>~: Bus Baleine</3></2>
+1076|Village de Noël à explorer
+1077|Vole sous la forme d’une petite lumière dans un village sombre et enneigé. Réveille-le, entre dans toutes les maisons et regarde tout de près. <1>Pas de chrono, impossible de perdre.</1><2>Comment jouer<3>~: Le village de la petite lumière</3></2>
+1078|Création tout en douceur
+1079|Libère un animal surprise de son bloc de plâtre, enlève la poussière et peins-le comme tu veux. <1>Douze copains à trouver.</1><2>Comment jouer<3>~: Copains de plâtre</3></2>
+1080|Auto-battler de stratégie
+1081|Recrute des héros, place-les sur le plateau hexagonal et regarde la bataille se dérouler, jusqu’au Roi creux à la manche 20. <1>Gros jeu, mieux vaut le Wi-Fi.</1><2>Comment jouer<3>~: Shardcrown: Warhex</3></2>
+1082|Pour les tout-petits et la maternelle
+1083|Promenez-vous dans un magasin de jouets où tout se prend sur l’étagère. Chaque jouet dit son nom en anglais, et Madame Hibou propose cinq petits jeux. <1>Gros jeu, mieux vaut le Wi-Fi. Avec du son.</1><2>Comment jouer<3>~: Tiny Wonder Toy Shop</3></2>
+1084|Arcade rapide
+1085|Un jeu de serpent sur une île ensoleillée, avec un mode tranquille~: il s’écarte tout seul de la clôture et de sa queue. <1>Se charge en un instant.</1><2>Comment jouer<3>~: Le serpent de l’île</3></2>
+1086|À quel jeu jouer~?
+1087|<1>Pour voler~:</1> <2>Bus Baleine</2> est une douce balade dans les nuages, pour ramener des animaux chez eux. <3>Pour se promener~:</3> <4>Le village de la petite lumière</4> est un village de Noël enneigé où l’on peut tout approcher. <5>Pour se détendre~:</5> <6>Copains de plâtre</6> n’a ni chrono ni score. <7>Pour réfléchir~:</7> <8>Shardcrown: Warhex</8> est un jeu de stratégie avec vingt manches et quatre boss. <9>Avec un tout-petit~:</9> <10>Tiny Wonder Toy Shop</10> dit le nom de chaque jouet en anglais. <11>Pour quelques minutes~:</11> <12>Le serpent de l’île</12> démarre presque aussitôt.
+1088|Ton voyage en bus, ton village illuminé, tes copains peints et tes parties de Shardcrown sont gardés dans ton navigateur, sur cet appareil.
+1089|Politique de confidentialité - Merryshelf
+1090|Ce que Merryshelf enregistre sur votre appareil, ce qui est traité quand vous visitez le site, et comment sont gérées la publicité et la vie privée des enfants.
+1091|Politique de confidentialité
+1092|<1>En bref~:</1> vous n’avez pas besoin de compte, nous ne demandons ni votre nom ni votre e-mail, et vos parties sauvegardées restent dans votre navigateur. Certaines pages utilisent Google AdSense, qui se sert de cookies pour afficher des annonces.
+1093|Ce qui est enregistré sur votre appareil
+1094|Bus Baleine, Le village de la petite lumière, Copains de plâtre et Shardcrown enregistrent votre progression et vos réglages dans le stockage local de votre navigateur. Ces informations ne nous sont pas envoyées. Vous pouvez les supprimer à tout moment en effaçant les données de ce site dans votre navigateur, ce qui supprime aussi vos parties sauvegardées. Tiny Wonder Toy Shop et Le serpent de l’île n’enregistrent pas de progression. Si vous trouvez l’un des secrets de Noël, ou activez ou désactivez les surprises de Noël sur la page d’accueil, cela est aussi mémorisé sur votre appareil. Si vous choisissez une langue, ou fermez le message qui en propose une, c’est mémorisé de la même façon.
+1095|Ce qui est traité quand vous visitez le site
+1096|Notre site est diffusé par Cloudflare. Comme tout hébergeur web, Cloudflare traite des informations techniques, comme votre adresse IP et le type de navigateur, pour vous envoyer les pages et protéger le site. Voir <1>la politique de confidentialité de Cloudflare</1>.
+1097|Nous utilisons Cloudflare Web Analytics pour compter les visites et voir quelles pages sont populaires. Cet outil n’utilise pas de cookies, et nous ne nous en servons pas pour vous identifier.
+1098|Publicité
+1099|Merryshelf utilise Google AdSense, donc certaines pages peuvent afficher des annonces. Sur ces pages~:
+1100|Des fournisseurs tiers, dont Google, utilisent des cookies pour diffuser des annonces en fonction de vos visites précédentes sur ce site ou sur d’autres sites.
+1101|Les cookies publicitaires permettent à Google et à ses partenaires de vous montrer des annonces en fonction de vos visites sur ce site et sur d’autres sites d’Internet.
+1102|Vous pouvez désactiver les annonces personnalisées dans les <1>paramètres des annonces de Google</1>. Pour les autres fournisseurs, vous pouvez vous désinscrire sur <2>aboutads.info</2>.
+1103|Vous pouvez lire <1>comment Google utilise les informations des sites qui utilisent ses services</1>.
+1104|Les visiteurs de l’Espace économique européen, du Royaume-Uni et de Suisse sont invités à donner leur accord avant toute utilisation d’annonces personnalisées.
+1105|Enfants
+1106|Nous ne recueillons pas sciemment d’informations personnelles auprès d’enfants, et aucun jeu n’en demande. Nous ne mettons pas de publicité dans Bus Baleine ni dans Tiny Wonder Toy Shop, ni sur leurs pages, car ils sont faits pour les enfants.
+1107|Modifications
+1108|Si cette politique change, nous mettrons à jour cette page et la date en haut.
+1109|Des questions sur la vie privée~? Écrivez à <1>hello@merryshelf.com</1>. Si vous nous écrivez, nous recevons votre adresse e-mail et votre message, et nous nous en servons pour vous répondre.
+1110|Juste envie des mots ? Voici <1>les 105 noms de jouets en anglais, avec images</1>.
+1111|Jouets en anglais : liste de 105 noms avec images
+1112|Ball, doll, kite, robot, train et 100 autres : chaque jouet avec son nom anglais, une image, une phrase simple et sa traduction. À écouter dans un jeu 3D gratuit.
+1113|105 jouets en anglais avec images
+1114|Chacun avec son nom anglais, une image et sa traduction. Écoutez-les tous dans <1>Tiny Wonder Toy Shop</1>, un jeu 3D gratuit pour les tout-petits.
+1115|Jouer et écouter les noms
+1116|Sur cette page
+1117|Les 25 premiers
+1118|Voitures et avions
+1119|Classiques
+1120|Liste de A à Z
+1121|25 jouets pour commencer
+1122|Beaucoup d’enfants connaissent déjà ces jouets. Montrez une image et demandez à votre enfant comment on dit en anglais. Les 105 sont plus bas, par groupes puis de A à Z.
+1123|Les 105 noms en anglais, de A à Z
+1124|Les mêmes 105 jouets en simple liste, pratique pour les cours et les jeux de mots.
+1125|Mis à jour le <1>28 décembre 2026</1>
+1126|105 noms de jouets en anglais, avec images

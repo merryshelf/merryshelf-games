@@ -1,0 +1,9 @@
+Bò;Heo;Cừu;Vịt;Mèo;Chó;Ếch;Chuột;Sư tử;Gà con;Thỏ;Ốc sên;Hươu cao cổ;Voi;Hổ;Khỉ;Gấu trúc;Gấu;Gấu Bắc Cực;Koala;Con lười;Capybara;Hồng hạc;Vẹt;Cú;Cá voi;Bạch tuộc;Rùa;Chim cánh cụt;Khủng long;Kỳ lân
+Ai có cái cổ dài?;Hươu cao cổ;Ai có tai to và mũi dài?;Voi;Ai có tám cánh tay?;Bạch tuộc;Ai có cái mai cứng?;Rùa;Ai sống ở biển?;Cá voi;Ai biết bay?;Vẹt;Thỏ thích ăn gì?;Cà rốt
+Trống;Đàn xylophone;Đàn piano;Đàn ghi-ta;Hộp nhạc;Khối gỗ;Hộp thả hình;Vòng xếp chồng;Gấu lồng nhau;Bàn tính;Bút sáp màu;Quả địa cầu;Kính thiên văn;Ấm trà;Máy tính tiền;Búp bê;Nhà búp bê;Ngôi nhà;Lâu đài;Chuồng trại;Ga-ra;Ngọn núi;Hiệp sĩ;Người Viking;Phù thủy;Robot
+Quả bóng;Bóng đá;Con diều;Cái xô;Con quay;Thỏ nhún;Ngựa bập bênh;Món quà;Bóng bất ngờ;Máy đồ chơi;Quả cầu tuyết;Ngôi sao;Cái lọ;Cà rốt;Cà chua;Dâu tây;Phô mai;Bánh burger;Kem;Ly kem;Bánh donut;Bánh cupcake;Bánh sinh nhật
+to tiếng;yên lặng;nhanh;chậm;to;nhỏ;ở trên;ở dưới;làm ơn;cảm ơn;xin chào;nảy;xoay;bay;đào;Bên trong có gì?;ngọt;lạnh;tròn;ngon quá
+Xe cứu hỏa;Tàu hỏa;Robot ô tô;Con hươu cao cổ đâu?;Chiếc xe tải xanh lá đâu?;Ai có cái cổ dài?;Ba con vịt!;Con đến rất gần rồi!
+Ô tô;Xe đua;Xe cảnh sát;Taxi;Xe tải;Xe jeep;Máy kéo;Máy xúc;Xe máy;Xe scooter;Xe ba bánh;Xe kéo;Thuyền;Thuyền buồm;Tàu ngầm;Trực thăng;Máy bay;Tên lửa
+đỏ;cam;vàng;xanh lá;xanh dương;tím;hồng;xanh ngọc;nâu;đen;trắng;xám;hình tròn;hình vuông;hình tam giác;vừa;đầu;mắt;tai;mũi;cánh tay;chân;bàn chân;bụng;cánh;đuôi
+Khinh khí cầu;Robot máy bay;Robot xe cứu hỏa;Robot máy xúc;Cái gì kêu bíp, bíp?;Ô tô;Cái gì kêu xình xịch?;Tàu hỏa;Cái gì kêu brừm, brừm?;Xe máy;Cái gì có hai bánh?;Xe scooter;Cái gì có ba bánh?;Xe ba bánh;Cái gì có bốn bánh?;Cái gì đào những cái hố to?;Máy xúc;Cái gì bay đến mặt trăng?;Tên lửa

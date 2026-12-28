@@ -1,0 +1,479 @@
+664|«{0}»
+666|Spedizione di Dawnmarch
+668|Patto Umbral
+671|Roccheforti di Runeholt
+673|Avanguardia
+674|Ramingo
+675|Arcanista
+677|Mistico
+678|Ombra
+680|Picchiera di Dawnmarch
+681|Tank in prima linea
+682|Tenere la linea
+683|Ottiene uno scudo di {shield} per 4 s e provoca i nemici entro 2 caselle per 2,5 s.
+685|Nano delle colline con l’ascia
+686|Fendente tellurico
+687|Colpisce il terreno: {damage} danni fisici ai nemici adiacenti e +30 Armatura per 4 s.
+689|Arciera elfa dei boschi
+690|Tiratrice
+691|Raffica di spine
+692|Scocca una freccia a ciascuno dei 3 nemici più vicini: {damage} danni fisici.
+694|Accolito delle tombe
+695|Evocatore
+696|Risveglia Spoglia
+697|Risveglia una Spoglia con {huskHp} PV accanto al nemico più vicino e cura l’alleato più ferito di {heal}.
+699|Ramingo errante
+700|Marchio del cacciatore
+701|Un colpo perforante al nemico più prezioso: {damage} danni fisici. Lo marchia per 6 s, così subisce +{amp%} danni.
+703|Berserker orco
+704|Picchiatore
+705|Furia di sangue
+706|Per 5 s ottiene +{as%} velocità d’attacco e i suoi attacchi colpiscono tutti i nemici adiacenti al bersaglio per il 50% dei danni.
+708|Guardiano arboreo
+709|Radici avvolgenti
+710|Immobilizza i nemici entro 2 caselle per {root} s e si cura di {heal} in 3 s.
+712|Fabbro di rune
+713|Supporto
+714|Runa di protezione
+715|Protegge i 2 alleati con meno PV con uno scudo di {shield} per 4 s; quando finisce, ogni scudo esplode: {burst} danni magici ai nemici adiacenti.
+717|Paladina radiosa
+718|Guaritrice in prima linea
+719|Consacrazione
+720|Consacra un’area di raggio 2 per 4 s: gli alleati recuperano {heal}/s, i nemici subiscono {damage} danni magici/s.
+722|Strega dell’ombra
+723|Incantatrice
+724|Sifone d’anime
+725|Canalizza per 2 s sul bersaglio: {damage} danni magici, e si cura del 50% di essi. Un bersaglio ucciso dal sifone risorge come Spoglia alleata.
+727|Cacciatrice della radura
+728|Assassina
+729|Balzo al chiaro di luna
+730|Appare accanto al nemico con meno PV entro 4 caselle e colpisce per {mult%} dei danni d’attacco; se lo uccide, balza subito di nuovo.
+731|Maelis il Grigio
+732|Arcimago Grigio
+733|Sbarramento arcano
+734|6 dardi arcani divisi tra i nemici entro 2 caselle dal bersaglio attuale: {damage} danni magici ciascuno.
+736|Il Cavaliere d’ombra
+737|Carica dello spergiuro
+738|Carica attraverso il nemico più lontano entro 4 caselle: {damage} danni fisici a tutti i nemici sulla linea; ottiene uno scudo pari al 40% dei danni inflitti.
+740|Golem di fiamma
+741|Nucleo di magma
+742|Erutta: {damage} danni magici entro 2 caselle, bruciatura di {burn}/s per 4 s e 25% di danni subiti in meno per 4 s.
+744|il Dragone Antico
+745|Incantatore leggendario
+746|Tempesta di spore
+747|Un cono di 3 caselle: {damage} danni magici, immobilizza per 1,5 s e cura di {heal} gli alleati nel cono. Passiva: una volta sotto il 30% dei PV, è invulnerabile per 2 s e si cura del 30%.
+749|il Re dell’Incudine
+750|Picchiatore leggendario
+751|Verdetto degli abissi
+752|Balza sulla casella che colpisce più nemici: {damage} danni fisici nel raggio di 1 casella e {stun} s di stordimento.
+753|Spoglia
+754|Morto risorto
+755|Evocazione
+756|Il Re Vuoto
+757|Ultimo portatore della Shardcrown
+758|Boss finale
+759|Recidere i vivi
+760|Colpisce tutti i nemici entro 2 caselle per {damage} danni fisici e li congela per 1 s.
+761|Re
+762|Dottrina del muro di scudi
+763|Gli alleati adiacenti a un eroe di Dawnmarch ottengono +20 Armatura e RM
+764|+45 Armatura e RM; gli eroi di Dawnmarch ottengono +15% velocità d’attacco
+765|Prezzo di sangue
+766|Gli eroi Umbral si curano del 15% dei danni inflitti
+767|30% di cura; ogni nemico ucciso risveglia una Spoglia alleata (max 3)
+768|Legame di radici
+769|Gli eroi di Elderglade fermi da 2 s recuperano il 2% dei PV massimi al secondo
+770|4% al secondo, più +20% velocità d’attacco finché restano radicati
+771|Baluardo runico
+772|La prima volta sotto il 50% dei PV: uno scudo runico pari al 25% dei PV massimi per 4 s
+773|Scudo del 45%; quando finisce esplode: 150 danni magici ai nemici adiacenti
+774|Le Avanguardie ottengono +25 Armatura e RM
+775|+55 Armatura e RM
+776|+100 Armatura e RM
+777|Ogni attacco dà +6% velocità d’attacco (si accumula 8 volte)
+778|+12% per attacco
+779|Tutti gli alleati +15 Potere magico, gli Arcanisti +30
+780|Tutti gli alleati +30 Potere magico, gli Arcanisti +60
+781|Sotto il 50% dei PV: +40% velocità d’attacco e 10% di cura dai danni
+782|+80% velocità d’attacco e 20% di cura
+783|Tutti gli alleati +15 RM e +2 mana al secondo
+784|+30 RM e +4 mana al secondo
+785|All’inizio del combattimento le Ombre balzano nella fila posteriore nemica e ottengono +30% probabilità di critico per 4 s
+786|Raffica dal cielo
+787|innesco
+788|carica
+789|Brannoc lancia Lysa sopra il gruppo di nemici più fitto; piovono tre ondate di frecce.
+790|Brannoc lancia la sua abilità con Lysa entro 2 caselle
+791|Sigillo della pioggia di stelle
+792|arma
+793|spara
+794|Il marchio di Kael diventa un Sigillo; Maelis vi fa cadere sei stelle, che si propagano ai vicini, poi il Sigillo implode.
+795|Maelis lancia la sua abilità finché il Sigillo di Kael è attivo
+796|Requiem vuoto
+797|combustibile
+798|amplificatore
+799|Le tue Spoglie vengono fatte a pezzi e le loro anime investono tutta la scacchiera. Se Ser Morvane è vivo, l’ondata colpisce il 35% più forte.
+800|Morrow apre con una Spoglia; Vexmora lancia la sua abilità con 2 o più vive
+801|Santuario di Solradice
+802|àncora
+803|Un albero di luce cresce intorno a Oldbark: gli alleati all’interno si curano e subiscono il 30% di danni in meno per 6 s, i nemici sono immobilizzati e bruciano.
+804|Isolde lancia la sua abilità con Oldbark entro 2 caselle
+805|Incudine degli abissi
+806|ricettacolo
+807|Tre colpi di martello riforgiano Cinderheart in un Titano Fuso per 8 s: enorme, con uno scudo, e ogni pugno schizza fuoco. Dagna aggiunge una protezione.
+808|Thrain lancia la sua abilità con Cinderheart entro 3 caselle
+809|Il Santuario dell’alba
+810|Il primo Frammento cadde nei prati di Dawnmarch. I predoni ci sono arrivati prima di te.
+811|Cuore di Elderglade
+812|Sotto le grandi radici qualcosa beve dal secondo Frammento.
+813|La Rocca di Brace
+814|I nani sigillarono questa forgia con il terzo Frammento che ancora bruciava dentro.
+815|Il Trono Vuoto
+816|L’ultimo Frammento sta nella corona di un re morto trecento inverni fa.
+817|Grokka il Divoraframmenti
+818|Signore della guerra dei predoni
+819|Ha ingoiato un Frammento intero. Che ha ancora fame.
+820|Pesta il terreno dove i tuoi eroi sono più vicini tra loro: 150 danni e 0,9 s di stordimento. Sotto metà salute attacca e pesta più in fretta.
+821|Il Boscomarcio
+822|Il più antico dei Corrotti
+823|La foresta ricorda ogni ascia. Anche lui.
+824|Radici erompono sotto due eroi: 170 danni, li trattengono, li avvelenano e lasciano una Spoglia accanto a ciascuno. Sotto metà salute colpisce tre eroi, ottiene uno scudo e si cura per un po’.
+825|La Forgia Scatenata
+826|Macchina senza padrone
+827|Nessuno l’ha accesa. Nessuno può spegnerla.
+828|Rovescia scorie su quattro eroi: 330 danni a ciascuno, 140 agli eroi accanto. Sotto metà salute ne rovescia cinque e brucia tutti entro 2 caselle.
+829|Inginocchiati, o diventa parte della neve.
+830|Congela le due file più piene per 300 danni, poi chiama Spoglie ghiacciate. Al 60% e al 28% di salute la sua corona si risveglia: un’onda di gelo colpisce tutto il tuo esercito e lui diventa più veloce.
+831|La Marcia
+832|La strada verso il Trono Vuoto, come la raccontano i canti.
+833|Inverno duro
+834|I nemici hanno il 10% di salute in più.
+835|Denti più affilati
+836|I nemici hanno l’8% di danni d’attacco in più.
+837|Guardia reale
+838|I boss iniziano con uno scudo pari al 20% della loro salute.
+839|Vecchie ferite
+840|Inizi la partita con 80 di salute.
+841|L’ultimo Giuramento
+842|Le scelte dei Frammenti della Corona offrono due frammenti invece di tre, e i nemici ottengono un altro 8% di salute.
+843|Scheggia
+844|Frammento
+845|Corona
+846|Cote di brace
+847|I tuoi eroi infliggono +12% danni d’attacco.
+848|Scheggia di pietra protettiva
+849|I tuoi eroi ottengono +18 Armatura e Resistenza magica.
+850|Linfa di cuorelegno
+851|I tuoi eroi ottengono +14% PV massimi.
+852|Vena d’argento vivo
+853|I tuoi eroi ottengono +14% velocità d’attacco.
+854|Mente accesa
+855|I tuoi eroi iniziano ogni battaglia con +25 mana.
+856|Lente di vetro runico
+857|I tuoi eroi ottengono +25 Potere magico.
+858|Moneta del mercante
+859|+2 oro all’inizio di ogni round.
+860|Racconto del veterano
+861|Ottieni subito 6 ESP e +1 ESP a ogni round.
+862|Giuramento cremisi
+863|I tuoi eroi si curano del 12% dei danni che infliggono.
+864|Cuore di brinavetro
+865|I nemici sono infreddoliti per i primi 6 s: −35% velocità d’attacco.
+866|Giuramento riecheggiante
+867|I Giuramenti si ricaricano il 40% più in fretta e infliggono +25% danni.
+868|Evocatempeste
+869|Ogni 5º attacco di un eroe scatena un fulmine a catena su 3 nemici: {dmg} danni magici.
+870|Brace della fenice
+871|Il tuo primo eroe a cadere in ogni battaglia si rialza con il 50% dei PV.
+872|Tesoro del drago
+873|Ottieni subito 14 oro. Interesse massimo +2.
+874|Cotta di rovi
+875|Chi attacca in mischia subisce {thorns} danni magici ogni volta che colpisce i tuoi eroi.
+876|Stendardo del muro di scudi
+877|Gli eroi nella tua prima fila iniziano con uno scudo pari al 35% dei PV massimi per 8 s.
+878|Corona dei molti
+879|+1 alla dimensione della squadra.
+880|Corona del campione
+881|Il tuo eroe più prezioso combatte con +60% PV, +50% danni d’attacco e +50 Potere magico.
+882|Corona della fame
+883|Ogni volta che cade un nemico, i tuoi eroi ottengono +10% danni d’attacco e +12 Potere magico, e si curano del 6% dei PV massimi.
+884|Corona delle stelle cadenti
+885|Ogni 5 s tre stelle colpiscono nemici a caso: {dmg} danni magici nel raggio di 1 casella.
+886|Corona dell’inverno
+887|All’inizio della battaglia l’unità nemica più forte resta congelata per 3,5 s e i tuoi eroi subiscono il 25% di danni in meno per 8 s.
+888|La Corona spezzata
+889|Quando la Shardcrown andò in frantumi sopra il Warhex, le sue schegge caddero in ogni terra che le aveva giurato fedeltà. Ora quattro potenze marciano sulla piana dove si spezzò, ognuna certa che chi avrà più frammenti sarà incoronato. Si sbagliano su quasi tutto il resto, ma su una cosa sono d’accordo: decide il Warhex.
+890|Una spedizione di cavalieri, esploratori e studiosi che marciò verso est per trovare la Corona e non tornò più indietro. Disciplinata, consacrata al sole e a corto di pazienza.
+891|Un patto di stregoni, berserker e di peggio, tenuto insieme da una sola regola: tutto ha un prezzo, e lo paga qualcun altro.
+892|La foresta vivente in persona, che manda al Warhex i suoi elfi e i suoi guardiani arborei. È lenta alla collera, e ancora più lenta al perdono.
+893|Le roccheforti dei nani sotto le montagne, dove ogni scudo è inciso di rune e ogni rancore viene messo per iscritto.
+894|La montagna non si muove. Io nemmeno.
+895|Brannoc tenne per tre giorni il Nonuplo Cancello quando arrivò l’Inverno Vuoto, e i cantori delle sale discutono ancora su quanti troll vi caddero. La sua ascia fu forgiata attorno a una scheggia dell’antica Corona; quando la cala, trema l’intera casella.
+896|Ogni freccia è un seme. Alcune germogliano.
+897|Lysa è cresciuta tra le chiome di Elderglade, dove gli alberi insegnano la pazienza e le spine tutto il resto. Le sue frecce sono cresciute, non intagliate. Non ha mai perdonato a Brannoc la prima volta che l’ha lanciata, e da allora non gli ha mai detto di no.
+898|Io non sbaglio. È solo che non ho ancora scelto.
+899|Un esploratore di Dawnmarch uscito da solo dalle terre desolate dell’est, tre stagioni dopo che la sua compagnia era stata data per persa. Kael marchia le prede con una freccia di sole che non svanisce mai, e Maelis legge quei marchi come una mappa di dove devono cadere le stelle.
+900|Il dolore è un tamburo. Grokka balla.
+901|Grokka ha giurato il suo sangue al Patto Umbral per un solo motivo: gli hanno promesso gli scontri più grandi. Quando la furia lo prende, le ferite non contano più e la sua grande ascia smette di scegliere i bersagli. È raro che due superstiti descrivano lo stesso orco.
+902|...Hm. Piano, piccoli. Prima le radici.
+903|Oldbark era un alberello quando la Shardcrown era intera e un gigante grigio quando si spezzò. Parla di rado e si muove ancora meno, ma quando decide di agire, la terra decide con lui: radici erompono dalla scacchiera per trattenere i nemici mentre nuova corteccia chiude le sue ferite.
+904|Batti finché è rovente. Vale per l’acciaio e per le persone.
+905|La migliore fabbro di rune delle Roccheforti porta la fucina sulla schiena e il caratteraccio a fior di pelle. Le sue rune di protezione si posano sugli alleati come ferro che si raffredda e divampano quando infine si spezzano, così chi ne rompe una di solito se ne pente.
+906|La tua forza? Non temere. Ne avrò buona cura.
+907|Cacciata dalla Torre Grigia perché faceva le domande sbagliate, Vexmora ha risposto a tutte da sola, al buio. Prosciuga le vittime attraverso un legame viola e si tiene ciò che prende. Chi finisce non sempre resta a terra: qualcuno risorge come Spoglia e combatte per lei.
+908|Le stelle sono pazienti. Io no.
+909|Maelis è arcimago di Dawnmarch da più tempo di quanto vivano i suoi capitani. Studia il cielo come un generale studia una mappa, e con il marchio di Kael come mira può far cadere un’intera costellazione su un solo nemico.
+910|Ciò che resta quando la magia Umbral ha finito con un guerriero caduto. Le Spoglie non provano dolore, non portano rancore e non si fermano.
+911|Tenete. La linea. TENETE.
+912|Tamsin era traghettatrice finché i predoni non le bruciarono il traghetto. Dawnmarch le diede una picca, uno scudo a torre e una sola lezione, e lei non voleva altro. Non ha mai fatto un passo indietro su un campo di battaglia, e le reclute combattono meglio solo perché lei si accorgerebbe se scappassero.
+913|Il riposo è un privilegio. Non il tuo.
+914|Nessuno ricorda chi fosse Morrow prima della maschera. Dopo ogni battaglia l’accolito percorre il campo con una lanterna verde e fa a ogni caduto la stessa domanda sommessa. La maggior parte dice di sì. Per gli altri c’è posto nella lanterna.
+915|Resta nella mia luce, e nulla ti raggiungerà.
+916|Isolde portò fuori dalla Corruzione un alberello di Solradice morente dentro il proprio elmo, e da allora la foresta esaudisce le sue preghiere. La terra che benedice resta benedetta: dove si è fermata spunta l’erba tra le lastre di pietra, anche d’inverno.
+917|Non mi sentirai. Non mi vedrai.
+918|Elderglade manda frecce ai suoi nemici, e Ilyra a chi ha dato gli ordini. Si muove tra le chiazze di luce lunare come tra le stanze della stessa casa, sempre verso il più debole, e non si ferma al primo.
+919|Un tempo ero un cavaliere. Ora sono il buio che i cavalieri temono.
+920|Ser Morvane giurò di proteggere la Shardcrown con la vita, e lo fece. Ciò che si rialzò dopo conservò l’armatura, il temperamento da cavaliere e nessuno dei voti. Conobbe il Re Vuoto quando il re aveva un volto, ed è l’unico sul Warhex a non essere curioso di cosa ci sia sotto la corona.
+921|*il rumore dello sportello di una fornace che si apre*
+922|Le Roccheforti costruirono Cinderheart per portare il minerale in gallerie troppo calde per i nani. Portò minerale per duecento anni, poi una scheggia della Corona cadde nel suo focolare e cominciò ad avere opinioni. Dagna gli parla. Sostiene che lui ascolti.
+923|Ho dormito per un’era. Svegliami con dolcezza.
+924|Quella che Elderglade chiama la sua collina settentrionale è la schiena di Mossfang. Il Dragone Antico si sdraiò prima che spuntasse il primo albero e non vide motivo di alzarsi finché la Corona non si spezzò con un fracasso maleducato. Il suo respiro è polline, spore e tempo atmosferico molto antico.
+925|Inginocchiati davanti all’incudine, o fatti forgiare sopra.
+926|Thrain Deepforge porta la corona delle Roccheforti perché l’ha fatta lui, e brandisce l’incudine reale perché nessun martello gli è mai sopravvissuto. Vuole riforgiare lui stesso la Shardcrown, e stavolta come si deve. Ha già trovato diversi difetti nell’opera originale.
+927|Fu l’ultimo a portare la Shardcrown intera, e la portava quando si spezzò. Il suo cuore si fermò, il suo regno gelò e la sua corte giace sotto il ghiaccio del lago del trono, ma le schegge conficcate nel suo elmo non lo lasciano finire di morire. Ogni Frammento che porti era suo. Li sente tornare a casa, uno per uno.
+928|Tre copie di un eroe si fondono in un eroe a due stelle più forte.
+929|Brannoc lancia Lysa solo se lei è entro 2 caselle da lui.
+930|Il marchio di Kael diventa un Sigillo quando Maelis è sulla scacchiera. Tienili in vita entrambi.
+931|Risparmiare oro frutta interessi: +1 ogni 10 oro, fino a +5 a round.
+932|Gli eroi di Elderglade si curano quando stanno fermi. Piantali in prima linea.
+933|Con quattro eroi di Runeholt sulla scacchiera, i loro scudi runici divampano quando finiscono.
+934|Ogni nemico ucciso da Sifone d’anime risorge come Spoglia al tuo fianco.
+935|Chi sta in prima linea va nella fila più vicina al nemico; arcieri e maghi dietro.
+936|Premi Spazio per combattere, D per rinnovare e F per comprare esperienza.
+937|Le caselle che si illuminano contro un boss mostrano dove cadrà il prossimo colpo.
+938|Ogni cinque round si chiude con un boss. Il teschio sopra la scacchiera mostra quanto manca.
+939|I Frammenti della Corona durano per tutta la partita. Scegli quello adatto all’esercito che hai già.
+940|Thrain può forgiare Cinderheart in un Titano Fuso. Tienili entro 3 caselle, e aggiungi Dagna per una protezione.
+941|Isolde e Oldbark fanno crescere insieme un albero di luce. Combatti dentro il suo cerchio.
+942|Vexmora e Morrow trasformano le Spoglie in un’ondata di anime. Porta Morvane e colpirà il 35% più forte.
+943|Il Re Vuoto non lascia il suo trono: se perdi contro di lui puoi riprovare finché ti resta salute.
+944|A portata
+945|{0} è a {1} caselle (max {2})
+947|Nessun limite di portata
+948|Scatta con 2 Spoglie sulla scacchiera
+949|Morvane amplifica l’ondata
+950|Dagna protegge il Titano
+951|Battistrada di Dawnmarch
+952|Pattuglia dello Stendardo Solare
+953|Avanguardia della Spedizione
+954|Predoni Umbral
+955|Banda di guerra del Patto
+956|Coro Vuoto
+957|Custodi di Elderglade
+958|Sentinelle del Boscospino
+959|Cacciatori del Boschetto
+960|Banda di scudi di Runeholt
+961|Compagnia Deepforge
+962|Guardia dell’Incudine
+963|Spoglie risorte
+964|Sciame di Spoglie
+965|Lettura dell’elenco dei materiali
+966|Costruzione del Warhex
+967|Pittura degli eroi
+968|{0}. Premi Lotta!
+969|{0} di interesse
+970|{0} di serie
+971|+{0} oro (incl. {1})
+972|+{0} oro
+973|Metti gli eroi nella tua metà del Warhex
+974|La scacchiera è piena: sali di livello per schierarne più di {0}
+975|{0} venduto per {1} oro
+976|Vendi per {0}◉
+977|Griglia di calibrazione attiva: confronta i centri delle caselle con la tua base Blender
+978|Griglia di calibrazione disattivata
+979|Avvio non riuscito: {0}. Servi la cartella via HTTP (npm start) e usa un browser con WebGL.
+980|{0} si unisce al tuo stendardo
+981|{0} sale a {1}
+982|Livello {0}: {0} eroi sulla scacchiera
+983|La tua salute. Se perdi un round subisci danni.
+984|Oro. Interesse: +1 ogni 10 risparmiati (max 5).
+985|Serie di vittorie o sconfitte
+986|Velocità di combattimento (S)
+987|Velocità di combattimento: {0}×
+988|Come si gioca (H)
+989|Come si gioca
+990|Impostazioni e menu (Esc)
+991|Impostazioni e menu
+992|Tratti
+993|Giuramenti
+994|Metti eroi nella tua metà per risvegliarne i tratti.
+995|{0} aspetta in panchina
+996|Serve {0}
+997|Legati · entro {0} caselle
+998|Legati · qualsiasi distanza
+999|Frammento della Corona
+1000|Giuramento
+1001|Innesco:
+1002|{0} s di ricarica
+1003|Liv.
+1004|Compra 4 ESP (F)
+1005|ESP
+1006|Nuove offerte (D)
+1007|Rinnova
+1008|Inizia il combattimento (Spazio)
+1009|Lotta!
+1010|Vendi per <b></b> oro
+1011|Oro insufficiente
+1012|La tua panchina è piena
+1013|Già al livello massimo
+1014|Prima recluta un eroe dal negozio
+1015|Copie possedute
+1016|Boss
+1017|Tocca un eroe, poi una casella per spostarlo, oppure trascinalo
+1018|Trascina per schierare · E o trascina sul negozio per vendere
+1019|Atto {0}
+1020|Prova della Corona {0}
+1021|Round {0}
+1022|Il bottino di guerra
+1023|{0} vittorie
+1024|{0} sconfitte
+1025|{0} / {1} ESP
+1026|Livello max
+1027|/ {0} in campo
+1028|Caduto
+1029|Prima finisci il combattimento in corso
+1030|Recluta eroi dal negozio, trascinali nella tua metà del Warhex (le quattro file più vicine a te), poi premi <b>Lotta!</b>. Il combattimento è automatico. Marcia attraverso <b>quattro atti di cinque round</b>; ognuno finisce con un boss, e per vincere devi battere il Re Vuoto.
+1031|<b>Tre copie</b> di un eroe si fondono in una versione ★★ più forte; tre ★★ fanno ★★★.
+1032|<b>Tratti</b>: schierare 2+ eroi di una fazione o classe sblocca dei bonus (pannello a sinistra).
+1033|<b>Frammenti della Corona</b>: dopo alcuni round e dopo ogni boss prendi una reliquia su tre. Ognuna cambia il resto della partita.
+1034|<b>I boss</b> segnano le caselle che stanno per colpire. Diventano più pericolosi man mano che la loro salute cala.
+1035|<b>Giuramenti</b>: certi eroi combattono insieme in combo. Un filo luminoso indica che il legame è pronto; uno rosso tratteggiato che sono troppo lontani.
+1036|<b>Economia</b>: +5 oro a round, +1 ogni 10 oro risparmiati (max +5), +1 per una vittoria, di più per una serie.
+1037|<b>Su touch screen:</b> tocca un eroe per selezionarlo, poi una casella o un posto in panchina per spostarlo (o trascinalo). Tocca una carta del negozio per comprare; tienila premuta per i dettagli. Tocca un eroe, un tratto, un frammento o un Giuramento per saperne di più.
+1038|Spazio
+1039|Combatti
+1040|Vendi l’eroe puntato
+1041|Velocità
+1042|Compra
+1043|Griglia esagonale
+1044|Aiuto
+1045|Guarda la dimostrazione dei Giuramenti
+1046|Tre eserciti già pronti, uno dopo l’altro. La tua partita salvata resta al sicuro.
+1047|Boss sconfitto
+1048|Vittoria
+1049|Stallo
+1050|Sconfitta
+1051|campione
+1052|È ancora sul suo trono. Raccogli le forze e riprova.
+1053|Un Frammento della Corona giace tra le rovine
+1054|Perdi <b>{0}</b> di salute
+1055|Tocca per continuare
+1056|Fai clic per continuare
+1057|Il Re Vuoto è caduto
+1058|Caduta nell’Atto {0} · {1}, round {2}
+1059|La Corona è di nuovo intera
+1060|Il tuo stendardo cade
+1061|round vinti
+1062|salute rimasta
+1063|Giuramenti compiuti
+1064|frammenti ottenuti
+1065|Prova della Corona {0} sbloccata: {1}
+1066|Sceglila nella schermata del titolo.
+1067|La tua marcia più lunga finora
+1068|Marcia ancora
+1069|Schermata del titolo
+1070|{0} caselle
+1071|Mischia
+1072|Continua
+1073|Nuova partita
+1074|Quattro atti. Quattro boss. Una Corona.
+1075|Prova più facile
+1076|Prova più difficile
+1077|Dimostrazione
+1078|Codex
+1079|Impostazioni
+1080|Come si gioca
+1081|Consiglio
+1082|Un auto-battler originale · Eroi e campi di battaglia modellati in Blender · v2.0
+1083|Prova {0}
+1084|Round {0} · {1} salute · {2} oro
+1085|Valgono anche le prove precedenti.
+1086|<b>{0}</b> marcia
+1087|<b>{0}</b> marce
+1088|<b>{0}</b> corona
+1089|<b>{0}</b> corone
+1090|round più lontano <b>{0}</b>
+1091|Impossibile caricare quella partita salvata
+1092|Abbandonare la partita salvata?
+1093|Fai clic di nuovo per ricominciare
+1094|Tutto
+1095|Frammenti della Corona
+1096|Abilità
+1097|{0} mana
+1098|Nessuna abilità: le Spoglie artigliano semplicemente ciò che è più vicino.
+1099|oro
+1100|Cresce a ogni atto
+1101|I frammenti vengono offerti dopo i round {0} e {1}. Ognuno dura per tutta la partita.
+1103|Generale
+1104|Combattimento
+1105|Interfaccia
+1106|Ambiente
+1107|Attiva o disattiva tutto l’audio
+1108|Grafica
+1109|Qualità
+1110|Bassa: più nitida sui telefoni, meno particelle
+1111|Gioco e comfort
+1112|Vibrazione della visuale
+1113|Numeri dei danni
+1114|Riduci i lampi
+1115|Lampi dello schermo più tenui per chi è sensibile alla luce
+1116|Salva e torna al titolo
+1117|Cerca gli altri
+1118|La Corona cede
+1119|Qualcosa luccica nella polvere
+1120|Prendi un Frammento della Corona
+1121|Il suo potere dura per tutta la partita.
+1122|Giuramento nemico
+1123|Battaglia a palle di neve! Inizia un combattimento e guarda.
+1124|Battaglia a palle di neve finita
+1135|Schegge
+1136|Frammenti
+1137|Corone
+1138|Raffica dal cielo e Sigillo della pioggia di stelle
+1139|Requiem vuoto e il Titano Fuso
+1140|Santuario di Solradice contro il Re Vuoto
+1141|Il Frammento lo brucia da dentro
+1142|La corteccia si chiude sulle ferite
+1143|Il nucleo è aperto
+1144|La corona si risveglia
+1145|L’ultimo inverno
+1146|Salute
+1147|Attacco
+1148|Velocità d’attacco
+1149|Portata
+1150|Armatura
+1151|Resistenza magica
+1152|Mana
+1154|Alta
+1155|Bassa
+1156|Scudo
+1157|Danni
+1158|PV Spoglia
+1159|Cura
+1160|Amplificazione
+1161|Vel. attacco
+1162|Immobilizza
+1163|Esplosione
+1164|Moltiplicatore
+1165|Bruciatura
+1166|Stordimento
+1167|a riposo
+1168|cammina
+1169|attacca
+1170|abilità
+1171|morte
+1172|raffica: mira
+1173|raffica: lancio
+1174|pioggia di stelle: canalizza
+1175|A dicembre la corona nella schermata del titolo prende freddo. Dalle qualche colpetto.
+1176|Persino il Re Vuoto possiede un paio di muffole. Nessuno ha mai osato parlarne.

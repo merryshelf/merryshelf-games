@@ -1,0 +1,491 @@
+666|Ekspedisi Dawnmarch
+667|Dawnmarch
+668|Pakta Umbral
+669|Umbral
+670|Elderglade
+671|Benteng Runeholt
+672|Runeholt
+673|Garda
+674|Pemburu
+675|Penyihir
+676|Berserker
+677|Mistikus
+678|Bayangan
+680|Penombak Dawnmarch
+681|Tank garis depan
+682|Tahan Barisan
+683|Mendapat perisai {shield} selama 4 dtk dan memancing musuh dalam 2 petak selama 2,5 dtk.
+685|Kurcaci bukit berkapak
+686|Tebasan Gempa
+687|Menghantam tanah: {damage} kerusakan fisik ke musuh di sebelahnya, dan mendapat +30 Armor selama 4 dtk.
+689|Pemanah elf hutan
+690|Penembak jitu
+691|Hujan Duri
+692|Menembakkan satu panah ke masing-masing dari 3 musuh terdekat: {damage} kerusakan fisik.
+694|Pelayan makam
+695|Pemanggil
+696|Bangkitkan Husk
+697|Membangkitkan Husk dengan {huskHp} HP di samping musuh terdekat dan memulihkan {heal} HP sekutu yang paling terluka.
+699|Pemburu pengelana
+700|Tanda Pemburu
+701|Tembakan tembus ke musuh paling berharga: {damage} kerusakan fisik. Musuh itu ditandai 6 dtk dan menerima +{amp%} kerusakan.
+703|Berserker orc
+704|Petarung
+705|Amuk Darah
+706|Selama 5 dtk mendapat +{as%} kecepatan serang, dan serangannya menebas semua musuh di sebelah target dengan 50% kerusakan.
+708|Treant penjaga
+709|Akar Pencengkeram
+710|Mengikat musuh dalam 2 petak dengan akar selama {root} dtk dan memulihkan {heal} HP sendiri dalam 3 dtk.
+712|Pandai rune
+713|Pendukung
+714|Rune Pelindung
+715|Memberi 2 sekutu dengan HP terendah perisai {shield} selama 4 dtk. Saat berakhir, perisainya meledak: {burst} kerusakan sihir ke musuh di sebelahnya.
+717|Paladin bercahaya
+718|Penyembuh garis depan
+719|Penyucian
+720|Menyucikan area radius 2 selama 4 dtk: sekutu pulih {heal}/dtk, musuh menerima {damage} kerusakan sihir/dtk.
+722|Warlock bayangan
+723|Perapal
+724|Sedot Jiwa
+725|Menyedot target selama 2 dtk: {damage} kerusakan sihir, 50% darinya memulihkan dirinya. Target yang mati karenanya bangkit sebagai Husk sekutu.
+727|Penguntit Elderglade
+728|Pembunuh
+729|Terkaman Purnama
+730|Muncul di samping musuh dengan HP terendah dalam 4 petak dan menyerang dengan {mult%} kerusakan serangan. Kalau musuhnya mati, ia langsung menerkam lagi.
+732|Penyihir agung kelabu
+733|Rentetan Arkana
+734|6 misil sihir terbagi ke musuh dalam 2 petak dari target, masing-masing {damage} kerusakan sihir.
+736|Ksatria Bayangan
+737|Terjangan Pengingkar Sumpah
+738|Menerjang menembus musuh terjauh dalam 4 petak: {damage} kerusakan fisik ke semua musuh di jalurnya. Mendapat perisai 40% dari kerusakan itu.
+740|Golem api
+741|Inti Magma
+742|Meletus: {damage} kerusakan sihir dalam 2 petak, membakar {burn}/dtk selama 4 dtk, dan menerima 25% lebih sedikit kerusakan selama 4 dtk.
+744|Naga Purba
+745|Perapal legendaris
+746|Badai Spora
+747|Semburan kerucut 3 petak: {damage} kerusakan sihir, mengikat 1,5 dtk, dan memulihkan sekutu di dalamnya {heal}. Pasif: sekali, saat di bawah 30% HP, kebal 2 dtk dan pulih 30%.
+749|Raja Landasan
+750|Petarung legendaris
+751|Vonis Kedalaman
+752|Melompat ke petak yang mengenai musuh terbanyak dan menghantam: {damage} kerusakan fisik dalam radius 1 petak, serta pingsan {stun} dtk.
+753|Husk
+754|Mayat hidup
+755|Panggilan
+756|Raja Hampa
+757|Pemakai terakhir Shardcrown
+758|Bos terakhir
+759|Belah yang Hidup
+760|Menebas semua musuh dalam 2 petak: {damage} kerusakan fisik dan membekukan mereka 1 dtk.
+761|Raja
+762|Doktrin Tembok Perisai
+763|Sekutu di sebelah pahlawan Dawnmarch mendapat +20 Armor dan RS
+764|+45 Armor dan RS; pahlawan Dawnmarch mendapat +15% kecepatan serang
+765|Harga Darah
+766|Pahlawan Umbral pulih sebesar 15% dari kerusakan yang diberikan
+767|Pulih 30%; setiap musuh yang mati membangkitkan Husk sekutu (maks. 3)
+768|Berakar
+769|Pahlawan Elderglade yang tidak bergerak selama 2 dtk memulihkan 2% HP maksimum per detik
+770|4% per detik, dan +20% kecepatan serang selama diam di tempat
+771|Benteng Rune
+772|Pertama kali di bawah 50% HP: perisai rune 25% HP maksimum selama 4 dtk
+773|Perisai 45%; saat berakhir meledak: 150 kerusakan sihir ke musuh di sebelahnya
+774|Garda mendapat +25 Armor dan RS
+775|+55 Armor dan RS
+776|+100 Armor dan RS
+777|Setiap serangan memberi +6% kecepatan serang (bertumpuk 8 kali)
+778|+12% per serangan
+779|Semua sekutu +15 Daya Sihir, Penyihir +30
+780|Semua sekutu +30 Daya Sihir, Penyihir +60
+781|Di bawah 50% HP: +40% kecepatan serang dan pulih 10% dari kerusakan
+782|+80% kecepatan serang dan pulih 20%
+783|Semua sekutu +15 RS dan +2 mana per detik
+784|+30 RS dan +4 mana per detik
+785|Di awal pertempuran, Bayangan melompat ke baris belakang musuh dan mendapat +30% peluang kritis selama 4 dtk
+786|Bombardir Langit
+787|pemicu
+788|muatan
+789|Brannoc melempar Lysa ke atas kerumunan musuh terpadat; tiga gelombang panah menghujani mereka.
+790|Brannoc memakai jurus saat Lysa dalam 2 petak
+791|Segel Bintang Jatuh
+792|menyiapkan
+793|menembak
+794|Tanda Kael menjadi Segel; Maelis memanggil enam bintang ke sana, menjalar ke musuh di sekitarnya, lalu Segelnya meledak ke dalam.
+795|Maelis memakai jurus saat Segel Kael masih ada
+796|Rekuiem Hampa
+797|bahan bakar
+798|penguat
+799|Husk milikmu tercabik dan jiwanya meledak ke seluruh papan. Kalau Ser Morvane masih hidup, gelombangnya 35% lebih kuat.
+800|Morrow membuka dengan Husk; Vexmora memakai jurus saat 2 atau lebih masih ada
+801|Suaka Akar Surya
+802|jangkar
+803|Pohon cahaya tumbuh di sekitar Oldbark: selama 6 dtk sekutu di dalamnya pulih dan menerima 30% lebih sedikit kerusakan, musuh terikat akar dan terbakar.
+804|Isolde memakai jurus saat Oldbark dalam 2 petak
+805|Landasan Kedalaman
+806|wadah
+807|Tiga pukulan palu menempa Cinderheart menjadi Titan Lebur selama 8 dtk: raksasa, berperisai, dan setiap pukulannya memercikkan api. Dagna menambah rune pelindung.
+808|Thrain memakai jurus saat Cinderheart dalam 3 petak
+809|Kuil Fajar
+810|Pecahan pertama jatuh di padang rumput Dawnmarch. Para penjarah tiba lebih dulu darimu.
+811|Jantung Elderglade
+812|Di bawah akar-akar besar, ada yang meminum kekuatan Pecahan kedua.
+813|Benteng Bara
+814|Para kurcaci menyegel tempa ini dengan Pecahan ketiga masih menyala di dalamnya.
+815|Takhta Hampa
+816|Pecahan terakhir ada di mahkota seorang raja yang mati tiga ratus musim dingin lalu.
+817|Grokka Pemakan Pecahan
+818|Panglima Penjarah
+819|Ia menelan Pecahan bulat-bulat. Pecahannya masih lapar.
+820|Mengentak tanah di tempat pahlawanmu paling rapat: 150 kerusakan dan pingsan 0,9 dtk. Di bawah separuh HP, ia menyerang dan mengentak lebih cepat.
+821|Kayu Busuk
+822|Tertua dari yang Terkutuk
+823|Hutan mengingat setiap kapak. Ia juga.
+824|Akar menyembul di bawah dua pahlawan: 170 kerusakan, menahan, meracuni, dan meninggalkan Husk di samping masing-masing. Di bawah separuh HP, korbannya jadi tiga pahlawan, dan ia mendapat perisai serta pulih sejenak.
+825|Tempa Lepas Kendali
+826|Mesin Tanpa Tuan
+827|Tak ada yang menyalakannya. Tak ada yang bisa memadamkannya.
+828|Menjatuhkan terak ke empat pahlawan: 330 kerusakan ke masing-masing, 140 ke pahlawan di sebelahnya. Di bawah separuh HP, jumlahnya jadi lima dan ia membakar semua dalam 2 petak.
+829|Berlututlah, atau jadilah bagian dari salju.
+830|Membekukan dua baris paling penuh: 300 kerusakan, lalu memanggil Husk beku. Di 60% dan 28% HP mahkotanya terbangun: gelombang es menghantam seluruh pasukanmu dan ia makin cepat.
+831|Perjalanan
+832|Jalan menuju Takhta Hampa, seperti dalam lagu-lagu.
+833|Musim Dingin Kejam
+834|Musuh punya 10% lebih banyak HP.
+835|Gigi Lebih Tajam
+836|Musuh punya 8% lebih banyak kerusakan serangan.
+837|Pengawal Raja
+838|Bos mulai dengan perisai sebesar 20% HP mereka.
+839|Luka Lama
+840|Kamu memulai perjalanan dengan 80 HP.
+841|Sumpah Terakhir
+842|Pilihan Pecahan Mahkota hanya dua, bukan tiga, dan musuh mendapat 8% HP lagi.
+843|Serpihan
+844|Kepingan
+845|Mahkota
+846|Batu Asah Bara
+847|Serangan pahlawanmu +12% kerusakan.
+848|Serpih Batu Pelindung
+849|Pahlawanmu mendapat +18 Armor dan Resistansi Sihir.
+850|Getah Kayu Teras
+851|Pahlawanmu mendapat +14% HP maksimum.
+852|Urat Raksa
+853|Pahlawanmu mendapat +14% kecepatan serang.
+854|Pikiran Menyala
+855|Pahlawanmu memulai setiap pertempuran dengan +25 mana.
+856|Lensa Kaca Rune
+857|Pahlawanmu mendapat +25 Daya Sihir.
+858|Koin Saudagar
+859|+2 emas di awal setiap ronde.
+860|Kisah Veteran
+861|Dapatkan 6 XP sekarang dan +1 XP setiap ronde.
+862|Sumpah Merah Tua
+863|Pahlawanmu pulih sebesar 12% dari kerusakan yang diberikan.
+864|Hati Kaca Beku
+865|Musuh kedinginan selama 6 dtk pertama: −35% kecepatan serang.
+866|Gema Sumpah
+867|Ikatan Sumpah terisi 40% lebih cepat dan memberi +25% kerusakan.
+868|Pemanggil Badai
+869|Setiap serangan ke-5 seorang pahlawan menyambarkan petir ke 3 musuh: {dmg} kerusakan sihir.
+870|Bara Feniks
+871|Pahlawanmu yang pertama gugur di setiap pertempuran bangkit lagi dengan 50% HP.
+872|Harta Naga
+873|Dapatkan 14 emas sekarang. Bunga maksimum +2.
+874|Zirah Duri
+875|Penyerang jarak dekat menerima {thorns} kerusakan sihir setiap kali memukul pahlawanmu.
+876|Panji Tembok Perisai
+877|Pahlawan di baris depanmu mulai dengan perisai 35% HP maksimum selama 8 dtk.
+878|Mahkota Orang Banyak
+879|+1 ukuran tim.
+880|Mahkota Sang Juara
+881|Pahlawanmu yang paling berharga bertarung dengan +60% HP, +50% kerusakan serangan, dan +50 Daya Sihir.
+882|Mahkota Lapar
+883|Setiap kali musuh tumbang, pahlawanmu mendapat +10% kerusakan serangan dan +12 Daya Sihir, serta pulih 6% HP maksimum.
+884|Mahkota Bintang Jatuh
+885|Setiap 5 dtk tiga bintang menghantam musuh acak: {dmg} kerusakan sihir dalam radius 1 petak.
+886|Mahkota Musim Dingin
+887|Di awal pertempuran, unit terkuat musuh membeku 3,5 dtk dan pahlawanmu menerima 25% lebih sedikit kerusakan selama 8 dtk.
+888|Mahkota yang Pecah
+889|Ketika Shardcrown hancur di atas Warhex, serpihannya jatuh ke setiap negeri yang pernah bersumpah setia kepadanya. Kini empat kekuatan bergerak ke padang tempat mahkota itu pecah, masing-masing yakin bahwa pemegang pecahan terbanyak akan dinobatkan. Hampir semua keyakinan mereka yang lain keliru, tapi satu hal mereka sepakati: Warhex yang memutuskan.
+890|Ekspedisi para ksatria, pengintai, dan cendekiawan yang bergerak ke timur mencari Mahkota dan tak pernah berbalik. Disiplin, bersumpah pada matahari, dan mulai kehabisan kesabaran.
+891|Pakta para warlock, berserker, dan yang lebih buruk, diikat satu aturan: semuanya ada harganya, dan orang lain yang membayar.
+892|Hutan hidup itu sendiri, yang mengirim elf dan treant ke Warhex. Ia lambat marah, dan lebih lambat lagi memaafkan.
+893|Benteng kurcaci di bawah pegunungan, tempat setiap perisai diukir rune dan setiap dendam dicatat.
+894|Gunung tidak bergerak. Aku juga tidak.
+895|Brannoc mempertahankan Gerbang Lipat Sembilan selama tiga hari saat Musim Dingin Hampa datang, dan para penyanyi balai masih berdebat berapa banyak troll yang tumbang di sana. Kapaknya ditempa mengelilingi serpihan Mahkota lama; saat ia mengayunkannya, seluruh petak bergetar.
+896|Setiap anak panah adalah benih. Sebagian tumbuh.
+897|Lysa besar di tajuk Elderglade, tempat pepohonan mengajarkan kesabaran dan duri mengajarkan sisanya. Anak panahnya ditumbuhkan, bukan dirakit. Ia tak pernah memaafkan Brannoc atas lemparan yang pertama, dan sejak itu tak pernah sekali pun menolaknya.
+898|Aku tidak meleset. Aku cuma belum memilih.
+899|Pengintai Dawnmarch yang keluar sendirian dari gurun timur, tiga musim setelah pasukannya dinyatakan hilang. Kael menandai buruannya dengan panah bercahaya matahari yang tak pernah pudar, dan Maelis membaca tanda itu seperti peta tempat bintang harus jatuh.
+900|Rasa sakit adalah genderang. Grokka menari.
+901|Grokka menyumpahkan darahnya kepada Pakta Umbral karena satu alasan: ia dijanjikan pertarungan terbesar. Saat amuk menguasainya, lukanya tak lagi berarti dan kapak besarnya berhenti memilih sasaran. Mereka yang selamat jarang menggambarkan orc yang sama.
+902|...Hm. Pelan-pelan, anak-anak. Akar dulu.
+903|Oldbark masih pohon muda ketika Shardcrown utuh, dan raksasa kelabu ketika mahkota itu pecah. Ia jarang bicara dan lebih jarang lagi bergerak, tapi saat ia memutuskan bertindak, bumi ikut memutuskan: akar menyembul dari papan menahan musuhnya, sementara kulit kayu baru menutup lukanya.
+904|Tempalah selagi menyala. Itu berlaku untuk baja dan juga orang.
+905|Pandai rune terbaik di Benteng memanggul tempanya di punggung dan amarahnya di lengan baju. Rune pelindungnya mengeras di sekeliling sekutu seperti besi yang mendingin, lalu meledak jadi api saat akhirnya pecah, jadi siapa pun yang memecahkannya biasanya menyesal.
+906|Kekuatanmu? Tenang saja. Akan kujaga baik-baik.
+907|Diusir dari Menara Kelabu karena mengajukan pertanyaan yang salah, Vexmora menjawab semuanya sendiri, dalam gelap. Ia menguras korbannya lewat tali ungu dan menyimpan apa yang diambilnya. Yang ia habisi tak selalu tetap tumbang: sebagian bangkit sebagai Husk, dan bertarung untuknya.
+908|Bintang itu sabar. Aku tidak.
+909|Maelis sudah menjadi penyihir agung Dawnmarch lebih lama dari umur kapten mana pun di sana. Ia mempelajari langit seperti jenderal mempelajari peta, dan dengan tanda Kael sebagai sasaran ia bisa menarik satu rasi bintang jatuh ke satu musuh.
+910|Yang tersisa ketika sihir Umbral selesai dengan prajurit yang gugur. Husk tidak merasakan sakit, tidak menyimpan dendam, dan tidak berhenti.
+911|Tahan. Barisan. TAHAN.
+912|Tamsin dulu tukang perahu tambang sampai para penjarah membakar perahunya. Dawnmarch memberinya tombak, perisai menara, dan satu pelajaran, dan hanya itu yang ia mau. Ia tak pernah melangkah mundur di medan perang, dan para prajurit baru bertarung lebih baik hanya karena ia pasti tahu kalau mereka lari.
+913|Istirahat itu hak istimewa. Bukan untukmu.
+914|Tak ada yang ingat siapa Morrow sebelum memakai topeng. Pelayan makam ini berjalan di medan setelah setiap pertempuran dengan lentera hijau, menanyakan satu pertanyaan lirih yang sama kepada setiap yang gugur. Kebanyakan menjawab ya. Lenteranya masih punya tempat untuk sisanya.
+915|Berdirilah dalam cahayaku, dan tak ada yang bisa menyentuhmu.
+916|Isolde membawa tunas Akar Surya yang sekarat keluar dari Tanah Terkutuk di dalam helmnya sendiri, dan sejak itu hutan menjawab doanya. Tanah yang ia berkati tetap diberkati: rumput menyembul di sela batu tempat ia berdiri, bahkan di musim dingin.
+917|Kau takkan mendengarku. Kau takkan melihatku.
+918|Elderglade mengirim panah untuk musuhnya, dan Ilyra untuk mereka yang memberi perintah. Ia berpindah di antara petak cahaya bulan seolah semuanya kamar dalam satu rumah, selalu menuju yang paling lemah, dan ia tidak berhenti pada satu.
+919|Dulu aku ksatria. Kini akulah kegelapan yang ditakuti para ksatria.
+920|Ser Morvane bersumpah menjaga Shardcrown dengan nyawanya, dan ia menepatinya. Yang bangkit sesudahnya mempertahankan zirah dan watak penunggang kuda, tapi tak satu pun sumpahnya. Ia mengenal Raja Hampa ketika raja itu masih punya wajah, dan hanya ia di Warhex yang tidak penasaran ada apa di bawah mahkota itu.
+921|*suara pintu tungku terbuka*
+922|Benteng membuat Cinderheart untuk mengangkut bijih lewat terowongan yang terlalu panas bagi kurcaci. Dua ratus tahun ia mengangkut bijih, lalu serpihan Mahkota jatuh ke tungkunya dan ia mulai punya pendapat. Dagna suka mengajaknya bicara. Katanya, ia mendengarkan.
+923|Aku tertidur berabad-abad. Bangunkan pelan-pelan.
+924|Yang disebut Elderglade sebagai bukit utara adalah punggung Mossfang. Naga Purba itu berbaring sebelum pohon pertama bertunas dan tak melihat alasan untuk bangun, sampai Mahkota pecah dengan suara yang kelewat tak sopan. Napasnya adalah serbuk sari, spora, dan cuaca yang sangat tua.
+925|Berlututlah di depan landasan, atau dibentuk di atasnya.
+926|Thrain Deepforge memakai mahkota Benteng karena ia yang membuatnya, dan mengayunkan landasan kerajaan karena tak ada palu yang bertahan di tangannya. Ia berniat menempa ulang Shardcrown sendiri, kali ini dengan benar. Ia sudah menemukan beberapa cacat pada karya aslinya.
+927|Dialah yang terakhir memakai Shardcrown selagi utuh, dan ia sedang memakainya ketika mahkota itu pecah. Jantungnya berhenti, kerajaannya membeku, dan para pengiringnya terbaring di bawah es danau takhta, tapi serpihan yang tertancap di helmnya tak membiarkannya selesai mati. Setiap Pecahan yang kamu bawa dulu miliknya. Ia bisa merasakan semuanya pulang.
+928|Tiga salinan pahlawan bergabung menjadi pahlawan bintang dua yang lebih kuat.
+929|Brannoc hanya melempar Lysa kalau ia berdiri dalam 2 petak darinya.
+930|Tanda Kael menjadi Segel kalau Maelis ada di papan. Jaga keduanya tetap hidup.
+931|Menabung emas menghasilkan bunga: +1 per 10 emas, sampai +5 per ronde.
+932|Pahlawan Elderglade pulih selama diam di tempat. Tanam mereka di garis depan.
+933|Dengan empat pahlawan Runeholt di papan, perisai rune mereka meledak jadi api saat berakhir.
+934|Setiap musuh yang mati karena Sedot Jiwa bangkit sebagai Husk di pihakmu.
+935|Garis depan berada di baris terdekat musuh; pemanah dan penyihir di belakangnya.
+936|Tekan Spasi untuk bertarung, D untuk mengacak ulang, dan F untuk membeli pengalaman.
+937|Petak yang menyala saat melawan bos menunjukkan tempat serangan berikutnya.
+938|Bos menutup setiap ronde kelima. Tengkorak di atas papan menunjukkan seberapa jauh lagi.
+939|Pecahan Mahkota berlaku sepanjang perjalanan. Pilih yang cocok dengan pasukanmu.
+940|Thrain bisa menempa Cinderheart menjadi Titan Lebur. Jaga jarak mereka dalam 3 petak, dan tambahkan Dagna untuk rune pelindung.
+941|Isolde dan Oldbark menumbuhkan pohon cahaya bersama. Bertarunglah di dalam lingkarannya.
+942|Vexmora dan Morrow mengubah Husk menjadi gelombang jiwa. Bawa Morvane dan kekuatannya naik 35%.
+943|Raja Hampa tidak meninggalkan takhtanya: kalau kalah, kamu boleh mencoba lagi selama HP-mu masih ada.
+944|Dalam jangkauan
+945|Jarak ke {0}: {1} petak (maks. {2})
+947|Tanpa batas jarak
+948|Menembak saat ada 2 Husk di papan
+949|Morvane memperkuat gelombangnya
+950|Dagna melindungi sang Titan
+951|Penunggang Dawnmarch
+952|Patroli Panji Surya
+953|Garda Ekspedisi
+954|Penjarah Umbral
+955|Gerombolan Pakta
+956|Paduan Suara Hampa
+957|Penjaga Elderglade
+958|Pengawal Hutan Duri
+959|Pemburu Rimba
+960|Pasukan Perisai Runeholt
+961|Kompi Tempa Dalam
+962|Garda Landasan
+963|Husk Bangkit
+964|Kawanan Husk
+965|Membaca daftar aset
+966|Membangun Warhex
+967|Mengecat para pahlawan
+968|{0}. Tekan Bertarung!
+969|bunga {0}
+970|beruntun {0}
+971|+{0} emas (termasuk {1})
+972|+{0} emas
+973|Tempatkan pahlawan di separuh Warhex milikmu
+974|Papan penuh: naikkan level untuk memasang lebih dari {0}
+975|{0} dijual seharga {1} emas
+976|Jual seharga {0}◉
+977|Kisi kalibrasi aktif: bandingkan pusat petak dengan pelat Blender
+978|Kisi kalibrasi mati
+979|Tidak bisa dimulai: {0}. Sajikan foldernya lewat HTTP (npm start) dan pakai browser dengan WebGL.
+980|{0} bergabung dengan panjimu
+981|{0} naik menjadi {1}
+982|Level {0}: {0} pahlawan di papan
+983|HP-mu. Kalah satu ronde, kamu terluka.
+984|Emas. Bunga: +1 per 10 yang ditabung (maks. 5).
+985|Menang atau kalah beruntun
+986|Kecepatan tempur (S)
+987|Kecepatan tempur: {0}×
+988|Cara main (H)
+989|Cara main
+990|Pengaturan dan menu (Esc)
+991|Pengaturan dan menu
+992|Sifat
+993|Ikatan Sumpah
+994|Tempatkan pahlawan di separuh Warhex milikmu untuk membangkitkan sifat mereka.
+995|{0} menunggu di bangku
+996|Perlu {0}
+997|Terhubung · dalam {0} petak
+998|Terhubung · jarak bebas
+999|Pecahan Mahkota
+1000|Ikatan Sumpah
+1001|Pemicu:
+1002|jeda {0} dtk
+1003|Lv
+1004|Beli 4 XP (F)
+1005|Beli XP
+1006|Tawaran baru (D)
+1007|Acak
+1008|Mulai tempur (Spasi)
+1009|Tempur!
+1010|Jual seharga <b></b> emas
+1011|Emas tidak cukup
+1012|Bangkumu penuh
+1013|Sudah level maksimum
+1014|Rekrut dulu pahlawan dari toko
+1015|Salinan dimiliki
+1016|Bos
+1017|Ketuk pahlawan, lalu petak untuk memindahkannya, atau geser
+1018|Geser untuk menempatkan · E atau lepas di toko untuk menjual
+1019|Babak {0}
+1020|Ujian Mahkota {0}
+1021|Ronde {0}
+1022|Rampasan perang
+1023|Menang {0}
+1024|Kalah {0}
+1025|{0} / {1} XP
+1026|Level maks.
+1027|/ {0} di papan
+1028|Gugur
+1029|Selesaikan dulu pertarungan ini
+1030|Rekrut pahlawan dari toko, geser ke separuh Warhex milikmu (empat baris terdekat denganmu), lalu tekan <b>Tempur!</b>. Pertarungannya otomatis. Lewati <b>empat babak berisi lima ronde</b>; masing-masing berakhir dengan bos, dan Raja Hampa harus dikalahkan untuk menang.
+1031|<b>Tiga salinan</b> pahlawan bergabung menjadi versi ★★ yang lebih kuat; tiga ★★ menjadi ★★★.
+1032|<b>Sifat</b>: memasang 2+ pahlawan dari satu faksi atau kelas membuka bonus (panel kiri).
+1033|<b>Pecahan Mahkota</b>: setelah beberapa ronde dan setiap bos, kamu mengambil satu dari tiga relik. Masing-masing mengubah sisa perjalanan.
+1034|<b>Bos</b> menandai petak yang akan mereka serang. Mereka makin berbahaya saat HP-nya turun.
+1035|<b>Ikatan Sumpah</b>: pahlawan tertentu bertarung bersama sebagai kombo. Garis terang berarti ikatannya siap; garis putus-putus merah berarti mereka terlalu jauh.
+1036|<b>Ekonomi</b>: +5 emas per ronde, +1 per 10 emas yang ditabung (maks. +5), +1 kalau menang, lebih banyak kalau beruntun.
+1037|<b>Di layar sentuh:</b> ketuk pahlawan untuk memilihnya, lalu ketuk petak atau tempat di bangku untuk memindahkannya (atau geser). Ketuk kartu toko untuk membeli; tekan dan tahan untuk detail. Ketuk pahlawan, sifat, pecahan, atau Ikatan Sumpah untuk info.
+1038|Spasi
+1039|Bertarung
+1040|Jual yang ditunjuk
+1041|Kecepatan
+1042|Beli
+1043|Kisi petak
+1044|Bantuan
+1045|Lihat pertunjukan Ikatan Sumpah
+1046|Tiga pasukan siap pakai, satu demi satu. Perjalananmu yang tersimpan tetap aman.
+1047|Bos Tumbang
+1048|Menang
+1049|Seri
+1050|Kalah
+1051|juara
+1052|Ia masih di takhtanya. Bersiaplah dan coba lagi.
+1053|Sebuah Pecahan Mahkota tergeletak di reruntuhan
+1054|Kamu kehilangan <b>{0}</b> HP
+1055|Ketuk untuk lanjut
+1056|Klik untuk lanjut
+1057|Raja Hampa telah tumbang
+1058|Gugur di Babak {0} · {1}, ronde {2}
+1059|Mahkota Utuh Kembali
+1060|Panjimu Runtuh
+1061|ronde dimenangkan
+1062|HP tersisa
+1063|Ikatan Sumpah terpicu
+1064|pecahan diambil
+1065|Ujian Mahkota {0} terbuka: {1}
+1066|Pilih di layar judul.
+1067|Perjalanan terjauhmu sejauh ini
+1068|Berangkat lagi
+1069|Layar judul
+1070|{0} petak
+1071|Jarak dekat
+1072|Lanjutkan
+1073|Perjalanan Baru
+1074|Empat babak. Empat bos. Satu Mahkota.
+1075|Ujian lebih mudah
+1076|Ujian lebih sulit
+1077|Pertunjukan
+1078|Kodeks
+1079|Pengaturan
+1080|Cara Main
+1081|Tips
+1082|Auto-battler orisinal · Pahlawan dan medan tempur dibuat di Blender · v2.0
+1083|Ujian {0}
+1084|Ronde {0} · {1} HP · {2} emas
+1085|Ujian sebelumnya juga berlaku.
+1086|<b>{0}</b> perjalanan
+1087|<b>{0}</b> perjalanan
+1088|<b>{0}</b> mahkota
+1089|<b>{0}</b> mahkota
+1090|ronde terjauh <b>{0}</b>
+1091|Perjalanan tersimpan itu tidak bisa dimuat
+1092|Tinggalkan perjalanan tersimpan?
+1093|Klik lagi untuk mulai dari awal
+1094|Semua
+1095|Pecahan Mahkota
+1096|Jurus
+1097|{0} mana
+1098|Tanpa jurus: Husk hanya mencakar yang terdekat.
+1099|emas
+1100|Tumbuh di setiap babak
+1101|Pecahan ditawarkan setelah ronde {0} dan {1}. Masing-masing berlaku sepanjang perjalanan.
+1102|Audio
+1103|Utama
+1104|Tempur
+1105|Antarmuka
+1106|Suasana
+1107|Nyalakan atau matikan semua suara
+1108|Grafis
+1109|Kualitas
+1110|Rendah: lebih tajam di ponsel, lebih sedikit partikel
+1111|Permainan & kenyamanan
+1112|Guncangan kamera
+1113|Angka kerusakan
+1114|Kurangi kilatan
+1115|Kilatan layar lebih lembut bagi yang peka cahaya
+1116|Simpan & kembali ke judul
+1117|Cari yang lain
+1118|Mahkotanya menyerah
+1119|Ada yang berkilau di debu
+1120|Ambil Pecahan Mahkota
+1121|Kekuatannya berlaku sepanjang perjalanan.
+1122|Ikatan Sumpah musuh
+1123|Perang bola salju! Mulai pertempuran dan lihatlah.
+1124|Perang bola salju selesai
+1135|Serpihan
+1136|Kepingan
+1137|Mahkota
+1138|Bombardir Langit dan Segel Bintang Jatuh
+1139|Rekuiem Hampa dan Titan Lebur
+1140|Suaka Akar Surya melawan Raja Hampa
+1141|Pecahan itu membara menembus dirinya
+1142|Kulit kayu menutup lukanya
+1143|Intinya terbuka
+1144|Mahkotanya terbangun
+1145|Musim dingin terakhir
+1146|HP
+1147|Serangan
+1148|Kecepatan serang
+1149|Jarak
+1150|Armor
+1151|Resistansi sihir
+1152|Mana
+1153|Otomatis
+1154|Tinggi
+1155|Rendah
+1156|Perisai
+1157|Kerusakan
+1158|HP Husk
+1159|Pemulihan
+1160|Penguatan
+1161|Kec. serang
+1162|Ikat
+1163|Ledakan
+1164|Pengali
+1165|Bakar
+1166|Pingsan
+1167|diam
+1168|jalan
+1169|serang
+1170|jurus
+1171|mati
+1172|bidik langit
+1173|lempar langit
+1174|panggil bintang
+1175|Mahkota di layar judul kedinginan di bulan Desember. Coba colek beberapa kali.
+1176|Bahkan Raja Hampa punya sepasang sarung tangan wol. Belum ada yang berani menyinggungnya.
+164|Felix
+170|Ines
+172|Jonas
+176|Levi
+202|Zeno
+664|“{0}”
+731|Maelis si Kelabu

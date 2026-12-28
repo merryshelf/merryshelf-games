@@ -1,0 +1,374 @@
+0|Tentang Merryshelf: game browser gratis dan panduannya
+1|Merryshelf adalah kumpulan kecil game browser gratis, lengkap dengan panduan untuk setiap game. Tanpa akun dan tanpa instalasi.
+2|Tentang
+3|Tentang Merryshelf
+4|Utama
+5|Game
+6|Panduan
+7|Bahasa: Bahasa Indonesia
+8|Merryshelf adalah kumpulan kecil game gratis yang dimainkan di browser web. Tidak ada yang perlu dipasang dan tidak perlu membuat akun.
+9|Saat ini ada enam game di rak: <1>Bus Paus</1>, game terbang untuk anak-anak; <2>Desa Cahaya Kecil</2>, desa Natal bersalju untuk dijelajahi; <3>Teman Gips</3>, game prakarya yang santai; <4>Shardcrown: Warhex</4>, auto-battler fantasi; <5>Tiny Wonder Toy Shop</5>, toko mainan untuk belajar bahasa Inggris bagi balita dan anak prasekolah; dan <6>Ular Pulau</6>, versi santai dari game ular klasik.
+10|Yang bisa Anda harapkan
+11|<1>Tanpa penghalang.</1> Tekan Main dan game langsung terbuka, tanpa pendaftaran.
+12|<1>Kemajuan Anda tetap milik Anda.</1> Permainan yang tersimpan ada di browser Anda sendiri, bukan di server kami.
+13|<1>Peduli pada anak-anak.</1> Bus Paus dan Tiny Wonder Toy Shop tidak punya iklan, obrolan, atau akun.
+14|Cara kami menulis panduan
+15|Angka-angka dalam panduan kami, seperti peluang toko, jurus pahlawan, dan poin, berasal dari aturan game itu sendiri. Kalau sebuah game berubah, panduannya kami perbarui.
+16|Kontak
+17|Menemukan masalah, atau punya ide game? Tulis ke <1>hello@merryshelf.com</1>.
+18|Kaki halaman
+19|Semua game
+20|Privasi
+21|Cahaya Kecil: film Natal yang digambar langsung di browser
+22|Film animasi Natal gratis berdurasi 75 detik. Sebuah bintang jatuh menerangi desa bersalju, digambar langsung di browser mengikuti musik.
+24|Desa bersalju di malam hari mengelilingi pohon Natal tinggi yang menyala, dengan bintang bersinar di puncaknya
+27|Posisi dalam film
+28|Senyapkan
+29|Layar penuh
+30|Film ini digambar dengan JavaScript. Aktifkan JavaScript di browser untuk menontonnya.
+31|Film Natal 75 detik, digambar langsung di browser. Nyalakan suaranya.
+33|Ada satu kilatan terang, di detik ke-36.
+34|Sekarang masuklah
+35|Terbanglah sendiri di desa ini dan lihat apa pun di dalamnya.
+36|Ceritanya
+37|Di malam terpanjang tahun ini, sebuah bintang jatuh ke hutan bersalju. Ia melayang ke desa yang gelap dan menyalakan lampunya satu per satu.
+38|Cara pembuatannya
+39|Film ini terbuat dari kode. Tidak ada video di halaman ini: ponsel atau komputermu sendiri yang menggambar setiap pohon, lampu, dan kepingan salju, mengikuti musik.
+40|Musiknya
+41|Aransemen baru dari “Carol of the Bells” karya Mykola Leontovych, “We Wish You a Merry Christmas”, dan “Silent Night” karya Franz Xaver Gruber. <1>Kredit lengkap</1>
+42|Kalau gambarnya kurang tajam
+43|Di perangkat yang lebih lambat, halaman ini menggambar lebih lembut supaya tetap seirama dengan musik. Menutup tab dan aplikasi lain bisa membantu.
+44|Main sesudahnya
+49|Ular Pulau: game ular 3D gratis yang santai
+50|Game ular klasik di pulau 3D yang cerah, dibuat santai: ularnya berbelok sendiri menghindari tembok.
+51|Arkade
+52|Browser web
+53|Apakah skor terbaikku disimpan?
+54|Skor itu bertahan sampai halaman ditutup atau dimuat ulang.
+55|Apakah cocok untuk pemula?
+56|Ya. Kamu bisa main pelan-pelan dan membiarkan ularnya menghindar sendiri.
+57|Ular panjang belang bertopi pesta mengejar ceri di tepi pantai
+58|Main sekarang
+59|Dimuat dalam sekejap, di bawah 1 MB. Bisa di ponsel dan komputer.
+61|Di ponsel, ketuk sisi kiri atau kanan layar untuk berbelok, atau usap.
+62|Di komputer, gunakan tombol panah atau W, A, S, dan D.
+63|Makan buah dan camilan untuk mencetak poin dan tumbuh. Camilan yang lebih besar bernilai lebih banyak.
+64|Ularnya makin cepat seiring skormu naik.
+65|Tentang game ini
+66|Kalau kamu hampir menabrak pagar atau ekormu sendiri, ularnya menghindar untukmu. Permainan baru selesai kalau sudah tidak ada tempat berbelok, jadi tantangannya adalah sepanjang apa ularmu sebelum pulau penuh oleh ular.
+67|Pertanyaan
+68|Biayanya
+69|Tidak ada. Ular Pulau gratis, berjalan di browser, dan tidak perlu akun.
+70|Poin setiap camilan
+71|Camilan
+72|Poin
+73|Apel
+74|Jeruk
+75|Pisang
+76|Ceri
+77|Donat
+78|Nanas
+79|Kue mangkuk
+80|Semangka
+81|Ularnya tumbuh sebanyak kotak yang sama.
+82|Secepat apa ularnya?
+83|Pulaunya berukuran 40 kali 40 kotak. Ularnya mulai dengan sekitar tiga kotak per detik dan bertambah cepat sedikit setiap enam poin. Kecepatan puncaknya, sekitar enam kotak per detik, tercapai di 102 poin.
+84|Game lainnya
+85|Desa Cahaya Kecil: game Natal 3D gratis untuk dijelajahi
+86|Game Natal 3D gratis. Kamulah cahaya kecil di desa gelap bersalju. Terbang ke mana saja, bangunkan lampu dan rumah, dan lihat apa pun dari dekat.
+87|Penjelajahan, simulasi
+88|Apakah bisa kalah?
+89|Tidak. Tidak ada batas waktu, tidak ada skor, dan tidak ada yang perlu dihindari.
+90|Apakah desaku disimpan?
+91|Ya, di browser yang kamu pakai, di perangkat itu. Kamu bisa memadamkan semua cahaya dan mulai lagi dari daftar.
+92|Apakah ini desa dari filmnya?
+93|Ya. Ini desa dari Cahaya Kecil, film Natal kami. Kamu bisa main tanpa menontonnya dulu.
+94|Jalan desa bersalju di malam hari yang diterangi lampu, menuju pohon Natal tinggi yang menyala dengan bintang di puncaknya
+95|Dimuat dalam sekejap, sekitar 1 MB. Bisa di ponsel dan komputer. Ada suaranya.
+96|Di ponsel, dorong tuas untuk terbang dan geser di bagian lain untuk melihat sekeliling. Di komputer, gunakan W, A, S, dan D, lalu geser dengan mouse.
+97|Dekati lampu, rumah, atau kereta untuk membangunkannya.
+98|Ketuk apa saja untuk mendekatinya: rumah, manusia salju, warga desa, menara jam, bulan. Geser untuk memutarnya, dan cubit atau gulir untuk zoom.
+99|Masuki sebuah rumah dan ketuk benda di dalamnya untuk melihatnya dari dekat.
+100|Bangunkan 24 cahaya, lalu terbanglah ke pohon besar di alun-alun.
+101|Desa ini punya sepuluh rumah, dan masing-masing punya ruangannya sendiri, dari toko roti sampai ruang kerja pengamat bintang. Bintang mungil tersembunyi di setiap ruangan, dan menemukan kesepuluhnya mengubah cahayamu. Ada 32 hal untuk dibangunkan, kereta yang mengelilingi desa, kolam beku, dan sebuah dunia di luar kaca, karena seluruh desa ini berada di dalam bola salju. Tombol dengan empat kotak membuka daftar semuanya, jadi kamu bisa langsung ke tempat yang ingin kamu lihat.
+102|Tidak ada. Desa Cahaya Kecil gratis, berjalan di browser, dan tidak perlu akun.
+103|Tonton filmnya
+104|<1>Cahaya Kecil</1> adalah film Natal 75 detik yang berlatar di desa yang sama. Film ini juga digambar langsung di browser.
+105|Teman Gips: 12 hewan dan ide mewarnainya
+106|Lihat kedua belas hewan di Teman Gips, bentuk gips mana yang menyembunyikan hewan apa, dan ide mewarnai untuk masing-masing.
+107|Semua 12 hewan dan tips mewarnai
+108|Semua 12 Teman Gips dan cara mewarnainya
+109|Diperbarui <1>25 Desember 2026</1>
+110|Teman Gips punya <1>dua belas hewan</1> untuk ditemukan: T. rex, anak anjing, babi kecil, kelinci, anak kucing, boneka beruang, rubah, penguin, burung hantu, gajah, kura-kura, dan anak naga. Kit baru mendahulukan hewan yang belum kamu temukan, jadi kalau setiap kit kamu gali sampai selesai, kamu akan bertemu semuanya dalam dua belas kit.
+111|Dua belas teman, masing-masing dengan ide mewarnai
+112|Patung T. rex berwarna
+114|Garis di sepanjang punggung membuatnya tampak garang. Coba warna Hutan.
+115|Patung anak anjing berwarna
+117|Warnai satu telinga atau bercak matanya lebih gelap dari yang lain. Tanda namanya bagus dengan warna metalik.
+118|Patung babi kecil berwarna
+120|Merah muda lembut di seluruh badan, lalu merah muda lebih terang di pipi. Dengan hasil mengilap, ia mirip celengan.
+121|Patung kelinci berwarna
+123|Cokelat pucat dengan telapak putih, atau pilih pastel. Isi bagian dalam telinganya dengan merah muda.
+124|Patung anak kucing berwarna
+126|Garis di punggung dan ekor, putih di dada. Beri loncengnya warna metalik.
+127|Patung boneka beruang berwarna
+129|Cokelat hangat dengan moncong lebih terang. Tepukan spons membuat bulunya tampak lembut.
+130|Patung rubah berwarna
+132|Oranye dengan kaus kaki gelap dan ujung ekor putih. Set Alam liar punya oranye yang pas.
+133|Patung penguin berwarna
+135|Biru tua tampak lebih lembut daripada hitam. Beri garis pada syalnya.
+136|Patung burung hantu berwarna
+138|Bintik di dada tampak seperti bulu.
+139|Patung gajah berwarna
+141|Abu-abu kebiruan dengan telinga dalam merah muda. Pipi merah muda jadi sentuhan akhir yang manis.
+142|Patung kura-kura berwarna
+144|Isi keping tempurungnya dengan satu warna dan celahnya dengan warna lebih terang, lalu buat tempurungnya mengilap.
+145|Patung anak naga berwarna
+147|Hijau dengan perut pucat adalah pilihan klasik. Coba cat menyala dalam gelap di selaput sayapnya, lalu nyalakan cahaya malam.
+148|Bisakah menebak hewannya dari bentuk gips?
+149|Sebagian. Bentuk baloknya adalah petunjuk.
+150|Bentuk gips
+151|Mungkin isinya
+152|Telur
+153|Penguin, burung hantu, anak naga
+154|Batu besar
+155|T. rex, kura-kura
+156|Bata
+157|Anak anjing, babi kecil, kelinci, anak kucing, boneka beruang, rubah, gajah
+158|Alat untuk mewarnai
+159|Alat
+160|Kegunaannya
+161|Tombol
+163|Mewarnai satu bagian sekaligus, misalnya telinga atau telapak
+165|Mewarnai bebas dalam tiga ukuran
+167|Warna lembut yang ditepukkan, dalam tiga ukuran
+169|Bintang, hati, bunga, titik, cincin, bulan, tapak, dan kilau
+171|Menghapus catnya lagi
+172|Catnya bisa polos, bergradasi, totol, garis, bintik, atau kotak-kotak. Ada lima hasil akhir: matte, mengilap, metalik, gliter, dan menyala dalam gelap. Ada sepuluh set warna berisi dua belas warna: Klasik, Alam liar, Pastel, Hutan, Samudra, Senja, Permen, Musim gugur, Permata, dan Galaksi.
+173|Tips mewarnai
+174|Mulailah dengan “Isi bagian” untuk area besar, lalu tambahkan detail dengan kuas kecil.
+175|“Kejutkan aku” memberimu paduan warna lengkap dengan sekali ketuk. Pakai sebagai awal, lalu ubah sesukamu.
+176|Nyalakan cermin untuk mewarnai kedua sisi sekaligus.
+177|Setiap hasil akhir memantulkan cahaya dengan cara berbeda, jadi putar temanmu sebelum memutuskan.
+178|Untuk melihat cat yang menyala dalam gelap, ganti ke cahaya malam dengan tombol lampu.
+179|Pintasan keyboard
+180|Tindakan
+181|Tombol panah
+182|Memutar temanmu
+183|+ dan -
+184|Zoom
+185|1 sampai 5
+186|Memilih alat
+187|Koma dan titik
+188|Berpindah antarbagian
+189|Enter
+190|Mewarnai bagian yang dipilih
+191|Ctrl atau Cmd + Z
+193|Bisakah teman yang sudah jadi diwarnai lagi?
+194|Bisa. Buka rakmu, pilih temannya, dan tekan “Warnai lagi”.
+195|Bisakah menyimpan gambar temanku?
+196|Bisa. Tekan “Foto”, lalu “Simpan foto”.
+197|Siap main?
+198|Game prakarya 3D yang santai di browser, tanpa batas waktu. Buka kit kejutan, pecahkan gipsnya, temukan hewan kecil di dalamnya, dan warnai dengan tangan.
+199|Main Teman Gips
+200|Tentang Teman Gips
+201|Teman Gips: game gali dan mewarnai gratis, santai tanpa waktu
+202|Simulasi, prakarya
+203|Apakah bisa kalah di game ini?
+204|Tidak. Tidak ada batas waktu dan tidak ada skor. Game ini dibuat untuk bersantai.
+205|Apakah teman-temanku disimpan?
+206|Ya, di browser yang kamu pakai, di perangkat itu. Menghapus data browser akan menghapusnya.
+207|Patung anak naga setengah diwarnai di meja prakarya
+208|Memuat sekitar 2 MB. Bisa di ponsel dan komputer.
+209|Ketuk kotaknya untuk membuka kit.
+210|Ketuk gipsnya sampai pecah dan hewannya bebas.
+211|Sapu debunya, atau tekan “Tiup debunya”.
+212|Warnai dengan kuas, spons, stempel, dan pola. Catnya bisa mengilap, metalik, bergliter, atau menyala dalam gelap.
+213|Beri nama temanmu dan ambil fotonya. Setelah itu ia menunggu di rakmu, dan bisa kamu warnai lagi kapan saja.
+214|Ada dua belas hewan untuk ditemukan: T. rex, anak anjing, babi kecil, kelinci, anak kucing, boneka beruang, rubah, penguin, burung hantu, gajah, kura-kura, dan anak naga. Setiap kit baru adalah kejutan, dan mendahulukan hewan yang belum kamu temukan. Kamu bisa berkarya di bawah cahaya siang atau cahaya lampu.
+215|Tidak ada. Teman Gips gratis, berjalan di browser, dan tidak perlu akun.
+216|Panduan Teman Gips
+217|Kombo Shardcrown: semua Ikatan Sumpah dan Pecahan Mahkota
+218|Lima kombo Ikatan Sumpah di Shardcrown: Warhex, cara memicu masing-masing, dan efek kedua puluh satu Pecahan Mahkota.
+219|Ikatan Sumpah dan Pecahan Mahkota
+220|Kombo dan relik Shardcrown
+221|Shardcrown punya <1>lima Ikatan Sumpah</1>, serangan gabungan milik pahlawan tertentu, dan <2>dua puluh satu Pecahan Mahkota</2>, relik yang kamu pilih selama perjalanan.
+222|Garis terang di antara dua pahlawan di papan berarti Ikatan Sumpah mereka siap. Garis putus-putus merah berarti mereka terlalu jauh.
+223|Kelima Ikatan Sumpah
+225|<1>Pahlawan:</1> Brannoc dan Lysa. <2>Cara memicunya:</2> Brannoc memakai jurus saat Lysa dalam 2 petak.
+228|<1>Pahlawan:</1> Kael dan Maelis. <2>Cara memicunya:</2> Maelis memakai jurus saat Segel Kael masih ada.
+231|<1>Pahlawan:</1> Vexmora dan Morrow, lebih kuat dengan Morvane. <2>Cara memicunya:</2> Morrow membuka dengan Husk; Vexmora memakai jurus saat 2 atau lebih masih ada.
+234|<1>Pahlawan:</1> Isolde dan Oldbark. <2>Cara memicunya:</2> Isolde memakai jurus saat Oldbark dalam 2 petak.
+235|Pohon cahaya tumbuh di sekitar Oldbark: selama 6 detik sekutu di dalamnya pulih dan menerima 30% lebih sedikit kerusakan, musuh terikat akar dan terbakar.
+237|<1>Pahlawan:</1> Thrain dan Cinderheart, lebih kuat dengan Dagna. <2>Cara memicunya:</2> Thrain memakai jurus saat Cinderheart dalam 3 petak.
+238|Tiga pukulan palu menempa Cinderheart menjadi Titan Lebur selama 8 detik: raksasa, berperisai, dan setiap pukulannya memercikkan api. Dagna menambah rune pelindung.
+239|Ikatan Sumpah mana yang paling mudah?
+240|Bombardir Langit. Brannoc dan Lysa bersama-sama hanya 2 emas, jadi kamu bisa memilikinya di ronde pertama. Yang lain lebih mahal:
+242|Emas untuk pahlawan yang dibutuhkan
+243|Kapan memilih Pecahan Mahkota
+244|Kamu memilih setelah ronde 1, 3, 5, 8, 10, 13, 15, dan 18. Setiap kali ada tiga pecahan dan kamu menyimpan satu, yang berlaku sampai akhir perjalanan. Tawarannya bisa kamu tukar sekali, seharga 4 emas. Jenis terkuat, Mahkota, hanya muncul setelah bos dan setelah ronde 18.
+246|Pecahan
+247|Efeknya
+253|Pahlawanmu mendapat +14% HP maksimum.
+268|Musuh kedinginan selama 6 detik pertama: −35% kecepatan serang.
+272|Setiap serangan ke-5 seorang pahlawan menyambarkan petir ke 3 musuh: 70/110/160/220 kerusakan sihir.
+274|Pahlawanmu yang pertama gugur di setiap pertempuran bangkit lagi dengan 50% HP.
+278|Penyerang jarak dekat menerima 28/45/65/90 kerusakan sihir setiap kali memukul pahlawanmu.
+280|Pahlawan di baris depanmu mulai dengan perisai 35% HP maksimum selama 8 detik.
+285|Pahlawanmu yang paling berharga bertarung dengan +60% HP, +50% kerusakan serangan, dan +50 Daya Sihir.
+287|Setiap kali musuh tumbang, pahlawanmu mendapat +10% kerusakan serangan dan +12 Daya Sihir, serta pulih 6% HP maksimum.
+289|Setiap 5 detik tiga bintang menghantam musuh acak: 160/240/340/470 kerusakan sihir dalam radius 1 petak.
+291|Di awal pertempuran, unit terkuat musuh membeku 3,5 detik dan pahlawanmu menerima 25% lebih sedikit kerusakan selama 8 detik.
+292|Kalau sebuah efek menampilkan empat angka, itu untuk babak satu sampai empat.
+293|Pecahan Mahkota mana yang membantu Ikatan Sumpah?
+294|Gema Sumpah. Ikatan Sumpah terisi 40% lebih cepat dan memberi 25% lebih banyak kerusakan.
+295|Bisakah mendapat pecahan yang sama dua kali?
+296|Tidak. Pecahan yang sudah kamu miliki tidak pernah ditawarkan lagi.
+297|Auto-battler fantasi gratis untuk satu pemain, tanpa unduhan. Rekrut dari 16 pahlawan dalam 4 faksi, tempatkan di papan heksagon, dan lewati 20 ronde.
+298|Main Shardcrown: Warhex
+299|Panduan pemula
+300|Cara memenangkan perjalanan pertamamu di Shardcrown: Warhex. Apa yang dibeli dulu, cara kerja emas dan bunga, peluang toko di setiap level, dan jurus setiap bos.
+301|Semua 16 pahlawan
+302|Semua pahlawan di Shardcrown: Warhex dengan harga, kelas, dan jurusnya, serta bonus faksi dan kelas untuk menyusun tim.
+303|Tentang Shardcrown: Warhex
+304|Panduan Shardcrown: emas, level, peluang toko, dan bos
+305|Panduan pemula Shardcrown
+306|Singkatnya: <1>beli Brannoc dan Lysa dulu</1> dan tempatkan mereka dalam dua petak satu sama lain, menabunglah sampai 50 emas demi bunganya, dan naikkan level ketika toko tidak lagi menawarkan yang kamu butuhkan.
+307|Kamu memulai perjalanan dengan 8 emas, 100 HP, dan tim berisi dua pahlawan. Satu perjalanan terdiri dari dua puluh ronde dalam empat babak, dan setiap babak berakhir dengan bos.
+308|Ronde pertama yang bagus
+309|Harga Brannoc dan Lysa masing-masing 1 emas, dan bersama-sama mereka punya Ikatan Sumpah, serangan gabungan bernama Bombardir Langit. Serangan ini terjadi saat Brannoc memakai jurusnya dan Lysa berada dalam dua petak. Taruh Brannoc di depan, karena ia tahan pukul, dan Lysa di belakangnya, karena ia menembak dari jarak sampai empat petak.
+310|Kalau toko tidak menampilkan mereka, satu pahlawan garis depan dengan satu penyerang jarak jauh di belakangnya tetap awal yang aman.
+311|Cara kerja emas
+312|Sumber
+313|Emas per ronde
+314|Pendapatan dasar
+315|Bunga
+316|+1 untuk setiap 10 emas yang ditabung, sampai +5
+317|Beruntun
+318|+1 untuk dua kemenangan atau kekalahan beruntun, +2 untuk empat, +3 untuk enam
+319|Memenangkan pertarungan
+320|Tawaran baru di toko seharga 2 emas. Karena bunga berhenti tumbuh di 50 emas, menabung lebih dari itu tidak menambah apa-apa.
+321|Level dan ukuran tim
+322|Levelmu adalah jumlah pahlawan yang bisa kamu pasang. Setiap ronde kamu mendapat 2 pengalaman, dan 4 emas membeli 4 lagi. Level tertinggi adalah 9.
+323|Untuk mencapai level
+324|Pengalaman yang dibutuhkan
+325|Peluang toko di setiap level
+326|Level lebih tinggi menampilkan pahlawan yang lebih mahal. Ini peluang untuk setiap tempat di toko.
+327|Level
+328|1 emas
+329|2 emas
+330|3 emas
+331|4 emas
+332|5 emas
+333|Keempat bos
+334|Ronde
+336|Yang perlu diwaspadai
+338|Mengentak tanah di tempat pahlawanmu paling rapat: 150 kerusakan dan pingsan 0,9 detik. Di bawah separuh HP, ia menyerang dan mengentak lebih cepat.
+345|Bos menandai petak yang akan mereka serang, jadi menyebar tim paling berguna melawan Grokka, yang mengincar tempat pahlawanmu paling rapat.
+346|Yang terjadi saat kalah satu ronde
+347|Kamu kehilangan HP: 2, ditambah 2 untuk setiap musuh yang masih berdiri (paling banyak delapan), ditambah 1 untuk setiap dua ronde yang sudah dicapai, dan 5 lagi kalau melawan bos. Satu pertarungan buruk tidak akan mengakhiri perjalanan yang sehat. Pertarungan yang lewat dari 30 detik makin mematikan bagi kedua pihak.
+348|Ujian Mahkota
+349|Mengalahkan Raja Hampa membuka versi perjalanan yang lebih sulit, satu per satu. Aturannya bertumpuk, jadi setiap ujian juga membawa aturan sebelumnya.
+350|Ujian
+351|Aturan
+352|I. Musim Dingin Kejam
+354|II. Gigi Lebih Tajam
+356|III. Pengawal Raja
+358|IV. Luka Lama
+360|V. Sumpah Terakhir
+362|Berapa lama satu perjalanan?
+363|Dua puluh ronde dalam empat babak berisi lima ronde. Perjalananmu disimpan di browser, jadi kamu bisa berhenti dan melanjutkannya nanti.
+364|Lebih baik menabung atau membelanjakan emas?
+365|Menabunglah sampai 50 emas saat kamu menang, karena itu memberi 5 emas tambahan setiap ronde. Belanjakan saat HP-mu berkurang.
+366|Apa yang sebaiknya dibeli dulu?
+367|Brannoc dan Lysa. Harganya masing-masing 1 emas dan mereka bisa memakai Ikatan Sumpah bersama.
+368|Pahlawan Shardcrown: semua 16 dengan harga, kelas, dan jurus
+369|Semua 16 pahlawan Shardcrown
+370|Shardcrown: Warhex punya <1>enam belas pahlawan</1> dalam empat faksi: Dawnmarch, Umbral, Elderglade, dan Runeholt. Harganya antara 1 dan 5 emas, dan masing-masing punya satu atau dua dari enam kelas.
+371|Tiga salinan pahlawan bergabung menjadi versi bintang dua, dan tiga di antaranya menjadi bintang tiga. Kalau sebuah jurus menampilkan tiga angka, itu untuk bintang satu, dua, dan tiga.
+373|<1>Dua pahlawan:</1> Sekutu di sebelah pahlawan Dawnmarch mendapat +20 Armor dan Resistansi Sihir. <2>Empat pahlawan:</2> +45 Armor dan Resistansi Sihir; pahlawan Dawnmarch mendapat +15% kecepatan serang.
+374|Tamsin Hale, Penombak Dawnmarch
+376|1 emas, Garda. Tank garis depan.
+377|<1>Tahan Barisan:</1> Mendapat perisai 250/375/600 selama 4 detik dan memancing musuh dalam 2 petak selama 2,5 detik.
+378|Kael Duskryn, Pemburu Pengelana
+380|2 emas, Pemburu. Penembak jitu.
+381|<1>Tanda Pemburu:</1> Tembakan tembus ke musuh paling berharga: 220/330/520 kerusakan fisik. Musuh itu ditandai 6 detik dan menerima +20/25/30% kerusakan.
+382|Ser Isolde Dawnbrand, Paladin Bercahaya
+384|3 emas, Garda dan Mistikus. Penyembuh garis depan.
+385|<1>Penyucian:</1> Menyucikan area radius 2 selama 4 detik: sekutu pulih 40/62/105 per detik, musuh menerima 44/66/115 kerusakan sihir per detik.
+386|Maelis si Kelabu, Penyihir Agung
+388|4 emas, Penyihir. Perapal.
+389|<1>Rentetan Arkana:</1> 6 misil sihir terbagi ke musuh dalam 2 petak dari target, masing-masing 115/172/460 kerusakan sihir.
+391|<1>Dua pahlawan:</1> Pahlawan Umbral pulih sebesar 15% dari kerusakan yang diberikan. <2>Empat pahlawan:</2> Pulih 30%; setiap musuh yang mati membangkitkan Husk sekutu (maks. 3).
+392|Morrow, Pelayan Makam
+394|1 emas, Mistikus. Pemanggil.
+395|<1>Bangkitkan Husk:</1> Membangkitkan Husk dengan 400/600/950 HP di samping musuh terdekat dan memulihkan 120/180/280 HP sekutu yang paling terluka.
+396|Grokka Bloodsworn, Berserker Orc
+398|2 emas, Berserker. Petarung.
+399|<1>Amuk Darah:</1> Selama 5 detik mendapat +60/80/120% kecepatan serang, dan serangannya menebas semua musuh di sebelah target dengan 50% kerusakan.
+400|Vexmora, Warlock Bayangan
+402|3 emas, Penyihir. Perapal.
+403|<1>Sedot Jiwa:</1> Menyedot target selama 2 detik: 520/780/1300 kerusakan sihir, 50% darinya memulihkan dirinya. Target yang mati karenanya bangkit sebagai Husk sekutu.
+404|Ser Morvane, Ksatria Bayangan
+406|4 emas, Berserker dan Bayangan. Petarung.
+407|<1>Terjangan Pengingkar Sumpah:</1> Menerjang menembus musuh terjauh dalam 4 petak: 350/525/1300 kerusakan fisik ke semua musuh di jalurnya. Mendapat perisai 40% dari kerusakan itu.
+409|<1>Dua pahlawan:</1> Pahlawan Elderglade yang tidak bergerak selama 2 detik memulihkan 2% HP maksimum per detik. <2>Empat pahlawan:</2> 4% per detik, dan +20% kecepatan serang selama diam di tempat.
+410|Lysa Thornwhisper, Pemanah Elf Hutan
+412|1 emas, Pemburu. Penembak jitu.
+413|<1>Hujan Duri:</1> Menembakkan satu panah ke masing-masing dari 3 musuh terdekat: 140/210/330 kerusakan fisik.
+414|Oldbark, Treant Penjaga
+416|2 emas, Garda. Tank garis depan.
+417|<1>Akar Pencengkeram:</1> Mengikat musuh dalam 2 petak dengan akar selama 1,5/2/2,5 detik dan memulihkan 250/375/600 HP sendiri dalam 3 detik.
+418|Ilyra Moonshade, Penguntit Elderglade
+420|3 emas, Pemburu dan Bayangan. Pembunuh.
+421|<1>Terkaman Purnama:</1> Muncul di samping musuh dengan HP terendah dalam 4 petak dan menyerang dengan 275/300/375% kerusakan serangan. Kalau musuhnya mati, ia langsung menerkam lagi.
+422|Mossfang, Naga Purba
+424|5 emas, Penyihir. Perapal legendaris.
+425|<1>Badai Spora:</1> Semburan kerucut 3 petak: 550/850/4000 kerusakan sihir, mengikat 1,5 detik, dan memulihkan sekutu di dalamnya 200/300/1500. Pasif: sekali, saat di bawah 30% HP, kebal 2 detik dan pulih 30%.
+427|<1>Dua pahlawan:</1> Pertama kali di bawah 50% HP: perisai rune 25% HP maksimum selama 4 detik. <2>Empat pahlawan:</2> Perisai 45%; saat berakhir meledak: 150 kerusakan sihir ke musuh di sebelahnya.
+428|Brannoc Stoutaxe, Kurcaci Bukit Berkapak
+430|<1>Tebasan Gempa:</1> Menghantam tanah: 150/225/360 kerusakan fisik ke musuh di sebelahnya, dan mendapat +30 Armor selama 4 detik.
+431|Dagna Emberbraid, Pandai Rune
+433|2 emas, Mistikus. Pendukung.
+434|<1>Rune Pelindung:</1> Memberi 2 sekutu dengan HP terendah perisai 220/330/520 selama 4 detik. Saat berakhir, perisainya meledak: 100/150/240 kerusakan sihir ke musuh di sebelahnya.
+435|Cinderheart, Golem Api
+437|4 emas, Garda. Tank garis depan.
+438|<1>Inti Magma:</1> Meletus: 250/400/1000 kerusakan sihir dalam 2 petak, membakar 30/45/120 per detik selama 4 detik, dan menerima 25% lebih sedikit kerusakan selama 4 detik.
+439|Thrain Deepforge, Raja Landasan
+441|5 emas, Garda dan Berserker. Petarung legendaris.
+442|<1>Vonis Kedalaman:</1> Melompat ke petak yang mengenai musuh terbanyak dan menghantam: 420/650/4000 kerusakan fisik dalam radius 1 petak, serta pingsan 1,75/2/4 detik.
+443|Bonus kelas
+444|Pahlawan berbeda dari kelas yang sama dihitung untuk bonusnya. Dua salinan pahlawan yang sama dihitung satu.
+445|Kelas
+446|Pahlawan yang dibutuhkan
+447|Bonus
+449|Garda mendapat +25 Armor dan Resistansi Sihir; +55 Armor dan Resistansi Sihir; +100 Armor dan Resistansi Sihir
+451|Setiap serangan memberi +6% kecepatan serang (bertumpuk 8 kali); +12% per serangan
+453|Semua sekutu +15 Daya Sihir, Penyihir +30; semua sekutu +30 Daya Sihir, Penyihir +60
+455|Di bawah 50% HP: +40% kecepatan serang dan pulih 10% dari kerusakan; +80% kecepatan serang dan pulih 20%
+457|Semua sekutu +15 Resistansi Sihir dan +2 mana per detik; +30 Resistansi Sihir dan +4 mana per detik
+459|Di awal pertempuran, Bayangan melompat ke baris belakang musuh dan mendapat +30% peluang kritis selama 4 detik
+460|Pahlawan mana yang paling murah?
+461|Harga Tamsin Hale, Brannoc Stoutaxe, Lysa Thornwhisper, dan Morrow masing-masing 1 emas.
+462|Pahlawan mana yang paling mahal?
+463|Harga Mossfang dan Thrain Deepforge 5 emas. Mereka jarang muncul di toko sebelum level 8.
+464|Bisakah merekrut Raja Hampa?
+465|Tidak. Ia bos terakhir dan tidak pernah dijual di toko.
+466|Shardcrown: Warhex, auto-battler heksagon gratis di browser
+467|Strategi, auto-battler
+468|Apakah ini game auto chess?
+469|Masih satu keluarga: kamu memilih dan menempatkan tim, lalu pertarungannya otomatis. Kamu main sendiri melawan game, bukan melawan orang lain.
+470|Bisakah berhenti dan melanjutkan nanti?
+471|Bisa. Perjalananmu disimpan di browser yang kamu pakai, di perangkat itu.
+472|Apakah ada pintasan keyboard?
+473|Spasi memulai pertarungan, D mengacak ulang toko, F membeli pengalaman, E menjual pahlawan di bawah penunjuk, dan S mengubah kecepatan.
+474|Para pahlawan Shardcrown berkumpul mengelilingi Raja Hampa
+475|Memuat sekitar 20 MB, jadi sebaiknya pakai Wi-Fi. Bisa di ponsel dan komputer.
+476|Beli pahlawan dari toko dan geser ke separuh papan milikmu.
+477|Tekan Tempur. Pertarungannya berjalan sendiri.
+478|Tiga salinan pahlawan bergabung menjadi yang lebih kuat.
+479|Pasang dua pahlawan atau lebih dari faksi atau kelas yang sama untuk membuka bonus sifat.
+480|Setelah beberapa ronde dan setiap bos, pilih satu dari tiga Pecahan Mahkota, relik yang mengubah sisa perjalananmu.
+481|Satu perjalanan terdiri dari empat babak berisi lima ronde, dan setiap babak berakhir dengan bos: Grokka Pemakan Pecahan, Kayu Busuk, Tempa Lepas Kendali, dan Raja Hampa. Ada enam belas pahlawan dalam empat faksi. Beberapa pahlawan terikat sumpah satu sama lain, dan ada lima Ikatan Sumpah seperti itu, masing-masing dengan serangan gabungannya sendiri.
+482|Tidak ada. Shardcrown: Warhex gratis, berjalan di browser, dan tidak perlu akun.
+483|Panduan Shardcrown: Warhex

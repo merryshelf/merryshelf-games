@@ -1,0 +1,614 @@
+0|In der längsten Nacht des Jahres
+1|fiel ein kleines Licht vom Himmel.
+2|Es fand ein Dorf, das im Dunkeln wartete.
+3|Frohe/Weihnachten
+4|Sei für jemanden das kleine Licht.
+5|Einen Moment …
+6|Dieser Browser konnte den Film nicht zeichnen. Versuch es mit der neuesten Version von Safari, Chrome, Edge oder Firefox.
+7|Die Bühne wird aufgebaut …
+8|Abspielen
+9|Pause
+10|Noch einmal ansehen
+11|Die Musik wird geladen …
+12|Die Musik wurde nicht geladen. Prüf bitte deine Verbindung.
+13|Noch einmal versuchen
+14|Das kleine Licht
+15|Ein kleiner Weihnachtsfilm für dich
+16|Link kopiert
+17|Kopiere diesen Link: {0}
+18|Ausschalten
+19|Einschalten
+20|Weihnachtsextras ausschalten
+21|Weihnachtsextras einschalten
+22|Du hast alle sechs gefunden. Frohe Weihnachten!
+23|Du hast {0} von 6 gefunden.
+24|Finde alle sechs, um die Lichterkette anzuzünden.
+25|Inselschlange
+26|Punkte
+27|Rekord
+28|Willkommen auf der Insel
+29|Tippe links oder rechts, um abzubiegen. Die Schlange weicht Wänden für dich aus.
+30|Spiel starten
+31|Entspannter Modus: Die Schlange weicht Wänden und ihrem Schwanz von selbst aus.
+32|LECKER!
+33|Mampf, mampf, mampf!
+34|Happs!
+35|Mmm, köstlich!
+36|Mehr davon!
+37|Hicks!
+38|Schmeckt super!
+39|Bonk! Der Zaun hat gewonnen.
+40|Wo kam denn dieser Zaun her?
+41|Schluss mit Strand. Du hast den Zaun erwischt!
+42|Autsch! Zäune tun weh.
+43|Du wolltest deinen eigenen Schwanz fressen!
+44|Schlange gegen Schlange. Die Schlange hat verloren.
+45|Peinlich … das war dein Schwanz.
+46|Du hast dich selbst gefressen. Anfängerfehler.
+47|3D nicht verfügbar
+48|Dieses Gerät unterstützt kein WebGL.
+49|😅 Puh! Ausgewichen!
+50|😬 Uh, das war knapp!
+51|🙈 Beinahe!
+52|😎 Sehr geschmeidig!
+53|RÜLPS!
+54|Du hast {0} Punkte – neuer Rekord!
+55|Du hast {0} Punkte.
+56|Neu starten
+57|❄️ Schneetag!
+58|Schneetag! Du bist jetzt eine Zuckerstange.
+59|Weihnachtsgeheimnis {0} von {1}
+60|Dorf des kleinen Lichts
+61|Das Dorf. Zieh, um dich umzusehen, und tippe etwas an, um es aus der Nähe zu betrachten.
+62|0 von 24 Lichtern
+63|bis der Baum erwacht
+64|Alles ansehen
+65|Ton aus
+66|Spiel verlassen
+67|Näher ansehen
+68|Nach oben fliegen
+69|Nach unten fliegen
+70|Hineingehen
+71|Weiterfliegen
+72|Vorheriges
+73|Nächstes
+74|Das Dorf ist dunkel. Du bist das kleine Licht, das es weckt. Flieg, wohin du willst, geh in jedes Haus und sieh dir alles an, was dir gefällt.
+75|Spielen
+76|Dieser Browser konnte das Dorf nicht zeichnen. Versuch es mit der neuesten Version von Safari, Chrome, Edge oder Firefox.
+77|Frohe Weihnachten
+78|Weiter erkunden
+79|Die ganze Kugel sehen
+80|An jemanden schicken
+81|Alles im Dorf
+82|Schließen
+83|Tippe auf ein Bild, um dorthin zu fliegen und es anzusehen.
+84|Von vorn beginnen
+85|Die Bäckerei
+86|Jede Stunde kommt etwas Süßes aus dem Ofen.
+87|Auf dem Tisch kühlt ein Lebkuchenhaus ab. Der Bäcker behält dich im Auge.
+88|Die Spielzeugwerkstatt
+89|Das Licht in diesem Fenster geht immer als Letztes aus.
+90|Das Schaukelpferd ist trocken. Der Bär wartet auf einen Namen.
+91|Das Musikhaus
+92|Das Klavier hört man bis auf den Dorfplatz.
+93|Üben vor dem großen Abend. Das Grammofon kennt die schweren Stellen.
+94|Das Bücherhaus
+95|Drinnen ist jede Wand aus Geschichten gebaut.
+96|Zwei Sessel, ein Feuer und eine Katze, die noch nie etwas gelesen hat.
+97|Das schläfrige Haus
+98|Flieg leise. Hier träumt jemand.
+99|Zwei Kinder tun so, als würden sie schlafen. Die Strümpfe hängen schon, nur für den Fall.
+100|Großmutters Haus
+101|Rote Wolle, grüne Wolle und Tee für alle, die anklopfen.
+102|Der Schal ist fast fertig. Er ist länger als die Katze.
+103|Das Malerhaus
+104|Sieh dir die Farbe auf der Türschwelle an.
+105|Ein Bild von genau diesem Dorf, auf dem die Lampen schon brennen.
+106|Die Post
+107|Heute Nacht gehen alle Briefe raus.
+108|Links die Briefe in den Norden. Im Sack die Briefe aus dem Norden.
+109|Die lange Tafel
+110|Es gibt einen Stuhl mehr als Gäste.
+111|Das Essen ist fertig. Die besten Plätze sind beim Nachtisch.
+112|Das Sternguckerhaus
+113|Hier wohnt die Person, die dich fallen sah.
+114|Sie hat es aufgeschrieben: ein kleines Licht, kommt hierher.
+115|Der große Baum
+116|Fünfundzwanzig Meter dunkle Zweige, die auf ein Licht warten.
+117|Du bist ganz um ihn herum nach oben geflogen. Das Dorf sieht ihn aus jedem Fenster.
+118|Der Stern
+119|Kaltes Messing, ganz oben auf dem Baum.
+120|Hier gehört das kleine Licht hin.
+121|Geschenke unter dem Baum
+122|Sechsundzwanzig Stück. Nicht gucken bis morgen früh!
+123|Der Kakaostand
+124|Fünf warme Tassen auf der Theke.
+125|Der Schneemann
+126|Er winkt, wenn du näher kommst.
+127|Der Uhrturm
+128|Die Glocke läutet, wenn du ihn weckst.
+129|Hellwach und auf die Minute pünktlich.
+130|Eine Straßenlaterne
+131|Im Dorf gibt es sechzehn davon.
+132|Der Hirsch und sein Kitz
+133|Komm näher, dann heben sie die Köpfe.
+134|Der gefrorene Teich
+135|Weck ihn, dann kommen die Eisläufer.
+136|Die Eisläufer sind da. Sie bleiben die ganze Nacht.
+137|Der Nachtzug
+138|Er fährt einmal ums ganze Dorf.
+139|Der Schlitten
+140|Er parkt hinter dem Uhrturm. Er fährt los, wenn der große Baum leuchtet.
+141|Unterwegs, mit vollem Sack.
+142|Eine verschneite Kiefer
+143|Einer der Bäume im Wald rund um das Dorf.
+144|Der Mond
+145|Heute Nacht ist Vollmond.
+146|Das Nordlicht
+147|Es leuchtet heller, sobald der Baum erstrahlt.
+148|Die Schneekugel
+149|Das ganze Dorf lebt in einer Glaskugel auf einer Fensterbank.
+150|Die Kerze
+151|Sie brennt auf der Fensterbank, gleich neben der Kugel.
+152|Geschenke auf der Fensterbank
+153|Die sind für die Leute außerhalb der Kugel.
+155|Sie hat dir den letzten Ingwerkeks aufgehoben.
+157|Er hat die Leiter getragen. Niemand hat Danke gesagt.
+159|Sie hat die Lampen gezählt. Sechzehn, sagt sie.
+161|Sein Hut ist neu. Beachte bitte seinen Hut.
+163|Sie summt seit Montag dasselbe Lied.
+164|Felix
+165|Er spürt seine Nase nicht mehr.
+167|Sie backt. Man riecht den Zimt.
+169|Er hat sich einen Zug gewünscht. Einen echten.
+170|Ines
+171|Sie hat einen sehr langen Brief in den Norden geschrieben.
+172|Jonas
+173|Er hat drei Schneemänner gebaut. Dieser hier ist der beste.
+175|Sie hat dich zuerst gesehen.
+176|Levi
+177|Ihm ist nicht kalt. Das sagt er jede Minute.
+179|Sie weiß, was in der blauen Schachtel ist.
+181|Sonntags fährt er den Zug.
+183|Sie singt die hohe Stimme.
+185|Er singt die tiefe Stimme.
+187|Quinn hat alle Schleifen gebunden.
+189|Sie hat die Fensterläden grün gestrichen, dann rot.
+191|Er hebt sich seinen Kakao für später auf.
+193|Sie hat einen Fäustling verloren. Er hängt am Zaun.
+195|Er hat die Uhr mit einem Löffel repariert.
+197|Sie ist hundertein Jahre alt, und ein halbes dazu.
+199|Er ist wegen des Nachtischs gekommen.
+201|Sie müsste längst im Bett sein.
+202|Zeno
+203|Er erzählt allen, dass der Stern leuchten wird.
+205|Sie versteckt einen Schneeball hinter dem Rücken.
+207|Er sucht Toves Fäustling.
+209|Sie hofft, dass sie als Nächste auf den Schlitten darf.
+211|Er hat seinen Tanz die ganze Woche geübt.
+213|Sie hält dich für ein Glühwürmchen.
+215|Er hält dich für einen sehr kleinen Mond.
+217|Sie hat die Öfen ausgemacht. Glaubt sie.
+219|Kit kennt alle Weihnachtslieder bis auf eines.
+221|Sie hat gewinkt. Wink zurück.
+223|Er läuft rückwärts, wenn niemand hinschaut.
+225|Sie ist heute Abend erst zweimal hingefallen.
+227|Er ist schneller als Timo. Frag ihn ruhig.
+229|Wren läuft im Takt der Glocken.
+231|Er wartet darauf, dass der Tanz beginnt.
+233|Sie hat den Stern selbst dort oben angebracht, vor vielen Jahren.
+234|Findest du den winzigen Stern?
+235|Nach draußen
+236|Zieh, um dich zu drehen. Tippe etwas an, um näher heranzukommen.
+237|Zieh, um dich umzusehen. Mit zwei Fingern oder dem Mausrad zoomen.
+238|Zieh, um sie zu drehen. Mit zwei Fingern oder dem Mausrad zoomen.
+239|Jedes Licht im Dorf brennt. Danke.
+240|Der große Baum ist bereit. Flieg hin!
+241|Genau so. Tippe etwas an, um es aus der Nähe zu sehen.
+242|Halbzeit. Das Dorf wacht auf.
+243|{0} von {1} Lichtern
+244|wach
+245|Flieg zum Baum!
+246|{0} von 10 winzigen Sternen
+247|Weihnachtsgeheimnis {0} von {1}.
+248|Was für eine helle Nase! Jetzt verirrt sich niemand mehr im Schnee.
+249|Alle zehn winzigen Sterne. Deine Spur ist jetzt ein Regenbogen.
+250|Ein winziger Stern! Noch {0} zu finden.
+251|Der große Baum braucht {0} Lichter. Du hast {1}.
+252|nach dem Baum
+253|dunkel
+254|noch dunkel
+255|Tippe auf den Himmel, um ein Feuerwerk zu starten. Der Weihnachtsmann bricht gleich auf.
+256|Weck ein winziges Weihnachtsdorf
+257|Alle Lichter löschen?
+258|Willkommen zurück.
+259|Schieb den Stick, um zu fliegen. Flieg nah an eine Lampe, um sie anzuzünden.
+260|Flieg mit W A S D und zieh, um dich umzusehen. Flieg nah an eine Lampe, um sie anzuzünden.
+261|Weiter
+262|Häuser
+263|Der Dorfplatz
+264|Weiter draußen
+265|Der Himmel
+266|Außerhalb der Kugel
+267|Gipsfreunde
+268|Basteltisch
+269|Schritte
+270|Knacken
+271|Säubern
+272|Malen
+273|Meine Freunde und Sammlung
+274|Meine Freunde
+275|Abendlicht
+276|Ton
+277|Neues Set
+278|Musik
+279|Geräusche
+280|Vergrößern
+281|Verkleinern
+282|Farbsets
+283|Sauber pusten
+284|Überrasch mich
+285|Fertig
+286|Werkzeuge
+287|Farben
+288|Name
+289|Anderer Name
+290|Weitermalen
+291|Foto
+292|Hier warten deine fertigen Freunde auf dich.
+293|Sets
+294|Etwas Neues anfangen?
+295|Erst zu meinen Freunden stellen
+296|Ohne Speichern anfangen
+297|Weitermalen
+298|Foto speichern
+299|Wird geladen
+300|Der Basteltisch wird gedeckt
+301|Noch einmal versuchen
+302|Weiß
+303|Schwarz
+304|Blassgrau
+305|Dunkelgrau
+306|Grau
+307|Dunkelbraun
+308|Braun
+309|Creme
+310|Hellbraun
+311|Rosa
+312|Rot
+313|Orange
+314|Gelb
+315|Limette
+316|Grün
+317|Petrol
+318|Blau
+319|Lila
+320|Blasses {0}
+321|Helles {0}
+322|Dunkles {0}
+323|Gips
+324|Freunde
+325|Leg einen Überraschungsfreund frei
+326|Mach mich auf
+327|Rückgängig
+328|Wiederholen
+329|Muster
+330|Stempel
+331|Größe
+332|Leuchtet im Dunkeln. Probier es im Lampenlicht aus
+333|Beide Seiten bemalen
+334|Beide Seiten zugleich
+335|Eine Seite nach der anderen
+336|Im Teil bleiben
+337|Die Farbe bleibt in dem Teil, in dem du anfängst
+338|Die Farbe geht überallhin
+339|Farbset: {0}
+340|Deine eigene Farbe
+341|{0} Farben
+344|Happs
+345|Winzling
+346|Herzog
+347|Welpe
+348|Keks
+349|Waffel
+351|Gürkchen
+352|Schweinchen
+353|Trüffel
+354|Knödel
+355|Pfirsich
+357|Häschen
+358|Klee
+359|Marshmallow
+360|Distel
+361|Knabber
+362|Kätzchen
+364|Pfeffer
+365|Schnurri
+367|Teddybär
+368|Barnabas
+369|Knopf
+370|Ahorn
+371|Fuchs
+372|Rosti
+373|Hasel
+374|Glut
+375|Wacholder
+376|Pinguin
+377|Watschel
+378|Kiesel
+381|Eule
+382|Schuhu
+383|Olive
+384|Archie
+386|Elefant
+387|Erdnuss
+388|Ellie
+390|Tulpe
+391|Schildkröte
+393|Moosi
+394|Trödel
+395|Alge
+396|Babydrache
+397|Zunder
+398|Sprosse
+399|Klecks
+400|Zephir
+401|Mach weiter
+402|Noch einmal
+403|Es ist {0}! Du hast alle zwölf gefunden
+404|Es ist {0}!
+405|Reib den Staub mit dem weichen Pinsel ab
+406|{0}. Drück Enter zum Malen
+407|Dein Freund wird geholt
+408|Das nächste Set kommt
+409|Tippe auf die Schachtel, um sie zu öffnen
+410|Tippe auf den Gips, um ihn aufzubrechen
+411|Klick auf den Gips, um ihn aufzubrechen
+412|Wähl eine Farbe und tippe dann auf ein Teil, um es zu bemalen
+413|Wähl eine Farbe und mal los
+414|Zieh neben deinem Freund, um ihn zu drehen. Mit zwei Fingern zoomen
+415|Gib einen Namen: {0}
+416|Dein Regal ist voll. Entferne einen Freund, um diesen zu behalten
+417|Steht jetzt in deinem Regal. Tippe drauf: {0}!
+418|Noch nicht in deinem Regal: {0}.
+419|Dein Regal ist voll. Entferne einen Freund, um Platz zu schaffen
+420|Das Set wurde nicht geladen. Prüf deine Verbindung und versuch es noch einmal
+421|Noch nicht gefunden
+422|Noch ein Set öffnen: {0}
+423|Alle 12 gefunden
+424|{0} von {1} gefunden
+425|{0}, {1}
+426|Bemalt, bevor man neu bemalen konnte
+427|Entfernen
+428|Endgültig entfernen
+429|Foto: {0}, {1}
+430|Halte das Bild gedrückt, um es zu speichern
+431|Klick mit der rechten Maustaste auf das Bild, um es zu speichern
+432|Foto gespeichert
+433|Einen Moment, dann versuch es noch einmal
+434|Speichern geht hier nicht. Halte das Bild gedrückt oder klick mit der rechten Maustaste darauf
+435|Die Lampe wurde nicht geladen. Versuch es noch einmal
+436|Das Bild ging verloren. Lade neu, um dort weiterzumachen, wo du warst
+437|Der Gips wird angerührt
+438|Die Pinsel werden bereitgelegt
+439|Der Basteltisch wurde nicht geladen. Prüf deine Verbindung und versuch es noch einmal.
+440|Ein Rentier! Schau, wie die Nase leuchtet.
+441|Ein Teil füllen
+442|Pinsel
+443|Schwamm
+444|Radierer
+445|Tippe auf ein Teil, um es zu füllen
+446|Zieh über deinen Freund, um zu malen
+447|Tupfe oder zieh, um Farbe mit dem Schwamm aufzutragen
+448|Tippe zum Stempeln
+449|Zieh, um Farbe wegzureiben
+450|Einfarbig
+451|Verlauf
+452|Flecken
+453|Streifen
+454|Sprenkel
+455|Karos
+456|Stern
+457|Herz
+458|Blume
+459|Punkt
+460|Ring
+461|Mond
+462|Pfote
+463|Funkeln
+464|Schneeflocke
+465|Baum
+466|Klein
+467|Mittel
+468|Groß
+469|Matt
+470|Glänzend
+471|Metallic
+472|Glitzer
+473|Leuchtet im Dunkeln
+474|Klassisch
+475|Wildtiere
+476|Pastell
+477|Wald
+478|Ozean
+479|Abendrot
+480|Bonbon
+481|Herbst
+482|Juwel
+483|Galaxie
+484|Weihnachten
+485|Stechpalme
+487|Blitzen
+488|Dinosaurier
+489|Füße
+490|Körper
+491|Schwanz
+492|Kopf
+493|Ohren
+494|Pfoten
+495|Wangen
+496|Schnauze
+497|Zähne
+498|Nase
+499|Schnurrhaare
+500|Flügel
+501|Flecken
+502|Stacheln
+503|Hörner
+504|Krallen
+505|Platten
+506|Bauch
+507|Schnäuzchen
+508|Kiefer
+509|Nägel
+510|Rüssel
+511|Mund
+512|Socken
+513|Brust
+514|Beine
+515|Streifen
+516|Halsband
+517|Glöckchen
+518|Baumstamm
+519|Federn
+520|Gesicht
+521|Schnabel
+522|Schal
+523|Hufe
+524|Zunge
+525|Arme
+526|Panzer
+527|Panzerplatten
+528|Haare
+529|Innenohren
+530|Schwanzspitze
+531|Stammende
+532|Schalstreifen
+533|Rüsselringe
+534|Flughaut
+535|Ohrbüschel
+536|Pfotenballen
+537|Zehenballen
+538|Namensschild
+539|Fliege
+540|Walbus
+541|Der Himmel. Zieh, um den Wal zu lenken, tippe zum Pusten.
+542|0 von 10
+543|Freunde zu Hause. Fahrkartenheft öffnen
+544|Pusten
+545|Wal
+546|Bus
+547|Du bist ein Wal. Du bist auch der Bus.
+548|Dieser Browser konnte den Himmel nicht zeichnen. Versuch es mit der neuesten Version von Safari, Chrome, Edge oder Firefox.
+549|Jemand hat es gehört.
+550|Schön gesungen, Nummer 52. Du kannst weiterfliegen, solange du magst.
+551|Weiterfliegen
+552|Sing!
+553|Die Fahrkarten, bitte!
+554|Alle, die du nach Hause bringst, schenken dir etwas. Tippe ein Geschenk an, um es an- oder auszuziehen.
+555|Ja, von vorn anfangen
+556|Ton an
+557|Ton aus
+558|{0} von 10
+559|daheim
+560|WALBUS
+561|Mach weiter
+562|Mama Ente
+563|Hast du mein Pünktchen gesehen? Es ist sehr klein und sehr gelb.
+564|Folge den <b>Sternen</b>
+565|Bitte zur Haltestelle {0}!
+566|Ist das der Bus? Na prima.
+567|Eine Fahrkarte, bitte!
+568|Drück den großen Knopf zum <b>Pusten!</b>
+569|Drück die <b>Leertaste</b> zum Pusten!
+570|Noch mal! Noch mal!
+571|Huiiiii!
+572|Der beste Bus der Welt.
+573|Danke, Nummer 52!
+574|Du hast den Weihnachtsmann nach Hause gebracht!
+575|Geschenk für dich: {0}
+576|Der ganze Himmel steht in <b>Blüte!</b>
+577|Mein kleines Pünktchen! Danke, Nummer 52.
+578|Alle waren zu Hause.
+579|Da tat der Wal, was er jede Nacht tat.
+580|Er sang.
+581|Nie hatte jemand geantwortet.
+582|Doch heute Nacht hatte er eine Band.
+583|Zieh irgendwo, um zu <b>lenken</b>
+584|<b>Pfeiltasten</b> oder <b>Ziehen</b> zum Lenken
+585|Angezogen: {0}
+586|Anziehen: {0}
+587|Im Bus, Ziel: {0}
+588|Wartet hier: {0}
+589|Voller Sterne! <b>Superpuster!</b>
+590|{0} zur Haltestelle {1} bringen
+591|{0} abholen, Haltestelle {1}
+592|E/s war einmal|ein kleiner,|kleiner Wal.
+593|Er sang und er sang,|doch sein Lied war so hoch,|dass niemand|ihm Antwort gab.
+594|Da wurde der Wal ein Bus.|Denn in einem Bus|ist immer jemand|zum Reden da.
+595|(Fortsetzung folgt)
+596|ZIEL
+597|RENNZEIT
+598|3 Jahre
+599|2 Minuten
+600|NORDWÄRTS
+601|Eisbecherspitze
+602|Honighügel
+603|Teetassenquellen
+604|Märchenbuchwinkel
+605|Nieselinsel
+606|Wollhügel
+607|Ziellinie
+608|Ballonbucht
+609|Großes Nest
+610|Mond
+611|Nordpol
+612|Ringelschal
+613|Gänseblümchenkette
+614|Orange
+615|Käselaterne
+616|Lesebrille
+617|Regenhut
+618|Bommelmütze
+619|Siegerfähnchen
+620|Luftballons
+621|Schwimmente
+622|Weihnachtsmütze
+624|Ich schmelze! Zur Eisbecherspitze, bitte!
+625|Eis-zigartig!
+626|Den Schal brauche ich nicht mehr. Nimm du ihn!
+627|Mein Bauch sagt: Honighügel.
+628|Klebrige Pfoten! Der schönste Tag überhaupt!
+629|Eine Gänseblümchenkette. Ich habe nur ein Blatt gegessen.
+631|Badezeit. Keine Eile.
+632|Ahhhhhhh.
+633|Eine Orange. Die kommt auf den Kopf.
+634|Krümel
+635|Der Mond ist aus Käse. Ich sehe mal nach.
+636|Er IST aus Käse!
+637|Ich habe dir eine Scheibe aufgehoben!
+638|Prof. Feder
+639|Pssst. Mein Buch aus der Bücherei ist hundert Jahre überfällig.
+640|Ich muss keine Strafe zahlen!
+641|Meine Ersatzbrille. Zum Wolkenlesen.
+642|Pfütze
+643|Es ist viel zu sonnig. Gibt es irgendwo Regen?
+644|Was für ein herrlich scheußliches Wetter!
+645|Ein Regenhut, falls mal die Sonne scheint.
+646|Ich hätte gern die GANZE Wolle.
+647|Schnurrrrfekt!
+648|Ich habe eine Mütze gestrickt. Dann habe ich mich draufgesetzt.
+650|Ich bin seit drei Jahren in diesem Rennen. Verrate niemandem das mit dem Bus.
+651|ICH HAB GEWONNEN! GEWONNEN!
+652|Meine Fähnchen. Du hast sie auch verdient.
+653|Alle sagen, ich bin zu schwer zum Fliegen.
+654|SEHT MAL HEEEER!
+655|Luftballons! Gut festhalten.
+656|Pünktchen
+657|Ich hab nur kurz geblinzelt, und Mama war weg.
+658|Mama! Ich bin auf einem WAL geflogen!
+659|Du kannst meinen Schwimmring haben.
+660|Weihnachtsmann
+661|Ho ho … oje. Der Schlitten ist ohne mich losgefahren!
+662|Frohe Weihnachten euch allen!
+663|Eine Mütze wie meine. Die hast du dir verdient.

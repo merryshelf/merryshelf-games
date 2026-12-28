@@ -1,6 +1,6 @@
 # Merryshelf — free browser games
 
-[Merryshelf](https://merryshelf.com/) makes small, gentle games you can play free in your browser. No downloads and no account. Available in English, Español, 日本語, 한국어, 简体中文 and 繁體中文.
+[Merryshelf](https://merryshelf.com/) makes small, gentle games you can play free in your browser. No downloads and no account. Available in 16 languages: English, Español, Français, Deutsch, Italiano, Português (Brasil), Русский, Türkçe, Tiếng Việt, Bahasa Indonesia, ไทย, हिन्दी, 日本語, 한국어, 简体中文 and 繁體中文.
 
 | | |
 |---|---|
@@ -14,6 +14,10 @@
 ## Play
 
 Everything runs at **[merryshelf.com](https://merryshelf.com/)** on computers, tablets and phones.
+
+## Translations
+
+The texts of the ten newest languages are in [`translations`](translations/). In Tiny Wonder Toy Shop only the web pages are translated: the game itself speaks English, because it teaches English words.
 
 ## Contact
 

@@ -1,0 +1,374 @@
+0|Über Merryshelf: kostenlose Browserspiele und Anleitungen
+1|Merryshelf ist eine kleine Sammlung kostenloser Browserspiele, jedes mit eigener Anleitung. Ohne Konto und ohne Installation.
+2|Über uns
+3|Über Merryshelf
+4|Hauptmenü
+5|Spiele
+6|Guides
+7|Sprache: Deutsch
+8|Merryshelf ist eine kleine Sammlung kostenloser Spiele, die du direkt im Browser spielst. Du musst nichts installieren und kein Konto anlegen.
+9|Heute stehen sechs Spiele im Regal: <1>Walbus</1>, ein Flugspiel für Kinder; <2>Dorf des kleinen Lichts</2>, ein verschneites Weihnachtsdorf zum Erkunden; <3>Gipsfreunde</3>, ein gemütliches Bastelspiel; <4>Shardcrown: Warhex</4>, ein Fantasy-Auto-Battler; <5>Tiny Wonder Toy Shop</5>, ein Spielzeugladen, in dem Kleinkinder und Vorschulkinder Englisch lernen; und <6>Inselschlange</6>, eine entspannte Version des Klassikers.
+10|Was dich erwartet
+11|<1>Nichts steht im Weg.</1> Drück auf „Spielen“, und das Spiel geht auf, ganz ohne Anmeldung.
+12|<1>Dein Spielstand bleibt bei dir.</1> Gespeicherte Spiele liegen in deinem eigenen Browser, nicht auf unseren Servern.
+13|<1>Rücksicht auf Kinder.</1> Walbus und Tiny Wonder Toy Shop haben keine Werbung, keinen Chat und kein Konto.
+14|Wie unsere Anleitungen entstehen
+15|Die Zahlen in unseren Anleitungen, etwa Ladenchancen, Heldenfähigkeiten und Punkte, stammen aus den Regeln der Spiele selbst. Ändert sich ein Spiel, passen wir seine Anleitung an.
+16|Kontakt
+17|Hast du einen Fehler gefunden oder eine Idee für ein Spiel? Schreib an <1>hello@merryshelf.com</1>.
+18|Fußzeile
+19|Alle Spiele
+20|Datenschutz
+21|Das kleine Licht: ein Weihnachtsfilm, live im Browser gezeichnet
+22|Ein kostenloser animierter Weihnachtsfilm, 75 Sekunden lang. Eine Sternschnuppe erleuchtet ein verschneites Dorf, live im Browser gezeichnet, im Takt der Musik.
+24|Ein verschneites Dorf bei Nacht rund um einen hohen, leuchtenden Weihnachtsbaum mit einem strahlenden Stern an der Spitze
+27|Position im Film
+28|Stummschalten
+29|Vollbild
+30|Dieser Film wird mit JavaScript gezeichnet. Bitte schalte es in deinem Browser ein, um ihn zu sehen.
+31|Ein Weihnachtsfilm von 75 Sekunden, live in deinem Browser gezeichnet. Schalte den Ton ein.
+33|Bei Sekunde 36 gibt es einen hellen Lichtblitz.
+34|Jetzt tritt ein
+35|Flieg selbst durch dieses Dorf und sieh dir alles darin an.
+36|Die Geschichte
+37|In der längsten Nacht des Jahres fällt ein Stern in einen verschneiten Wald. Er schwebt in ein dunkles Dorf und zündet die Lampen an, eine nach der anderen.
+38|Wie er gemacht ist
+39|Der Film besteht aus Code. Auf dieser Seite gibt es kein Video: Dein Handy oder Computer zeichnet jeden Baum, jede Lampe und jede Schneeflocke selbst, im Takt der Musik.
+40|Die Musik
+41|Neue Bearbeitungen von „Carol of the Bells“ von Mykola Leontowytsch, „We Wish You a Merry Christmas“ und „Stille Nacht“ von Franz Xaver Gruber. <1>Vollständige Angaben</1>
+42|Wenn das Bild unscharf wirkt
+43|Auf langsameren Geräten zeichnet die Seite ein weicheres Bild, damit es mit der Musik Schritt hält. Es kann helfen, andere Tabs und Apps zu schließen.
+44|Etwas zum Spielen danach
+49|Inselschlange: kostenloses, entspanntes 3D-Snake-Spiel
+50|Das klassische Snake-Spiel auf einer sonnigen 3D-Insel, ganz entspannt: Die Schlange weicht Wänden von selbst aus.
+51|Arcade
+52|Webbrowser
+53|Wird mein Rekord gespeichert?
+54|Er bleibt, bis du die Seite schließt oder neu lädst.
+55|Ist das Spiel für Anfänger geeignet?
+56|Ja. Du kannst es langsam angehen und das Ausweichen der Schlange überlassen.
+57|Eine lange, gestreifte Schlange mit Partyhut jagt neben einem Strand Kirschen
+58|Jetzt spielen
+59|In einem Moment geladen, unter 1 MB. Läuft auf Handy und Computer.
+61|Auf dem Handy tippst du zum Abbiegen links oder rechts auf den Bildschirm oder wischst.
+62|Am Computer nimmst du die Pfeiltasten oder W, A, S und D.
+63|Friss Obst und Leckereien, um zu punkten und zu wachsen. Größere Leckereien bringen mehr Punkte.
+64|Mit steigender Punktzahl wird die Schlange schneller.
+65|Über das Spiel
+66|Bist du kurz davor, den Zaun oder deinen eigenen Schwanz zu treffen, weicht die Schlange für dich aus. Die Runde endet erst, wenn es keinen Ausweg mehr gibt. Die Frage ist also, wie lang du wirst, bevor die ganze Insel voller Schlange ist.
+67|Fragen
+68|Was es kostet
+69|Nichts. Inselschlange ist kostenlos, läuft im Browser und braucht kein Konto.
+70|Punkte für jede Leckerei
+71|Leckerei
+72|Punkte
+73|Apfel
+74|Orange
+75|Banane
+76|Kirschen
+77|Donut
+78|Ananas
+79|Cupcake
+80|Wassermelone
+81|Die Schlange wächst um genauso viele Felder.
+82|Wie schnell wird es?
+83|Die Insel ist 40 mal 40 Felder groß. Die Schlange beginnt mit etwa drei Feldern pro Sekunde und wird alle sechs Punkte ein wenig schneller. Ihr Höchsttempo, etwa sechs Felder pro Sekunde, erreicht sie bei 102 Punkten.
+84|Weitere Spiele
+85|Dorf des kleinen Lichts: kostenloses 3D-Weihnachtsspiel
+86|Ein kostenloses 3D-Weihnachtsspiel. Du bist das kleine Licht in einem dunklen, verschneiten Dorf. Flieg, wohin du willst, weck Lampen und Häuser und sieh dir alles aus der Nähe an.
+87|Erkundung, Simulation
+88|Kann ich verlieren?
+89|Nein. Es gibt keine Uhr, keine Punkte und nichts, wovor du weglaufen musst.
+90|Wird mein Dorf gespeichert?
+91|Ja, in dem Browser, in dem du spielst, auf diesem Gerät. In der Liste kannst du alle Lichter löschen und von vorn beginnen.
+92|Ist es das Dorf aus dem Film?
+93|Ja. Es ist das Dorf aus „Das kleine Licht“, unserem Weihnachtsfilm. Du kannst auch spielen, ohne ihn vorher gesehen zu haben.
+94|Eine verschneite Dorfstraße mit Laternen bei Nacht, die zu einem hohen, leuchtenden Weihnachtsbaum mit Stern an der Spitze führt
+95|In einem Moment geladen, etwa 1 MB. Läuft auf Handy und Computer. Mit Ton.
+96|Auf dem Handy schiebst du den Stick, um zu fliegen, und ziehst irgendwo sonst, um dich umzusehen. Am Computer nimmst du W, A, S und D und ziehst mit der Maus.
+97|Flieg nah an eine Lampe, ein Haus oder den Zug heran, um sie zu wecken.
+98|Tippe etwas an, um hinzufliegen: ein Haus, den Schneemann, jemanden aus dem Dorf, den Uhrturm, den Mond. Zieh, um es zu drehen, und zoome mit zwei Fingern oder dem Mausrad.
+99|Geh in ein Haus hinein und tippe Dinge im Zimmer an, um sie aus der Nähe zu sehen.
+100|Weck 24 Lichter und flieg dann zum großen Baum auf dem Dorfplatz.
+101|Das Dorf hat zehn Häuser, und jedes hat ein eigenes Zimmer, von der Bäckerei bis zur Sternwarte. In jedem Zimmer ist ein winziger Stern versteckt, und wenn du alle zehn findest, verändert sich dein Licht. Es gibt 32 Dinge zu wecken, einen Zug, der ums Dorf fährt, einen gefrorenen Teich und eine Welt außerhalb des Glases, denn das ganze Dorf steckt in einer Schneekugel. Der Knopf mit den vier Quadraten öffnet eine Liste von allem, damit du direkt zu dem kommst, was du sehen willst.
+102|Nichts. Dorf des kleinen Lichts ist kostenlos, läuft im Browser und braucht kein Konto.
+103|Den Film ansehen
+104|<1>Das kleine Licht</1> ist ein Weihnachtsfilm von 75 Sekunden, der im selben Dorf spielt. Auch er wird live in deinem Browser gezeichnet.
+105|Gipsfreunde: alle 12 Tiere und Ideen zum Bemalen
+106|Alle zwölf Tiere aus Gipsfreunde, welche Gipsform welches Tier versteckt und zu jedem eine Idee zum Bemalen.
+107|Alle 12 Tiere und Maltipps
+108|Alle 12 Gipsfreunde und wie du sie bemalst
+109|Aktualisiert am <1>25. Dezember 2026</1>
+110|In Gipsfreunde gibt es <1>zwölf Tiere</1> zu finden: T. rex, Welpe, Schweinchen, Häschen, Kätzchen, Teddybär, Fuchs, Pinguin, Eule, Elefant, Schildkröte und Babydrache. Neue Sets bringen dir zuerst die Tiere, die du noch nicht hast. Wenn du jedes Set ausgräbst, triffst du also alle zwölf in zwölf Sets.
+111|Alle zwölf Freunde, jeder mit einer Malidee
+112|Bemalte T.-rex-Figur
+114|Mit Streifen auf dem Rücken sieht er wild aus. Probier die Farben „Wald“.
+115|Bemalte Welpenfigur
+117|Mal ein Ohr oder einen Fleck am Auge dunkler als den Rest. Die Marke sieht in Metallic gut aus.
+118|Bemalte Schweinchenfigur
+120|Überall ein zartes Rosa, auf den Wangen ein helleres. Glänzend sieht es aus wie ein Sparschwein.
+121|Bemalte Häschenfigur
+123|Hellbraun mit weißen Pfoten, oder ganz in Pastell. Füll die Innenohren rosa.
+124|Bemalte Kätzchenfigur
+126|Streifen auf Rücken und Schwanz, Weiß auf der Brust. Gib dem Glöckchen einen Metallic-Look.
+127|Bemalte Teddybärfigur
+129|Warmes Braun mit hellerer Schnauze. Mit dem Schwamm getupft sieht das Fell flauschig aus.
+130|Bemalte Fuchsfigur
+132|Orange mit dunklen Socken und weißer Schwanzspitze. Das passende Orange findest du bei den Farben „Wildtiere“.
+133|Bemalte Pinguinfigur
+135|Dunkelblau statt Schwarz wirkt weicher. Mal Streifen auf den Schal.
+136|Bemalte Eulenfigur
+138|Sprenkel auf der Brust sehen aus wie Federn.
+139|Bemalte Elefantenfigur
+141|Graublau mit rosa Innenohren. Rosa Wangen runden ihn schön ab.
+142|Bemalte Schildkrötenfigur
+144|Füll die Panzerplatten in einer Farbe, die Zwischenräume heller, und mach den Panzer dann glänzend.
+145|Bemalte Babydrachenfigur
+147|Der Klassiker ist Grün mit hellem Bauch. Probier auf der Flughaut die Leuchtfarbe und schalte dann das Abendlicht ein.
+148|Kann man das Tier am Gips erraten?
+149|Zum Teil. Die Form des Blocks ist ein Hinweis.
+150|Gipsform
+151|Das könnte es sein
+152|Ei
+153|Pinguin, Eule, Babydrache
+154|Felsbrocken
+155|T. rex, Schildkröte
+156|Ziegel
+157|Welpe, Schweinchen, Häschen, Kätzchen, Teddybär, Fuchs, Elefant
+158|Die Malwerkzeuge
+159|Werkzeug
+160|Wofür es gut ist
+161|Taste
+163|Färbt ein ganzes Teil auf einmal, zum Beispiel ein Ohr oder eine Pfote
+165|Freies Malen in drei Größen
+167|Weiche, getupfte Farbe in drei Größen
+169|Stern, Herz, Blume, Punkt, Ring, Mond, Pfote und Funkeln
+171|Nimmt die Farbe wieder weg
+172|Farbe gibt es einfarbig, als Verlauf, mit Flecken, Streifen, Sprenkeln oder Karos. Dazu kommen fünf Oberflächen: matt, glänzend, metallic, Glitzer und im Dunkeln leuchtend. Es gibt zehn Farbsets mit je zwölf Farben: Klassisch, Wildtiere, Pastell, Wald, Ozean, Abendrot, Bonbon, Herbst, Juwel und Galaxie.
+173|Maltipps
+174|Beginn bei den großen Flächen mit „Ein Teil füllen“ und füg dann mit einem kleinen Pinsel Details hinzu.
+175|„Überrasch mich“ gibt dir mit einem Tipp ein komplettes Farbschema. Nimm es als Ausgangspunkt und ändere, was du magst.
+176|Schalte den Spiegel ein, um beide Seiten gleichzeitig zu bemalen.
+177|Jede Oberfläche fängt das Licht anders ein. Dreh deinen Freund also, bevor du dich entscheidest.
+178|Um die Leuchtfarbe richtig zu sehen, schalte mit dem Lampenknopf auf Abendlicht um.
+179|Tastenkürzel
+180|Aktion
+181|Pfeiltasten
+182|Den Freund drehen
+183|+ und -
+184|Zoomen
+185|1 bis 5
+186|Werkzeug wählen
+187|Komma und Punkt
+188|Zwischen Teilen wechseln
+189|Enter
+190|Das gewählte Teil bemalen
+191|Strg oder Cmd + Z
+193|Kann ich einen fertigen Freund neu bemalen?
+194|Ja. Öffne dein Regal, wähl den Freund und drück auf „Weitermalen“.
+195|Kann ich ein Bild von meinem Freund speichern?
+196|Ja. Drück auf „Foto“ und dann auf „Foto speichern“.
+197|Lust zu spielen?
+198|Ein gemütliches 3D-Bastelspiel für den Browser, ganz ohne Zeitdruck. Öffne ein Überraschungsset, brich den Gips weg, finde das kleine Tier darin und bemal es von Hand.
+199|Gipsfreunde spielen
+200|Über Gipsfreunde
+201|Gipsfreunde: kostenloses Ausgrab- und Malspiel im Browser
+202|Simulation, Basteln
+203|Kann ich das Spiel verlieren?
+204|Nein. Es gibt keine Uhr und keine Punkte. Es ist zum Entspannen da.
+205|Werden meine Freunde gespeichert?
+206|Ja, in dem Browser, in dem du spielst, auf diesem Gerät. Löschst du die Browserdaten, sind sie weg.
+207|Eine halb bemalte Babydrachenfigur auf einem Basteltisch
+208|Lädt etwa 2 MB. Läuft auf Handy und Computer.
+209|Tippe auf die Schachtel, um dein Set zu öffnen.
+210|Tippe auf den Gips und brich ihn weg, bis das Tier frei ist.
+211|Reib den Staub ab oder drück auf „Sauber pusten“.
+212|Mal mit Pinseln, Schwämmen, Stempeln und Mustern. Farbe kann glänzen, metallisch schimmern, glitzern oder im Dunkeln leuchten.
+213|Gib deinem Freund einen Namen und mach ein Foto. Danach wartet er in deinem Regal, und du kannst ihn jederzeit neu bemalen.
+214|Es gibt zwölf Tiere zu finden: T. rex, Welpe, Schweinchen, Häschen, Kätzchen, Teddybär, Fuchs, Pinguin, Eule, Elefant, Schildkröte und Babydrache. Jedes neue Set ist eine Überraschung und bringt zuerst Tiere, die du noch nicht hast. Du kannst bei Tageslicht oder im Lampenlicht arbeiten.
+215|Nichts. Gipsfreunde ist kostenlos, läuft im Browser und braucht kein Konto.
+216|Anleitungen zu Gipsfreunde
+217|Shardcrown-Kombos: alle Eidbünde und Kronensplitter
+218|Die fünf Eidbund-Kombos in Shardcrown: Warhex, wie du jede auslöst und was alle einundzwanzig Kronensplitter bewirken.
+219|Eidbünde und Kronensplitter
+220|Kombos und Relikte in Shardcrown
+221|In Shardcrown gibt es <1>fünf Eidbünde</1>, gemeinsame Angriffe bestimmter Helden, und <2>einundzwanzig Kronensplitter</2>, Relikte, die du während eines Laufs auswählst.
+222|Eine helle Linie zwischen zwei Helden auf dem Brett heißt, dass ihr Eidbund bereit ist. Eine rot gestrichelte Linie heißt, dass sie zu weit auseinanderstehen.
+223|Alle fünf Eidbünde
+225|<1>Helden:</1> Brannoc und Lysa. <2>So löst du ihn aus:</2> Brannoc zaubert, während Lysa im Umkreis von 2 Feldern steht.
+228|<1>Helden:</1> Kael und Maelis. <2>So löst du ihn aus:</2> Maelis zaubert, während Kaels Siegel besteht.
+231|<1>Helden:</1> Vexmora und Morrow, mit Morvane noch stärker. <2>So löst du ihn aus:</2> Morrow beginnt mit einer Hülle; Vexmora zaubert, wenn 2 oder mehr am Leben sind.
+234|<1>Helden:</1> Isolde und Oldbark. <2>So löst du ihn aus:</2> Isolde zaubert, während Oldbark im Umkreis von 2 Feldern steht.
+235|Um Oldbark wächst ein Baum aus Licht: Verbündete darin heilen und erleiden 6 Sekunden lang 30% weniger Schaden, Gegner werden festgehalten und brennen.
+237|<1>Helden:</1> Thrain und Cinderheart, mit Dagna noch stärker. <2>So löst du ihn aus:</2> Thrain zaubert, während Cinderheart im Umkreis von 3 Feldern steht.
+238|Drei Hammerschläge schmieden Cinderheart 8 Sekunden lang zum Glutriesen um: riesig, mit Schild, und jeder Faustschlag verspritzt Feuer. Dagna fügt einen Schutz hinzu.
+239|Welcher Eidbund ist am einfachsten?
+240|Die Himmelssturz-Salve. Brannoc und Lysa kosten zusammen 2 Gold, du kannst sie also schon in der ersten Runde haben. Die anderen sind teurer:
+242|Gold für die nötigen Helden
+243|Wann du einen Kronensplitter wählst
+244|Du wählst nach den Runden 1, 3, 5, 8, 10, 13, 15 und 18. Jedes Mal siehst du drei Splitter und behältst einen, der bis zum Ende des Laufs gilt. Einmal kannst du ein Angebot für 4 Gold gegen ein neues tauschen. Die stärkste Art, Kronen, erscheint nur nach Bossen und nach Runde 18.
+246|Splitter
+247|Was er bewirkt
+253|Deine Helden erhalten +14% maximale Gesundheit.
+268|Gegner sind die ersten 6 Sekunden unterkühlt: −35% Angriffstempo.
+272|Jeder 5. Angriff eines Helden schickt einen Kettenblitz durch 3 Gegner: 70/110/160/220 magischer Schaden.
+274|Dein erster gefallener Held in jedem Kampf steht mit 50% Gesundheit wieder auf.
+278|Nahkämpfer erleiden 28/45/65/90 magischen Schaden, wenn sie deine Helden treffen.
+280|Helden in deiner vorderen Reihe beginnen 8 Sekunden lang mit einem Schild von 35% der maximalen Gesundheit.
+285|Dein wertvollster Held kämpft mit +60% Gesundheit, +50% Angriffsschaden und +50 Zauberkraft.
+287|Jedes Mal, wenn ein Gegner fällt, erhalten deine Helden +10% Angriffsschaden und +12 Zauberkraft und heilen sich um 6% der maximalen Gesundheit.
+289|Alle 5 Sekunden treffen drei Sterne zufällige Gegner: 160/240/340/470 magischer Schaden im Umkreis von 1 Feld.
+291|Zu Kampfbeginn wird die stärkste Einheit des Gegners 3,5 Sekunden lang eingefroren, und deine Helden erleiden 8 Sekunden lang 25% weniger Schaden.
+292|Stehen bei einem Effekt vier Zahlen, gelten sie für Akt eins bis vier.
+293|Welcher Kronensplitter hilft Eidbünden?
+294|Widerhallender Eid. Damit laden sie sich 40% schneller auf und verursachen 25% mehr Schaden.
+295|Kann ich denselben Splitter zweimal bekommen?
+296|Nein. Ein Splitter, den du schon hast, wird dir nie wieder angeboten.
+297|Ein kostenloser Fantasy-Auto-Battler für eine Person, ohne Download. Rekrutiere aus 16 Helden in 4 Fraktionen, stell sie auf ein Brett aus Sechseckfeldern und kämpf dich durch 20 Runden.
+298|Shardcrown: Warhex spielen
+299|Anleitung für Einsteiger
+300|So gewinnst du deinen ersten Lauf in Shardcrown: Warhex. Was du zuerst kaufst, wie Gold und Zinsen funktionieren, Ladenchancen auf jeder Stufe und was jeder Boss tut.
+301|Alle 16 Helden
+302|Alle Helden in Shardcrown: Warhex mit Kosten, Klasse und Fähigkeit, dazu die Boni der Fraktionen und Klassen für dein Team.
+303|Über Shardcrown: Warhex
+304|Shardcrown-Anleitung: Gold, Stufen, Ladenchancen und Bosse
+305|Shardcrown für Einsteiger
+306|Kurz gesagt: <1>Kauf zuerst Brannoc und Lysa</1> und stell sie höchstens zwei Felder voneinander entfernt auf, spar auf 50 Gold für die Zinsen und gib Geld für Stufen aus, wenn der Laden nicht mehr anbietet, was du brauchst.
+307|Du beginnst einen Lauf mit 8 Gold, 100 Gesundheit und einem Zweierteam. Ein Lauf hat zwanzig Runden in vier Akten, und jeder Akt endet mit einem Boss.
+308|Eine gute erste Runde
+309|Brannoc und Lysa kosten je 1 Gold und haben zusammen einen Eidbund, einen gemeinsamen Angriff namens Himmelssturz-Salve. Er klappt, wenn Brannoc seine Fähigkeit einsetzt, während Lysa höchstens zwei Felder entfernt steht. Stell Brannoc nach vorn, denn er hält viel aus, und Lysa hinter ihn, denn sie schießt bis zu vier Felder weit.
+310|Zeigt der Laden sie nicht, ist ein Held für die Front mit einem Fernkämpfer dahinter trotzdem ein sicherer Anfang.
+311|Wie Gold funktioniert
+312|Quelle
+313|Gold pro Runde
+314|Grundeinkommen
+315|Zinsen
+316|+1 pro 10 gesparte Gold, bis zu +5
+317|Serie
+318|+1 bei zwei Siegen oder Niederlagen in Folge, +2 bei vier, +3 bei sechs
+319|Den Kampf gewinnen
+320|Neue Angebote im Laden kosten 2 Gold. Da die Zinsen ab 50 Gold nicht mehr steigen, bringt es nichts, mehr zu sparen.
+321|Stufen und Teamgröße
+322|Deine Stufe ist die Zahl der Helden, die du aufstellen kannst. Du erhältst jede Runde 2 Erfahrung, und für 4 Gold gibt es 4 weitere. Die höchste Stufe ist 9.
+323|Für Stufe
+324|Nötige Erfahrung
+325|Ladenchancen auf jeder Stufe
+326|Auf höheren Stufen gibt es teurere Helden. Das ist die Chance für jeden Ladenplatz.
+327|Stufe
+328|1 Gold
+329|2 Gold
+330|3 Gold
+331|4 Gold
+332|5 Gold
+333|Die vier Bosse
+334|Runde
+336|Worauf du achten solltest
+338|Stampft dort auf, wo deine Helden am dichtesten stehen: 150 Schaden und 0,9 Sekunden Betäubung. Unter der halben Gesundheit greift er schneller an und stampft öfter.
+345|Bosse markieren die Felder, auf die sie gleich schlagen. Dein Team zu verteilen hilft deshalb am meisten gegen Grokka, der dort zuschlägt, wo deine Helden am dichtesten stehen.
+346|Was passiert, wenn du eine Runde verlierst
+347|Du verlierst Gesundheit: 2, plus 2 für jeden Gegner, der noch steht (bis zu acht), plus 1 für je zwei erreichte Runden und 5 mehr gegen einen Boss. Ein schlechter Kampf beendet keinen gesunden Lauf. Zieht sich ein Kampf länger als 30 Sekunden hin, wird er für beide Seiten tödlicher.
+348|Kronenprüfungen
+349|Besiegst du den Hohlen König, werden nacheinander schwerere Versionen des Laufs freigeschaltet. Die Regeln addieren sich, jede Prüfung enthält also auch alle vorherigen.
+350|Prüfung
+351|Regel
+352|I. Harter Winter
+354|II. Schärfere Zähne
+356|III. Königliche Garde
+358|IV. Alte Wunden
+360|V. Der letzte Eid
+362|Wie lang ist ein Lauf?
+363|Zwanzig Runden in vier Akten zu je fünf. Dein Lauf wird im Browser gespeichert, du kannst also aufhören und später weitermachen.
+364|Soll ich Gold sparen oder ausgeben?
+365|Spar auf 50 Gold, solange du gewinnst, denn das bringt jede Runde 5 extra. Gib es aus, wenn du Gesundheit verlierst.
+366|Was soll ich zuerst kaufen?
+367|Brannoc und Lysa. Sie kosten je 1 Gold und können zusammen einen Eidbund einsetzen.
+368|Shardcrown-Helden: alle 16 mit Kosten, Klassen und Fähigkeiten
+369|Alle 16 Shardcrown-Helden
+370|In Shardcrown: Warhex gibt es <1>sechzehn Helden</1> in vier Fraktionen: Dawnmarch, Umbral, Elderglade und Runeholt. Jeder kostet zwischen 1 und 5 Gold und gehört zu einer oder zwei von sechs Klassen.
+371|Drei Kopien eines Helden verschmelzen zu einer Zwei-Sterne-Version, drei davon zu einer mit drei Sternen. Stehen bei einer Fähigkeit drei Zahlen, gelten sie für einen, zwei und drei Sterne.
+373|<1>Zwei Helden:</1> Verbündete neben einem Dawnmarch-Helden erhalten +20 Rüstung und Magieresistenz. <2>Vier Helden:</2> +45 Rüstung und Magieresistenz; Dawnmarch-Helden erhalten +15% Angriffstempo.
+374|Tamsin Hale, Pikenierin der Dawnmarch
+376|1 Gold, Vorhut. Tank an der Front.
+377|<1>Haltet die Linie:</1> Erhält 4 Sekunden lang einen Schild von 250/375/600 und verspottet Gegner im Umkreis von 2 Feldern 2,5 Sekunden lang.
+378|Kael Duskryn, wandernder Waldläufer
+380|2 Gold, Waldläufer. Scharfschütze.
+381|<1>Jägermal:</1> Ein durchschlagender Schuss auf den wertvollsten Gegner: 220/330/520 physischer Schaden. Markiert ihn 6 Sekunden lang, sodass er +20/25/30% Schaden erleidet.
+382|Ser Isolde Dawnbrand, strahlende Paladinin
+384|3 Gold, Vorhut und Mystiker. Heilerin an der Front.
+385|<1>Weihe:</1> Weiht 4 Sekunden lang einen Bereich mit Radius 2: Verbündete heilen 40/62/105 pro Sekunde, Gegner erleiden 44/66/115 magischen Schaden pro Sekunde.
+386|Maelis der Graue, Grauer Erzmagier
+388|4 Gold, Arkanist. Zauberer.
+389|<1>Arkanes Sperrfeuer:</1> 6 arkane Geschosse verteilen sich auf Gegner im Umkreis von 2 Feldern um das aktuelle Ziel, je 115/172/460 magischer Schaden.
+391|<1>Zwei Helden:</1> Umbral-Helden heilen sich um 15% ihres verursachten Schadens. <2>Vier Helden:</2> 30% Heilung; jeder getötete Gegner erweckt eine verbündete Hülle (max. 3).
+392|Morrow, Grabakolyth
+394|1 Gold, Mystiker. Beschwörer.
+395|<1>Hülle erwecken:</1> Erweckt neben dem nächsten Gegner eine Hülle mit 400/600/950 Gesundheit und heilt den am schwersten verletzten Verbündeten um 120/180/280.
+396|Grokka Bloodsworn, Ork-Berserker
+398|2 Gold, Berserker. Schläger.
+399|<1>Blutrausch:</1> Erhält 5 Sekunden lang +60/80/120% Angriffstempo, und seine Angriffe treffen alle Gegner neben dem Ziel mit 50% Schaden.
+400|Vexmora, Schattenhexe
+402|3 Gold, Arkanist. Zauberin.
+403|<1>Seelensog:</1> Kanalisiert 2 Sekunden lang auf ihr Ziel: 520/780/1300 magischer Schaden, von dem sie 50% als Heilung erhält. Stirbt das Ziel dabei, erhebt es sich als verbündete Hülle.
+404|Ser Morvane, der Schattenritter
+406|4 Gold, Berserker und Schatten. Schläger.
+407|<1>Sturm des Eidbrechers:</1> Stürmt durch den entferntesten Gegner im Umkreis von 4 Feldern: 350/525/1300 physischer Schaden an allen Gegnern auf der Linie; erhält einen Schild von 40% des verursachten Schadens.
+409|<1>Zwei Helden:</1> Elderglade-Helden, die sich 2 Sekunden lang nicht bewegt haben, regenerieren 2% der maximalen Gesundheit pro Sekunde. <2>Vier Helden:</2> 4% pro Sekunde und +20% Angriffstempo, solange sie verwurzelt stehen.
+410|Lysa Thornwhisper, Waldelfen-Bogenschützin
+412|1 Gold, Waldläufer. Scharfschützin.
+413|<1>Dornensalve:</1> Schießt je einen Pfeil auf die 3 nächsten Gegner: 140/210/330 physischer Schaden.
+414|Oldbark, Baumhirte und Wächter
+416|2 Gold, Vorhut. Tank an der Front.
+417|<1>Greifende Wurzeln:</1> Hält Gegner im Umkreis von 2 Feldern 1,5/2/2,5 Sekunden lang fest und heilt sich über 3 Sekunden um 250/375/600.
+418|Ilyra Moonshade, Lichtungspirscherin
+420|3 Gold, Waldläufer und Schatten. Assassinin.
+421|<1>Mondlichtsprung:</1> Springt neben den Gegner mit der geringsten Gesundheit im Umkreis von 4 Feldern und schlägt mit 275/300/375% Angriffsschaden zu; tötet sie ihn, springt sie sofort noch einmal.
+422|Mossfang, der uralte Wyrm
+424|5 Gold, Arkanist. Legendärer Zauberer.
+425|<1>Sporensturm:</1> Ein Kegel von 3 Feldern: 550/850/4000 magischer Schaden, hält Gegner 1,5 Sekunden lang fest und heilt Verbündete im Kegel um 200/300/1500. Passiv: einmal unter 30% Gesundheit 2 Sekunden lang unverwundbar und um 30% geheilt.
+427|<1>Zwei Helden:</1> Beim ersten Mal unter 50% Gesundheit: 4 Sekunden lang ein Runenschild von 25% der maximalen Gesundheit. <2>Vier Helden:</2> 45% Schild; endet er, zerspringt er mit 150 magischem Schaden an angrenzenden Gegnern.
+428|Brannoc Stoutaxe, Hügelzwerg mit Axt
+430|<1>Herdbebenhieb:</1> Schlägt auf den Boden: 150/225/360 physischer Schaden an angrenzenden Gegnern und +30 Rüstung für 4 Sekunden.
+431|Dagna Emberbraid, Runenschmiedin
+433|2 Gold, Mystiker. Unterstützung.
+434|<1>Schutzrune:</1> Gibt den 2 Verbündeten mit der geringsten Gesundheit 4 Sekunden lang einen Schild von 220/330/520; endet er, zerspringt er und verursacht 100/150/240 magischen Schaden an angrenzenden Gegnern.
+435|Cinderheart, Flammengolem
+437|4 Gold, Vorhut. Tank an der Front.
+438|<1>Magmakern:</1> Bricht aus: 250/400/1000 magischer Schaden im Umkreis von 2 Feldern und 4 Sekunden lang Brand mit 30/45/120 pro Sekunde; erleidet 4 Sekunden lang 25% weniger Schaden.
+439|Thrain Deepforge, der Ambosskönig
+441|5 Gold, Vorhut und Berserker. Legendärer Schläger.
+442|<1>Urteil der Tiefe:</1> Springt auf das Feld, das die meisten Gegner trifft: 420/650/4000 physischer Schaden im Umkreis von 1 Feld und 1,75/2/4 Sekunden Betäubung.
+443|Klassenboni
+444|Verschiedene Helden derselben Klasse zählen für ihren Bonus. Zwei Kopien desselben Helden zählen nur einmal.
+445|Klasse
+446|Nötige Helden
+447|Bonus
+449|Die Vorhut erhält +25 Rüstung und Magieresistenz; +55 Rüstung und Magieresistenz; +100 Rüstung und Magieresistenz
+451|Jeder Angriff gibt +6% Angriffstempo (bis zu 8 Mal); +12% pro Angriff
+453|Alle Verbündeten +15 Zauberkraft, Arkanisten +30; alle Verbündeten +30 Zauberkraft, Arkanisten +60
+455|Unter 50% Gesundheit: +40% Angriffstempo und 10% Heilung durch Schaden; +80% Angriffstempo und 20% Heilung
+457|Alle Verbündeten +15 Magieresistenz und +2 Mana pro Sekunde; +30 Magieresistenz und +4 Mana pro Sekunde
+459|Zu Kampfbeginn springen Schatten in die hintere Reihe des Gegners und erhalten 4 Sekunden lang +30% kritische Chance
+460|Welche Helden sind am billigsten?
+461|Tamsin Hale, Brannoc Stoutaxe, Lysa Thornwhisper und Morrow kosten je 1 Gold.
+462|Welche Helden sind am teuersten?
+463|Mossfang und Thrain Deepforge kosten 5 Gold. Vor Stufe 8 tauchen sie selten im Laden auf.
+464|Kann ich den Hohlen König rekrutieren?
+465|Nein. Er ist der Endboss und wird nie im Laden verkauft.
+466|Shardcrown: Warhex, kostenloser Hex-Auto-Battler im Browser
+467|Strategie, Auto-Battler
+468|Ist es ein Auto-Chess-Spiel?
+469|Es gehört zur selben Familie: Du wählst das Team und stellst es auf, gekämpft wird automatisch. Du spielst allein gegen das Spiel, nicht gegen andere Leute.
+470|Kann ich aufhören und später weitermachen?
+471|Ja. Dein Lauf wird in dem Browser gespeichert, in dem du spielst, auf diesem Gerät.
+472|Gibt es Tastenkürzel?
+473|Die Leertaste startet den Kampf, D würfelt den Laden neu, F kauft Erfahrung, E verkauft den Helden unter dem Zeiger und S ändert das Tempo.
+474|Die Helden von Shardcrown, versammelt um den Hohlen König
+475|Lädt etwa 20 MB, am besten im WLAN. Läuft auf Handy und Computer.
+476|Kauf Helden im Laden und zieh sie auf deine Hälfte des Bretts.
+477|Drück auf „Kampf!“. Die Schlacht läuft von selbst ab.
+478|Drei Kopien eines Helden verschmelzen zu einem stärkeren.
+479|Stell zwei oder mehr Helden derselben Fraktion oder Klasse auf, um Boni durch Merkmale freizuschalten.
+480|Nach manchen Runden und jedem Boss wählst du einen von drei Kronensplittern, Relikte, die den Rest deines Laufs verändern.
+481|Ein Lauf hat vier Akte mit je fünf Runden, und jeder Akt endet mit einem Boss: Grokka der Splitterfresser, der Moderwald, die entfesselte Schmiede und der Hohle König. Es gibt sechzehn Helden in vier Fraktionen. Manche Helden haben einander die Treue geschworen, und es gibt fünf dieser Eidbünde, jeder mit einem eigenen gemeinsamen Angriff.
+482|Nichts. Shardcrown: Warhex ist kostenlos, läuft im Browser und braucht kein Konto.
+483|Anleitungen zu Shardcrown: Warhex

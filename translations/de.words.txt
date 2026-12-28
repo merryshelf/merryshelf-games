@@ -1,0 +1,9 @@
+Kuh;Schwein;Schaf;Ente;Katze;Hund;Frosch;Maus;Löwe;Küken;Hase;Schnecke;Giraffe;Elefant;Tiger;Affe;Panda;Bär;Eisbär;Koala;Faultier;Capybara;Flamingo;Papagei;Eule;Wal;Krake;Schildkröte;Pinguin;Dinosaurier;Einhorn
+Wer hat einen langen Hals?;Die Giraffe;Wer hat große Ohren und eine lange Nase?;Der Elefant;Wer hat acht Arme?;Der Krake;Wer hat einen harten Panzer?;Die Schildkröte;Wer lebt im Meer?;Der Wal;Wer kann fliegen?;Der Papagei;Was fressen Hasen gern?;Eine Karotte
+Trommel;Xylofon;Klavier;Gitarre;Spieluhr;Bausteine;Formenbox;Ringe;Steckbären;Rechenrahmen;Wachsmalstifte;Globus;Teleskop;Teekanne;Kasse;Puppe;Puppenhaus;Haus;Burg;Scheune;Parkhaus;Berg;Ritter;Wikinger;Zauberer;Roboter;Ball;Fußball;Drachen;Eimer;Kreisel;Hüpfhase;Schaukelpferd;Geschenk;Überraschungskugel;Spielzeugautomat;Schneekugel;Stern;Dose;Karotte;Tomate;Erdbeere;Käse;Burger;Eis;Eisbecher;Donut;Cupcake;Geburtstagstorte
+laut;leise;schnell;langsam;groß;klein;auf;unter;bitte;danke;hallo;hüpfen;drehen;fliegen;graben;Was ist da drin?;süß;kalt;rund;lecker
+Feuerwehrauto;Zug;Roboterauto;Wo ist die Giraffe?;Wo ist der grüne Lastwagen?;Wer hat einen langen Hals?;Drei Enten!;Du bist ganz nah!
+Auto;Rennwagen;Polizeiauto;Taxi;Lastwagen;Jeep;Traktor;Bagger;Motorrad;Motorroller;Dreirad;Bollerwagen;Boot;Segelboot;U-Boot;Hubschrauber;Flugzeug;Rakete
+rot;orange;gelb;grün;blau;lila;rosa;blaugrün;braun;schwarz;weiß;grau;Kreis;Quadrat;Dreieck;mittel;Kopf;Augen;Ohr;Nase;Arm;Bein;Fuß;Bauch;Flügel;Schwanz
+Heißluftballon;Roboterflugzeug;Roboter-Feuerwehrauto;Roboterbagger
+Was macht tut, tut?;Ein Auto;Was macht tschu, tschu?;Ein Zug;Was macht brumm, brumm?;Ein Motorrad;Was hat zwei Räder?;Ein Motorroller;Was hat drei Räder?;Ein Dreirad;Was hat vier Räder?;Was gräbt große Löcher?;Ein Bagger;Was fliegt zum Mond?;Eine Rakete

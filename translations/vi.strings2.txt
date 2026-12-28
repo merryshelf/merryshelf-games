@@ -1,0 +1,513 @@
+664|“{0}”
+665|Shardcrown: Warhex
+666|Đoàn Viễn Chinh Dawnmarch
+667|Dawnmarch
+668|Khế Ước Umbral
+669|Umbral
+670|Elderglade
+671|Pháo Đài Runeholt
+672|Runeholt
+673|Tiên Phong
+674|Du Hiệp
+675|Bí Thuật Sư
+676|Cuồng Chiến
+677|Thần Bí
+678|Bóng Ma
+679|Tamsin Hale
+680|Vệ Binh Giáo Dawnmarch
+681|Đỡ đòn tuyến đầu
+682|Giữ Vững Hàng Ngũ
+683|Nhận lá chắn {shield} trong 4 giây và khiêu khích kẻ địch trong phạm vi 2 ô trong 2,5 giây.
+684|Brannoc Stoutaxe
+685|Chiến Binh Rìu Người Lùn
+686|Nhát Chém Địa Chấn
+687|Nện xuống đất, gây {damage} sát thương vật lý lên kẻ địch kề bên và nhận +30 Giáp trong 4 giây.
+688|Lysa Thornwhisper
+689|Cung Thủ Tiên Rừng
+690|Xạ thủ
+691|Loạt Tên Gai
+692|Bắn một mũi tên vào mỗi kẻ địch trong 3 kẻ gần nhất, gây {damage} sát thương vật lý.
+693|Morrow
+694|Tu Sĩ Nghĩa Địa
+695|Triệu hồi
+696|Gọi Husk Dậy
+697|Gọi một Husk có {huskHp} máu cạnh kẻ địch gần nhất và hồi {heal} máu cho đồng minh bị thương nặng nhất.
+698|Kael Duskryn
+699|Du Hiệp Lang Thang
+700|Dấu Ấn Thợ Săn
+701|Phát bắn xuyên giáp vào kẻ địch giá trị nhất, gây {damage} sát thương vật lý; đánh dấu nó trong 6 giây khiến nó chịu thêm +{amp%} sát thương.
+702|Grokka Bloodsworn
+703|Cuồng Chiến Binh Orc
+704|Đấu sĩ
+705|Cuồng Huyết
+706|Trong 5 giây nhận +{as%} tốc độ đánh, đòn đánh chém lan mọi kẻ địch kề bên mục tiêu với 50% sát thương.
+707|Oldbark
+708|Thụ Nhân Hộ Vệ
+709|Rễ Quấn
+710|Trói chân kẻ địch trong phạm vi 2 ô trong {root} giây và tự hồi {heal} máu trong 3 giây.
+711|Dagna Emberbraid
+712|Thợ Rèn Cổ Ngữ
+713|Hỗ trợ
+714|Cổ Ngữ Hộ Thân
+715|Tạo lá chắn {shield} trong 4 giây cho 2 đồng minh thấp máu nhất; khi hết, mỗi lá chắn phát nổ gây {burst} sát thương phép lên kẻ địch kề bên.
+716|Ser Isolde Dawnbrand
+717|Hiệp Sĩ Thánh Quang
+718|Hồi máu tuyến đầu
+719|Đất Thánh
+720|Thánh hóa vùng bán kính 2 ô trong 4 giây: đồng minh hồi {heal} máu/giây, kẻ địch chịu {damage} sát thương phép/giây.
+721|Vexmora
+722|Thuật Sĩ Bóng Tối
+723|Pháp sư
+724|Hút Hồn
+725|Niệm chú 2 giây lên mục tiêu, gây {damage} sát thương phép và hồi máu bằng 50% số đó. Mục tiêu chết vì bị hút hồn sẽ đứng dậy thành Husk đồng minh.
+726|Ilyra Moonshade
+727|Kẻ Rình Rập Rừng Thưa
+728|Sát thủ
+729|Cú Vồ Ánh Trăng
+730|Dịch chuyển đến cạnh kẻ địch thấp máu nhất trong phạm vi 4 ô và tung đòn bằng {mult%} sát thương đòn đánh; nếu hạ gục, được vồ tiếp ngay.
+731|Maelis the Grey
+732|Đại Pháp Sư Áo Xám
+733|Loạt Đạn Bí Thuật
+734|6 quả đạn bí thuật chia đều cho kẻ địch trong phạm vi 2 ô quanh mục tiêu hiện tại, mỗi quả gây {damage} sát thương phép.
+735|Ser Morvane
+736|Hiệp Sĩ Bóng Tối
+737|Cú Xung Phong Bội Thề
+738|Lao xuyên qua kẻ địch xa nhất trong phạm vi 4 ô, gây {damage} sát thương vật lý lên mọi kẻ địch trên đường; nhận lá chắn bằng 40% sát thương gây ra.
+739|Cinderheart
+740|Golem Lửa
+741|Lõi Dung Nham
+742|Phun trào gây {damage} sát thương phép trong phạm vi 2 ô, thiêu đốt {burn}/giây trong 4 giây và chịu ít hơn 25% sát thương trong 4 giây.
+743|Mossfang
+744|Cổ Long
+745|Pháp sư huyền thoại
+746|Cuồng Phong Bào Tử
+747|Luồng hình nón 3 ô gây {damage} sát thương phép, trói chân 1,5 giây và hồi {heal} máu cho đồng minh trong vùng. Nội tại: một lần khi dưới 30% máu, bất tử 2 giây và hồi 30% máu.
+748|Thrain Deepforge
+749|Vua Đe
+750|Đấu sĩ huyền thoại
+751|Phán Quyết Vực Sâu
+752|Nhảy đến ô trúng nhiều kẻ địch nhất và nện xuống, gây {damage} sát thương vật lý trong bán kính 1 ô, làm choáng {stun} giây.
+753|Husk
+754|Xác Sống Trỗi Dậy
+755|Vật triệu hồi
+756|Vua Hư Vô
+757|Người Cuối Cùng Mang Shardcrown
+758|Trùm cuối
+759|Chém Lìa Sự Sống
+760|Chém mọi kẻ địch trong phạm vi 2 ô, gây {damage} sát thương vật lý và đóng băng chúng trong 1 giây.
+761|Vua
+762|Chiến Thuật Tường Khiên
+763|Đồng minh kề bên tướng Dawnmarch nhận +20 Giáp và Kháng Phép
+764|+45 Giáp và Kháng Phép; tướng Dawnmarch nhận +15% tốc độ đánh
+765|Giá Máu
+766|Tướng Umbral hồi máu bằng 15% sát thương gây ra
+767|Hồi máu 30%; mỗi kẻ địch chết sẽ đứng dậy thành Husk đồng minh (tối đa 3)
+768|Bám Rễ
+769|Tướng Elderglade đứng yên 2 giây sẽ hồi 2% máu tối đa mỗi giây
+770|4% mỗi giây, thêm +20% tốc độ đánh khi đứng yên bám rễ
+771|Thành Lũy Cổ Ngữ
+772|Lần đầu xuống dưới 50% máu: lá chắn cổ ngữ bằng 25% máu tối đa trong 4 giây
+773|Lá chắn 45%; khi hết sẽ phát nổ gây 150 sát thương phép lên kẻ địch kề bên
+774|Tiên Phong nhận +25 Giáp và Kháng Phép
+775|+55 Giáp và Kháng Phép
+776|+100 Giáp và Kháng Phép
+777|Mỗi đòn đánh cho +6% tốc độ đánh (cộng dồn 8 lần)
+778|+12% mỗi đòn đánh
+779|Mọi đồng minh +15 Sức Mạnh Phép, Bí Thuật Sư +30
+780|Mọi đồng minh +30 Sức Mạnh Phép, Bí Thuật Sư +60
+781|Dưới 50% máu: +40% tốc độ đánh và hồi máu bằng 10% sát thương
+782|+80% tốc độ đánh và hồi máu 20%
+783|Mọi đồng minh +15 Kháng Phép và +2 năng lượng mỗi giây
+784|+30 Kháng Phép và +4 năng lượng mỗi giây
+785|Đầu trận, Bóng Ma nhảy ra hàng sau của địch và nhận +30% tỷ lệ chí mạng trong 4 giây
+786|Mưa Tên Từ Trời
+787|khởi xướng
+788|đầu đạn
+789|Brannoc ném Lysa qua đám địch đông nhất; ba đợt tên trút xuống như mưa.
+790|Brannoc tung chiêu khi Lysa trong phạm vi 2 ô
+791|Ấn Sao Rơi
+792|lên nòng
+793|khai hỏa
+794|Dấu ấn của Kael hóa thành Ấn; Maelis gọi sáu ngôi sao giáng xuống đó, lan sang kẻ bên cạnh, rồi Ấn nổ sập vào trong.
+795|Maelis tung chiêu khi Ấn của Kael còn hiệu lực
+796|Khúc Cầu Hồn Hư Vô
+797|nhiên liệu
+798|khuếch đại
+799|Các Husk của bạn bị xé tan, linh hồn chúng bùng nổ khắp bàn đấu. Nếu Ser Morvane còn sống, làn sóng mạnh hơn 35%.
+800|Morrow mở màn bằng một Husk; Vexmora tung chiêu khi có từ 2 Husk còn sống
+801|Thánh Địa Rễ Mặt Trời
+802|mỏ neo
+803|Một cây ánh sáng mọc quanh Oldbark: đồng minh bên trong hồi máu và chịu ít hơn 30% sát thương trong 6 giây, kẻ địch bị trói chân và thiêu đốt.
+804|Isolde tung chiêu khi Oldbark trong phạm vi 2 ô
+805|Đe Vực Sâu
+806|vật chứa
+807|Ba nhát búa rèn lại Cinderheart thành Titan Nung Chảy trong 8 giây: khổng lồ, có lá chắn, cú đấm nào cũng bắn lửa. Dagna thêm một lớp hộ thân.
+808|Thrain tung chiêu khi Cinderheart trong phạm vi 3 ô
+809|Đền Bình Minh
+810|Mảnh đầu tiên rơi xuống đồng cỏ Dawnmarch. Bọn cướp đã đến đó trước bạn.
+811|Trái Tim Elderglade
+812|Dưới những bộ rễ khổng lồ, có thứ gì đó đang uống cạn Mảnh thứ hai.
+813|Pháo Đài Tàn Lửa
+814|Người lùn đã niêm phong lò rèn này khi Mảnh thứ ba vẫn còn cháy bên trong.
+815|Ngai Vàng Hư Vô
+816|Mảnh cuối cùng nằm trên vương miện của vị vua đã chết từ ba trăm mùa đông trước.
+817|Grokka Kẻ Nuốt Mảnh
+818|Thủ Lĩnh Bọn Cướp
+819|Hắn nuốt trọn một Mảnh. Nó vẫn còn đói.
+820|Giậm đất ở nơi tướng của bạn đứng sát nhau nhất: 150 sát thương và choáng 0,9 giây. Dưới nửa máu, hắn đánh và giậm nhanh hơn.
+821|Rừng Mục
+822|Kẻ Già Nhất Trong Lũ Úa Tàn
+823|Khu rừng nhớ mọi lưỡi rìu. Nó cũng vậy.
+824|Rễ trồi lên dưới hai tướng, gây 170 sát thương, giữ chặt, hạ độc họ và để lại một Husk cạnh mỗi người. Dưới nửa máu, nó nhắm ba tướng, nhận lá chắn và hồi máu một lúc.
+825|Lò Rèn Thoát Xích
+826|Cỗ Máy Không Chủ
+827|Chẳng ai nhóm nó lên. Chẳng ai dập được nó.
+828|Thả xỉ nóng xuống bốn tướng: 330 sát thương mỗi người, 140 cho tướng đứng cạnh. Dưới nửa máu, nó thả năm lần và thiêu đốt mọi người trong phạm vi 2 ô.
+829|Quỳ xuống, hoặc nằm lại dưới tuyết.
+830|Đóng băng hai hàng đông nhất, gây 300 sát thương, rồi gọi các Husk băng giá. Ở mức 60% và 28% máu, vương miện của hắn thức dậy: một làn sóng băng đánh vào cả đội bạn và hắn nhanh hơn.
+831|Hành Trình
+832|Con đường đến Ngai Vàng Hư Vô, như lời các bài ca kể lại.
+833|Mùa Đông Khắc Nghiệt
+834|Kẻ địch có thêm 10% máu.
+835|Nanh Sắc Hơn
+836|Kẻ địch có thêm 8% sát thương đòn đánh.
+837|Cận Vệ Hoàng Gia
+838|Trùm vào trận với lá chắn bằng 20% máu của chúng.
+839|Vết Thương Cũ
+840|Bạn bắt đầu hành trình với 80 máu.
+841|Lời Thề Cuối Cùng
+842|Mỗi lần chọn Mảnh Vương Miện chỉ có hai mảnh thay vì ba, và kẻ địch có thêm 8% máu nữa.
+843|Mảnh Vụn
+844|Mảnh Lớn
+845|Vương Miện
+846|Đá Mài Than Hồng
+847|Tướng của bạn gây thêm +12% sát thương đòn đánh.
+848|Mảnh Đá Hộ Vệ
+849|Tướng của bạn nhận +18 Giáp và Kháng Phép.
+850|Nhựa Lõi Cây
+851|Tướng của bạn nhận +14% máu tối đa.
+852|Mạch Thủy Ngân
+853|Tướng của bạn nhận +14% tốc độ đánh.
+854|Tâm Trí Bừng Cháy
+855|Tướng của bạn vào mỗi trận với +25 năng lượng.
+856|Thấu Kính Cổ Ngữ
+857|Tướng của bạn nhận +25 Sức Mạnh Phép.
+858|Đồng Xu Thương Nhân
+859|+2 vàng vào đầu mỗi vòng.
+860|Chuyện Của Cựu Binh
+861|Nhận ngay 6 XP và +1 XP mỗi vòng.
+862|Lời Thề Đỏ Thẫm
+863|Tướng của bạn hồi máu bằng 12% sát thương gây ra.
+864|Trái Tim Băng Giá
+865|Kẻ địch bị lạnh cóng trong 6 giây đầu: −35% tốc độ đánh.
+866|Lời Thề Vang Vọng
+867|Thệ Ước hồi nhanh hơn 40% và gây thêm +25% sát thương.
+868|Kẻ Gọi Bão
+869|Cứ mỗi đòn đánh thứ 5 của một tướng, tia sét lan qua 3 kẻ địch, gây {dmg} sát thương phép.
+870|Tàn Lửa Phượng Hoàng
+871|Trong mỗi trận, tướng đầu tiên của bạn gục ngã sẽ sống lại với 50% máu.
+872|Kho Báu Của Rồng
+873|Nhận ngay 14 vàng. Lãi tối đa +2.
+874|Giáp Gai
+875|Kẻ đánh gần chịu {thorns} sát thương phép mỗi lần đánh trúng tướng của bạn.
+876|Cờ Hiệu Tường Khiên
+877|Tướng ở hàng trước vào trận với lá chắn bằng 35% máu tối đa trong 8 giây.
+878|Vương Miện Số Đông
+879|+1 chỗ trong đội hình.
+880|Vương Miện Nhà Vô Địch
+881|Tướng giá trị nhất của bạn chiến đấu với +60% máu, +50% sát thương đòn đánh và +50 Sức Mạnh Phép.
+882|Vương Miện Đói Khát
+883|Mỗi khi một kẻ địch gục, tướng của bạn nhận +10% sát thương đòn đánh và +12 Sức Mạnh Phép, và hồi 6% máu tối đa.
+884|Vương Miện Sao Băng
+885|Cứ 5 giây, ba ngôi sao giáng xuống kẻ địch ngẫu nhiên, gây {dmg} sát thương phép trong bán kính 1 ô.
+886|Vương Miện Mùa Đông
+887|Đầu trận, đơn vị mạnh nhất của địch bị đóng băng 3,5 giây và tướng của bạn chịu ít hơn 25% sát thương trong 8 giây.
+888|Vương Miện Tan Vỡ
+889|Khi Shardcrown vỡ tan trên Warhex, các mảnh vụn rơi xuống mọi vùng đất từng thề trung thành với nó. Giờ đây bốn thế lực kéo quân về cánh đồng nơi nó vỡ, bên nào cũng tin chắc rằng ai giữ nhiều mảnh nhất sẽ lên ngôi. Họ sai gần như mọi chuyện khác, nhưng đồng ý với nhau một điều: Warhex sẽ quyết định.
+890|Một đoàn hiệp sĩ, trinh sát và học giả đã tiến về phía đông tìm Vương Miện và không bao giờ quay lại. Kỷ luật, thề trung thành với mặt trời, và sắp hết kiên nhẫn.
+891|Một khế ước của thuật sĩ, cuồng chiến binh và những kẻ còn tệ hơn, ràng buộc bởi một luật duy nhất: cái gì cũng có giá, và người khác phải trả.
+892|Chính khu rừng sống, gửi tiên rừng và thụ nhân của mình đến Warhex. Nó chậm nổi giận, và còn chậm tha thứ hơn.
+893|Các pháo đài của người lùn dưới lòng núi, nơi chiếc khiên nào cũng khắc cổ ngữ và mối hận nào cũng được ghi vào sổ.
+894|Núi không dời. Ta cũng không.
+895|Brannoc giữ Cổng Chín Tầng suốt ba ngày khi Mùa Đông Hư Vô ập đến, và các ca sĩ trong sảnh vẫn còn cãi nhau xem bao nhiêu quỷ khổng lồ đã ngã xuống ở đó. Chiếc rìu của ông được rèn quanh một mảnh vụn của Vương Miện xưa; khi ông bổ xuống, cả ô đất rung chuyển.
+896|Mỗi mũi tên là một hạt giống. Có hạt sẽ nảy mầm.
+897|Lysa lớn lên trên tán rừng Elderglade, nơi cây cối dạy lòng kiên nhẫn và gai nhọn dạy mọi thứ còn lại. Tên của cô được trồng chứ không phải được vót. Cô chưa bao giờ tha thứ cho lần đầu Brannoc ném mình đi, và từ đó cũng chưa từng từ chối ông lần nào.
+898|Ta không bắn trượt. Ta chỉ chưa chọn thôi.
+899|Một trinh sát Dawnmarch đã một mình bước ra khỏi vùng hoang mạc phía đông, ba mùa sau khi đội của anh bị coi là mất tích. Kael đánh dấu con mồi bằng một mũi tên ánh dương không bao giờ phai, và Maelis đọc những dấu ấn ấy như bản đồ chỉ nơi các vì sao nên rơi xuống.
+900|Nỗi đau là tiếng trống. Grokka nhảy múa.
+901|Grokka lấy máu thề với Khế Ước Umbral chỉ vì một lý do: họ hứa cho hắn những trận đánh lớn nhất. Khi cơn cuồng nộ ập đến, vết thương chẳng còn nghĩa lý gì và cây đại rìu thôi lựa chọn mục tiêu. Những người sống sót hiếm khi tả cùng một gã orc hai lần.
+902|...Hừm. Chậm thôi, các con. Bén rễ đã.
+903|Oldbark là một cây non khi Shardcrown còn nguyên vẹn và đã là người khổng lồ xám khi nó vỡ. Ông hiếm khi nói và còn ít cử động hơn, nhưng khi ông quyết định ra tay, mặt đất cũng quyết định cùng ông: rễ trồi lên khỏi bàn đấu giữ chặt kẻ thù trong khi vỏ cây mới khép kín vết thương.
+904|Đập khi nó còn đỏ. Với thép hay với người cũng vậy.
+905|Thợ rèn cổ ngữ giỏi nhất các Pháo Đài mang lò rèn trên lưng và tính nóng ngoài mặt. Cổ ngữ hộ thân của cô đông lại quanh đồng minh như sắt nguội dần và bùng cháy khi cuối cùng cũng vỡ, nên kẻ nào phá được một cái thường phải hối hận.
+906|Sức mạnh của ngươi ư? Đừng lo. Ta sẽ giữ gìn cẩn thận.
+907|Bị trục xuất khỏi Tháp Xám vì đặt những câu hỏi sai trái, Vexmora tự mình trả lời tất cả, trong bóng tối. Cô hút cạn nạn nhân qua một sợi dây tím và giữ lại những gì lấy được. Những kẻ cô kết liễu không phải lúc nào cũng nằm yên: vài kẻ đứng dậy thành Husk và chiến đấu cho cô.
+908|Các vì sao kiên nhẫn. Ta thì không.
+909|Maelis làm đại pháp sư của Dawnmarch lâu hơn tuổi đời của bất kỳ chỉ huy nào ở đó. Ông nghiên cứu bầu trời như một vị tướng nghiên cứu bản đồ, và khi có dấu ấn của Kael để ngắm, ông có thể kéo cả một chòm sao giáng xuống đầu một kẻ thù duy nhất.
+910|Những gì còn lại khi phép thuật Umbral dùng xong một chiến binh đã ngã xuống. Husk không biết đau, không mang hận và không dừng lại.
+911|Giữ. Hàng ngũ. GIỮ VỮNG.
+912|Tamsin từng chèo đò cho đến khi bọn cướp đốt đò của cô. Dawnmarch cho cô một ngọn giáo, một tấm khiên lớn và một bài học, và cô chỉ cần có thế. Trên chiến trường cô chưa từng lùi một bước, còn tân binh thì chiến đấu hăng hơn chỉ vì nếu họ chạy, cô sẽ biết.
+913|Nghỉ ngơi là đặc ân. Không phải của ngươi.
+914|Không ai nhớ Morrow là ai trước khi đeo mặt nạ. Sau mỗi trận đánh, vị tu sĩ đi khắp chiến trường với chiếc đèn lồng xanh, hỏi từng người đã ngã xuống cùng một câu hỏi khẽ khàng. Hầu hết đều nói có. Trong đèn vẫn còn chỗ cho những người còn lại.
+915|Hãy đứng trong ánh sáng của ta, sẽ không gì chạm được đến ngươi.
+916|Isolde đã mang một cây non Rễ Mặt Trời đang hấp hối ra khỏi vùng Úa Tàn trong chính chiếc mũ trụ của mình, và từ đó khu rừng luôn đáp lại lời cầu nguyện của cô. Đất cô ban phước sẽ mãi được phước lành: cỏ mọc xuyên qua phiến đá nơi cô từng đứng, kể cả vào mùa đông.
+917|Ngươi sẽ không nghe thấy ta. Ngươi sẽ không nhìn thấy ta.
+918|Elderglade gửi tên đến cho kẻ thù, và gửi Ilyra đến cho kẻ ra lệnh. Cô đi giữa những vệt trăng như thể đó là các phòng trong cùng một ngôi nhà, luôn hướng về kẻ yếu nhất, và cô không dừng lại ở một người.
+919|Ta từng là hiệp sĩ. Giờ ta là bóng tối mà hiệp sĩ khiếp sợ.
+920|Ser Morvane thề bảo vệ Shardcrown bằng cả mạng sống, và đã làm đúng như thế. Thứ đứng dậy sau đó giữ lại bộ giáp, tính khí của một kỵ sĩ và không một lời thề nào. Hắn biết Vua Hư Vô từ khi vị vua còn có một gương mặt, và hắn là kẻ duy nhất trên Warhex không tò mò có gì bên dưới vương miện.
+921|*tiếng cửa lò mở ra*
+922|Các Pháo Đài chế tạo Cinderheart để chở quặng qua những đường hầm quá nóng với người lùn. Nó chở quặng suốt hai trăm năm, rồi một mảnh vụn của Vương Miện rơi vào buồng đốt và nó bắt đầu có chính kiến. Dagna trò chuyện với nó. Cô khăng khăng rằng nó biết lắng nghe.
+923|Ta đã ngủ cả một kỷ nguyên. Đánh thức ta nhẹ thôi.
+924|Ngọn đồi phía bắc của Elderglade thật ra là lưng của Mossfang. Cổ Long nằm xuống trước khi cái cây đầu tiên nảy mầm và chẳng thấy lý do gì để dậy, cho đến khi Vương Miện vỡ ầm ĩ đến mức vô lễ. Hơi thở của nó là phấn hoa, bào tử và thời tiết từ rất xa xưa.
+925|Quỳ trước cái đe, hoặc bị nắn hình trên nó.
+926|Thrain Deepforge đội vương miện của các Pháo Đài vì chính ông làm ra nó, và vung chiếc đe hoàng gia vì chưa cây búa nào sống sót qua tay ông. Ông định tự mình rèn lại Shardcrown, lần này cho ra hồn. Ông đã tìm thấy vài lỗi trong bản gốc.
+927|Hắn là người cuối cùng đội Shardcrown nguyên vẹn, và hắn đang đội nó khi nó vỡ. Tim hắn ngừng đập, vương quốc của hắn đóng băng và triều đình của hắn nằm dưới lớp băng của hồ ngai vàng, nhưng những mảnh vụn cắm vào mũ trụ không cho hắn chết hẳn. Mảnh nào bạn mang cũng từng là của hắn. Hắn cảm nhận được từng mảnh đang trở về.
+928|Ba bản sao của một tướng hợp thành một tướng hai sao mạnh hơn.
+929|Brannoc chỉ ném Lysa khi cô đứng trong phạm vi 2 ô quanh ông.
+930|Dấu ấn của Kael hóa thành Ấn khi Maelis có mặt trên bàn đấu. Hãy giữ cho cả hai sống sót.
+931|Tiết kiệm vàng sinh lãi: +1 cho mỗi 10 vàng, tối đa +5 mỗi vòng.
+932|Tướng Elderglade hồi máu khi đứng yên. Hãy đặt họ ở tuyến đầu.
+933|Khi có bốn tướng Runeholt trên bàn đấu, lá chắn cổ ngữ của họ bùng cháy khi kết thúc.
+934|Mọi kẻ địch chết vì Hút Hồn sẽ đứng dậy thành Husk phe bạn.
+935|Tướng tuyến đầu nên đứng ở hàng gần địch nhất; cung thủ và pháp sư đứng phía sau.
+936|Nhấn phím cách để đánh, D để làm mới và F để mua kinh nghiệm.
+937|Trong trận đấu trùm, các ô phát sáng cho biết đòn tiếp theo sẽ giáng xuống đâu.
+938|Cứ năm vòng lại có một trùm chốt lại. Đầu lâu phía trên bàn đấu cho biết còn bao xa.
+939|Mảnh Vương Miện có tác dụng suốt hành trình. Hãy chọn mảnh hợp với đội quân bạn đang có.
+940|Thrain có thể rèn Cinderheart thành Titan Nung Chảy. Giữ họ trong phạm vi 3 ô, và thêm Dagna để có lớp hộ thân.
+941|Isolde và Oldbark cùng nhau trồng nên cây ánh sáng. Hãy chiến đấu trong vòng tròn của nó.
+942|Vexmora và Morrow biến Husk thành làn sóng linh hồn. Có thêm Morvane, nó mạnh hơn 35%.
+943|Vua Hư Vô không rời ngai vàng: thua hắn, bạn có thể thử lại chừng nào còn máu.
+944|Trong tầm
+945|{0} cách {1} ô (tối đa {2})
+946|Lysa
+947|Không giới hạn tầm
+948|Kích hoạt khi có 2 Husk trên bàn đấu
+949|Morvane khuếch đại làn sóng
+950|Dagna hộ thân cho Titan
+951|Kỵ Binh Dawnmarch
+952|Đội Tuần Tra Cờ Mặt Trời
+953|Tiền Quân Viễn Chinh
+954|Bọn Cướp Umbral
+955|Chiến Đoàn Khế Ước
+956|Dàn Hợp Xướng Hư Vô
+957|Người Gác Elderglade
+958|Lính Canh Rừng Gai
+959|Thợ Săn Rừng Thiêng
+960|Đội Khiên Runeholt
+961|Đại Đội Lò Sâu
+962|Vệ Binh Đe
+963|Husk Trỗi Dậy
+964|Bầy Husk
+965|Đang đọc danh sách tài nguyên
+966|Đang dựng Warhex
+967|Đang tô màu các tướng
+968|{0}. Nhấn Đánh!
+969|{0} lãi
+970|{0} chuỗi
+971|+{0} vàng (gồm {1})
+972|+{0} vàng
+973|Đặt tướng vào nửa Warhex của bạn
+974|Bàn đấu đã đầy: lên cấp để có nhiều hơn {0} tướng
+975|Đã bán {0} được {1} vàng
+976|Bán được {0}◉
+977|Bật lưới hiệu chỉnh: so tâm các ô với tấm Blender của bạn
+978|Tắt lưới hiệu chỉnh
+979|Không khởi động được: {0}. Hãy mở thư mục qua HTTP (npm start) và dùng trình duyệt có WebGL.
+980|{0} về dưới cờ của bạn
+981|{0} thăng lên {1}
+982|Cấp {0}: {0} tướng trên bàn đấu
+983|Máu của bạn. Thua một vòng là bạn mất máu.
+984|Vàng. Lãi: +1 cho mỗi 10 vàng để dành (tối đa 5).
+985|Chuỗi thắng hoặc thua
+986|Tốc độ trận đấu (S)
+987|Tốc độ trận đấu: {0}×
+988|Cách chơi (H)
+989|Cách chơi
+990|Cài đặt và menu (Esc)
+991|Cài đặt và menu
+992|Tộc hệ
+993|Thệ Ước
+994|Đặt tướng vào nửa Warhex của bạn để đánh thức tộc hệ của họ.
+995|{0} đang đợi ở hàng chờ
+996|Cần {0}
+997|Đã kết nối · trong phạm vi {0} ô
+998|Đã kết nối · mọi khoảng cách
+999|Mảnh Vương Miện
+1000|Thệ Ước
+1001|Kích hoạt:
+1002|hồi {0} giây
+1003|Cấp
+1004|Mua 4 XP (F)
+1005|Mua XP
+1006|Làm mới cửa hàng (D)
+1007|Làm mới
+1008|Bắt đầu trận (Phím cách)
+1009|Đánh!
+1010|Bán được <b></b> vàng
+1011|Không đủ vàng
+1012|Hàng chờ của bạn đã đầy
+1013|Đã đạt cấp tối đa
+1014|Hãy chiêu mộ một tướng từ cửa hàng trước
+1015|Số bản sao đang có
+1016|Trùm
+1017|Chạm vào một tướng, rồi chạm vào một ô để di chuyển, hoặc kéo tướng
+1018|Kéo để đặt · E hoặc thả vào cửa hàng để bán
+1019|Hồi {0}
+1020|Thử Thách Vương Miện {0}
+1021|Vòng {0}
+1022|Chiến lợi phẩm
+1023|Thắng {0}
+1024|Thua {0}
+1025|{0} / {1} XP
+1026|Cấp tối đa
+1027|/ {0} trên bàn
+1028|Gục ngã
+1029|Hãy đánh xong trận này trước
+1030|Chiêu mộ tướng từ cửa hàng, kéo họ vào nửa Warhex của bạn (bốn hàng gần bạn nhất), rồi nhấn <b>Đánh!</b>. Trận đấu diễn ra tự động. Vượt qua <b>bốn hồi, mỗi hồi năm vòng</b>; hồi nào cũng kết thúc bằng một trùm, và phải đánh bại Vua Hư Vô mới thắng.
+1031|<b>Ba bản sao</b> của một tướng hợp thành phiên bản ★★ mạnh hơn; ba ★★ hợp thành ★★★.
+1032|<b>Tộc hệ</b>: ra sân từ 2 tướng cùng phe hoặc cùng hệ sẽ mở khóa phần thưởng (bảng bên trái).
+1033|<b>Mảnh Vương Miện</b>: sau một số vòng và sau mỗi trùm, bạn chọn một trong ba cổ vật. Mỗi món thay đổi phần còn lại của hành trình.
+1034|<b>Trùm</b> đánh dấu các ô chúng sắp tấn công. Máu càng thấp, chúng càng nguy hiểm.
+1035|<b>Thệ Ước</b>: một số tướng phối hợp thành combo. Sợi dây sáng nghĩa là thệ ước đã sẵn sàng; dây đỏ đứt nét nghĩa là họ đứng quá xa nhau.
+1036|<b>Kinh tế</b>: +5 vàng mỗi vòng, +1 cho mỗi 10 vàng để dành (tối đa +5), +1 khi thắng, nhiều hơn khi có chuỗi.
+1037|<b>Trên màn hình cảm ứng:</b> chạm vào một tướng để chọn, rồi chạm vào một ô hoặc chỗ trên hàng chờ để di chuyển (hoặc kéo). Chạm vào thẻ trong cửa hàng để mua; nhấn giữ để xem chi tiết. Chạm vào tướng, tộc hệ, mảnh hoặc Thệ Ước để xem thông tin.
+1038|Phím cách
+1039|Đánh
+1040|Bán tướng đang trỏ
+1041|Tốc độ
+1042|Mua
+1043|Lưới ô
+1044|Trợ giúp
+1045|Xem màn trình diễn Thệ Ước
+1046|Ba đội quân dựng sẵn, lần lượt từng đội. Hành trình đã lưu của bạn vẫn được giữ.
+1047|Đã Hạ Trùm
+1048|Chiến thắng
+1049|Bất phân thắng bại
+1050|Thất bại
+1051|vô địch
+1052|Hắn vẫn ngồi trên ngai. Hãy lấy lại sức và thử lại.
+1053|Một Mảnh Vương Miện nằm giữa đống đổ nát
+1054|Bạn mất <b>{0}</b> máu
+1055|Chạm để tiếp tục
+1056|Nhấp để tiếp tục
+1057|Vua Hư Vô đã ngã xuống
+1058|Gục ngã ở Hồi {0} · {1}, vòng {2}
+1059|Vương Miện Đã Lành
+1060|Cờ Của Bạn Đã Đổ
+1061|vòng đã thắng
+1062|máu còn lại
+1063|Thệ Ước đã dùng
+1064|mảnh đã lấy
+1065|Đã mở khóa Thử Thách Vương Miện {0}: {1}
+1066|Chọn nó ở màn hình tiêu đề.
+1067|Hành trình xa nhất của bạn từ trước đến nay
+1068|Lên đường lần nữa
+1069|Màn hình tiêu đề
+1070|{0} ô
+1071|Cận chiến
+1072|Tiếp tục
+1073|Hành Trình Mới
+1074|Bốn hồi. Bốn trùm. Một Vương Miện.
+1075|Thử thách dễ hơn
+1076|Thử thách khó hơn
+1077|Trình diễn
+1078|Bách khoa
+1079|Cài đặt
+1080|Cách Chơi
+1081|Mẹo
+1082|Game auto-battler nguyên bản · Tướng và chiến trường dựng bằng Blender · v2.0
+1083|Thử thách {0}
+1084|Vòng {0} · {1} máu · {2} vàng
+1085|Các thử thách trước cũng được áp dụng.
+1086|<b>{0}</b> hành trình
+1087|<b>{0}</b> hành trình
+1088|<b>{0}</b> vương miện
+1089|<b>{0}</b> vương miện
+1090|vòng xa nhất <b>{0}</b>
+1091|Không tải được hành trình đã lưu đó
+1092|Bỏ hành trình đã lưu?
+1093|Nhấp lần nữa để bắt đầu lại
+1094|Tất cả
+1095|Mảnh Vương Miện
+1096|Kỹ năng
+1097|{0} năng lượng
+1098|Không có kỹ năng: Husk chỉ cào bất cứ thứ gì gần nhất.
+1099|vàng
+1100|Mạnh hơn sau mỗi hồi
+1101|Mảnh được đưa ra sau các vòng {0} và {1}. Mỗi mảnh có tác dụng suốt hành trình.
+1102|Âm thanh
+1103|Tổng
+1104|Trận đấu
+1105|Giao diện
+1106|Môi trường
+1107|Bật hoặc tắt toàn bộ âm thanh
+1108|Đồ họa
+1109|Chất lượng
+1110|Thấp: nét hơn trên điện thoại, ít hạt hiệu ứng hơn
+1111|Lối chơi và sự thoải mái
+1112|Rung máy quay
+1113|Số sát thương
+1114|Giảm nhấp nháy
+1115|Màn hình nhấp nháy dịu hơn cho người nhạy cảm với ánh sáng
+1116|Lưu và về màn hình tiêu đề
+1117|Tìm mảnh khác
+1118|Vương miện chịu thua rồi
+1119|Có gì đó lấp lánh trong bụi
+1120|Lấy một Mảnh Vương Miện
+1121|Sức mạnh của nó kéo dài suốt hành trình.
+1122|Thệ Ước của địch
+1123|Ném tuyết thôi! Hãy bắt đầu một trận và xem.
+1124|Hết trận ném tuyết
+1125|Tamsin
+1126|Brannoc
+1127|Kael
+1128|Grokka
+1129|Dagna
+1130|Isolde
+1131|Ilyra
+1132|Maelis
+1133|Morvane
+1134|Thrain
+1135|Mảnh Vụn
+1136|Mảnh Lớn
+1137|Vương Miện
+1138|Mưa Tên Từ Trời và Ấn Sao Rơi
+1139|Khúc Cầu Hồn Hư Vô và Titan Nung Chảy
+1140|Thánh Địa Rễ Mặt Trời đối đầu Vua Hư Vô
+1141|Mảnh vỡ thiêu đốt khắp người hắn
+1142|Vỏ cây khép kín vết thương
+1143|Lõi lò đã mở
+1144|Vương miện thức dậy
+1145|Mùa đông cuối cùng
+1146|Máu
+1147|Tấn công
+1148|Tốc độ đánh
+1149|Tầm đánh
+1150|Giáp
+1151|Kháng phép
+1152|Năng lượng
+1153|Tự động
+1154|Cao
+1155|Thấp
+1156|Lá chắn
+1157|Sát thương
+1158|Máu Husk
+1159|Hồi máu
+1160|Khuếch đại
+1161|Tốc đánh
+1162|Trói chân
+1163|Nổ
+1164|Hệ số
+1165|Thiêu đốt
+1166|Choáng
+1167|đứng yên
+1168|đi
+1169|tấn công
+1170|kỹ năng
+1171|chết
+1172|ngắm trời
+1173|ném lên trời
+1174|gọi sao
+1175|Tháng Mười Hai, vương miện ở màn hình tiêu đề bị lạnh. Hãy chọc nó vài cái.
+1176|Ngay cả Vua Hư Vô cũng có một đôi găng len. Chưa ai dám nhắc đến.

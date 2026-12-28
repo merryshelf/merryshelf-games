@@ -1,0 +1,374 @@
+0|Sobre o Merryshelf: jogos de navegador grátis e guias
+1|O Merryshelf é uma pequena coleção de jogos grátis para o navegador, cada um com seu guia. Sem conta e sem nada para instalar.
+2|Sobre
+3|Sobre o Merryshelf
+4|Principal
+5|Jogos
+6|Guias
+7|Idioma: Português (Brasil)
+8|O Merryshelf é uma pequena coleção de jogos grátis para jogar no navegador. Não há nada para instalar e nenhuma conta para criar.
+9|Hoje há seis jogos na estante: <1>Ônibus Baleia</1>, um jogo de voar para crianças; <2>A vila da pequena luz</2>, uma vila de Natal nevada para explorar; <3>Amigos de gesso</3>, um jogo de artesanato bem aconchegante; <4>Shardcrown: Warhex</4>, um auto-battler de fantasia; <5>Tiny Wonder Toy Shop</5>, uma loja de brinquedos para os pequenos aprenderem inglês; e <6>Cobrinha da ilha</6>, uma versão tranquila do clássico.
+10|O que você encontra aqui
+11|<1>Nada no caminho.</1> Aperte Jogar e o jogo abre, sem cadastro.
+12|<1>Seu progresso fica com você.</1> Os jogos salvos ficam no seu próprio navegador, não nos nossos servidores.
+13|<1>Cuidado com as crianças.</1> Ônibus Baleia e Tiny Wonder Toy Shop não têm anúncios, chat nem conta.
+14|Como escrevemos nossos guias
+15|Os números dos nossos guias, como as chances da loja, as habilidades dos heróis e os pontos, vêm das regras dos próprios jogos. Quando um jogo muda, atualizamos o guia dele.
+16|Contato
+17|Encontrou um problema ou tem uma ideia para um jogo? Escreva para <1>hello@merryshelf.com</1>.
+18|Rodapé
+19|Todos os jogos
+20|Privacidade
+21|A pequena luz: um filme de Natal desenhado ao vivo no navegador
+22|Um filme de Natal animado e grátis, de 75 segundos. Uma estrela cadente ilumina uma vila nevada, desenhada ao vivo no navegador no ritmo da música.
+24|Uma vila nevada à noite em volta de uma grande árvore de Natal acesa, com uma estrela brilhante no topo
+27|Posição no filme
+28|Silenciar
+29|Tela cheia
+30|Este filme é desenhado com JavaScript. Ative-o no seu navegador para assistir.
+31|Um filme de Natal de 75 segundos, desenhado ao vivo no seu navegador. Ligue o som.
+33|Há um clarão forte, aos 36 segundos.
+34|Agora é a sua vez de entrar
+35|Voe você mesmo por esta vila e olhe tudo o que há nela.
+36|A história
+37|Na noite mais longa do ano, uma estrela cai em uma floresta nevada. Ela flutua até uma vila escura e acende os lampiões, um por um.
+38|Como foi feito
+39|O filme é feito de código. Não há vídeo nesta página: é o seu celular ou computador que desenha cada árvore, lampião e floco de neve, no ritmo da música.
+40|A música
+41|Novos arranjos de “Carol of the Bells”, de Mykola Leontovych, “We Wish You a Merry Christmas” e “Noite feliz”, de Franz Xaver Gruber. <1>Créditos completos</1>
+42|Se a imagem parecer embaçada
+43|Em um aparelho mais lento, a página desenha uma imagem mais suave para acompanhar a música. Fechar outras abas e aplicativos pode ajudar.
+44|Algo para jogar depois
+49|Cobrinha da ilha: jogo da cobrinha 3D grátis e tranquilo
+50|O clássico jogo da cobrinha em uma ilha 3D ensolarada, em versão tranquila: a cobra desvia sozinha das paredes.
+51|Arcade
+52|Navegador
+53|Meu recorde fica salvo?
+54|Ele dura até você fechar ou recarregar a página.
+55|É bom para iniciantes?
+56|Sim. Dá para jogar devagar e deixar a cobra desviar sozinha.
+57|Uma cobra comprida e listrada com chapéu de festa persegue cerejas ao lado de uma praia
+58|Jogar agora
+59|Carrega em um instante, menos de 1 MB. Funciona no celular e no computador.
+61|No celular, toque no lado esquerdo ou direito da tela para virar, ou deslize o dedo.
+62|No computador, use as setas ou as teclas W, A, S e D.
+63|Coma frutas e guloseimas para marcar pontos e crescer. As guloseimas maiores valem mais pontos.
+64|A cobra acelera conforme seus pontos sobem.
+65|Sobre o jogo
+66|Se você estiver prestes a bater na cerca ou na própria cauda, a cobra desvia por você. A rodada só acaba quando não há mais para onde virar, então o desafio é ver até onde você cresce antes que a ilha fique cheia de cobra.
+67|Perguntas
+68|Quanto custa
+69|Nada. Cobrinha da ilha é grátis, roda no navegador e não precisa de conta.
+70|Pontos de cada guloseima
+71|Guloseima
+72|Pontos
+73|Maçã
+74|Laranja
+75|Banana
+76|Cerejas
+77|Rosquinha
+78|Abacaxi
+79|Cupcake
+80|Melancia
+81|A cobra cresce o mesmo número de casas.
+82|Até que velocidade ela chega?
+83|A ilha tem 40 por 40 casas. A cobra começa a cerca de três casas por segundo e acelera um pouquinho a cada seis pontos. Ela atinge a velocidade máxima, cerca de seis casas por segundo, com 102 pontos.
+84|Mais jogos
+85|A vila da pequena luz: jogo de Natal 3D grátis para explorar
+86|Um jogo de Natal 3D grátis. Você é a pequena luz em uma vila escura e nevada. Voe para onde quiser, acorde lampiões e casas e veja tudo de perto.
+87|Exploração, simulação
+88|Dá para perder?
+89|Não. Não há cronômetro, nem pontos, nem nada de que fugir.
+90|Minha vila fica salva?
+91|Sim, no navegador em que você joga, naquele aparelho. Pela lista, você pode apagar todas as luzes e começar de novo.
+92|É a vila do filme?
+93|Sim. É a vila de A pequena luz, nosso filme de Natal. Você pode jogar sem ter visto o filme antes.
+94|Uma rua da vila à noite, com neve e lampiões acesos, que leva a uma grande árvore de Natal iluminada com uma estrela no topo
+95|Carrega em um instante, cerca de 1 MB. Funciona no celular e no computador. Tem som.
+96|No celular, empurre o direcional para voar e arraste em qualquer outro lugar para olhar em volta. No computador, use W, A, S e D e arraste com o mouse.
+97|Chegue perto de um lampião, de uma casa ou do trem para acordá-los.
+98|Toque em qualquer coisa para ir até ela: uma casa, o boneco de neve, alguém da vila, a torre do relógio, a lua. Arraste para girar e use dois dedos ou a roda do mouse para o zoom.
+99|Entre em uma casa e toque nas coisas do cômodo para vê-las de perto.
+100|Acorde 24 luzes e depois voe até a grande árvore na praça.
+101|A vila tem dez casas, e cada uma tem seu próprio cômodo, da padaria ao estúdio de quem olha as estrelas. Há uma estrelinha escondida em cada cômodo, e encontrar as dez muda a sua luz. São 32 coisas para acordar, um trem que dá a volta na vila, um lago congelado e um mundo do lado de fora do vidro, porque a vila inteira fica dentro de um globo de neve. O botão com quatro quadrados abre uma lista de tudo, para você ir direto ao que quer ver.
+102|Nada. A vila da pequena luz é grátis, roda no navegador e não precisa de conta.
+103|Assistir ao filme
+104|<1>A pequena luz</1> é um filme de Natal de 75 segundos que se passa na mesma vila. Ele também é desenhado ao vivo no seu navegador.
+105|Amigos de gesso: os 12 animais e ideias de pintura
+106|Conheça os doze animais de Amigos de gesso, qual formato de gesso esconde qual animal e uma ideia de pintura para cada um.
+107|Os 12 animais e dicas de pintura
+108|Os 12 amigos de gesso e como pintá-los
+109|Atualizado em <1>25 de dezembro de 2026</1>
+110|Em Amigos de gesso há <1>doze animais</1> para encontrar: T. rex, cachorrinho, porquinho, coelhinho, gatinho, ursinho de pelúcia, raposa, pinguim, coruja, elefante, tartaruga e dragãozinho. Os kits novos trazem primeiro os animais que você ainda não encontrou, então, se você abrir todos, vai conhecer os doze em doze kits.
+111|Os doze amigos, com uma ideia de pintura para cada um
+112|Miniatura pintada de T. rex
+114|Listras nas costas dão um ar feroz. Experimente as cores Floresta.
+115|Miniatura pintada de cachorrinho
+117|Pinte uma orelha ou uma mancha no olho mais escura que o resto. A plaquinha fica bonita em metálico.
+118|Miniatura pintada de porquinho
+120|Um rosa suave no corpo todo e um rosa mais claro nas bochechas. Com acabamento brilhante, parece um cofrinho.
+121|Miniatura pintada de coelhinho
+123|Marrom-claro com patas brancas, ou tudo em tons pastel. Preencha a parte interna das orelhas de rosa.
+124|Miniatura pintada de gatinho
+126|Listras nas costas e na cauda, branco no peito. Dê um acabamento metálico ao sininho.
+127|Miniatura pintada de ursinho de pelúcia
+129|Marrom quente com o focinho mais claro. Com batidinhas de esponja, o pelo parece fofinho.
+130|Miniatura pintada de raposa
+132|Laranja com meias escuras e a ponta da cauda branca. As cores Vida selvagem têm o laranja certo.
+133|Miniatura pintada de pinguim
+135|Azul-escuro no lugar do preto fica mais suave. Faça listras no cachecol.
+136|Miniatura pintada de coruja
+138|Pintinhas no peito parecem penas.
+139|Miniatura pintada de elefante
+141|Azul-acinzentado com a parte interna das orelhas rosa. Bochechas rosadas dão o toque final.
+142|Miniatura pintada de tartaruga
+144|Preencha as placas do casco com uma cor e os vãos com outra mais clara, depois deixe o casco brilhante.
+145|Miniatura pintada de dragãozinho
+147|Verde com a barriga clara é o clássico. Experimente a tinta que brilha no escuro na membrana das asas e depois acenda a luz da noite.
+148|Dá para adivinhar o animal pelo gesso?
+149|Em parte. O formato do bloco é uma pista.
+150|Formato do gesso
+151|Pode ser
+152|Ovo
+153|Pinguim, coruja, dragãozinho
+154|Pedra
+155|T. rex, tartaruga
+156|Tijolo
+157|Cachorrinho, porquinho, coelhinho, gatinho, ursinho de pelúcia, raposa, elefante
+158|As ferramentas de pintura
+159|Ferramenta
+160|Para que serve
+161|Tecla
+163|Pinta uma parte inteira de uma vez, como uma orelha ou uma pata
+165|Pintura livre em três tamanhos
+167|Cor suave, em batidinhas, em três tamanhos
+169|Estrela, coração, flor, ponto, anel, lua, pata e brilho
+171|Tira a tinta
+172|A tinta pode ser lisa, em degradê, com manchas, listras, pintinhas ou xadrez. São cinco acabamentos: fosco, brilhante, metálico, glitter e que brilha no escuro. São dez paletas com doze cores cada: Clássica, Vida selvagem, Pastel, Floresta, Oceano, Pôr do sol, Doces, Outono, Joia e Galáxia.
+173|Dicas de pintura
+174|Comece com “Preencher uma parte” nas áreas grandes e depois acrescente detalhes com um pincel pequeno.
+175|“Me surpreenda” dá um esquema de cores completo com um toque. Use como ponto de partida e mude o que quiser.
+176|Ative o espelho para pintar os dois lados ao mesmo tempo.
+177|Cada acabamento reflete a luz de um jeito, então gire seu amigo antes de decidir.
+178|Para ver bem a tinta que brilha no escuro, mude para a luz da noite com o botão do abajur.
+179|Atalhos de teclado
+180|Ação
+181|Setas
+182|Girar o amigo
+183|+ e -
+184|Zoom
+185|1 a 5
+186|Escolher uma ferramenta
+187|Vírgula e ponto
+188|Passar de uma parte a outra
+189|Enter
+190|Pintar a parte escolhida
+191|Ctrl ou Cmd + Z
+193|Posso repintar um amigo pronto?
+194|Sim. Abra sua estante, escolha o amigo e aperte “Pintar mais”.
+195|Posso salvar uma imagem do meu amigo?
+196|Sim. Aperte “Foto” e depois “Salvar foto”.
+197|Vamos jogar?
+198|Um jogo de artesanato 3D aconchegante para o navegador, sem cronômetro. Abra um kit surpresa, quebre o gesso, encontre o bichinho lá dentro e pinte à mão.
+199|Jogar Amigos de gesso
+200|Sobre Amigos de gesso
+201|Amigos de gesso: jogo grátis de escavar e pintar
+202|Simulação, artesanato
+203|Dá para perder o jogo?
+204|Não. Não há cronômetro nem pontos. Ele foi feito para relaxar.
+205|Meus amigos ficam salvos?
+206|Sim, no navegador em que você joga, naquele aparelho. Se você limpar os dados do navegador, eles somem.
+207|Miniatura de dragãozinho pintada pela metade em uma mesa de artesanato
+208|Carrega cerca de 2 MB. Funciona no celular e no computador.
+209|Toque na caixa para abrir seu kit.
+210|Toque no gesso e vá lascando até o animal ficar livre.
+211|Esfregue para tirar o pó, ou aperte “Soprar o pó”.
+212|Pinte com pincéis, esponjas, carimbos e estampas. A tinta pode ser brilhante, metálica, com glitter ou brilhar no escuro.
+213|Dê um nome ao seu amigo e tire uma foto. Depois ele espera na sua estante, e você pode repintá-lo quando quiser.
+214|Há doze animais para encontrar: T. rex, cachorrinho, porquinho, coelhinho, gatinho, ursinho de pelúcia, raposa, pinguim, coruja, elefante, tartaruga e dragãozinho. Cada kit novo é uma surpresa e traz primeiro os animais que você ainda não encontrou. Você pode trabalhar à luz do dia ou do abajur.
+215|Nada. Amigos de gesso é grátis, roda no navegador e não precisa de conta.
+216|Guias de Amigos de gesso
+217|Combos de Shardcrown: Juramentos e Fragmentos da Coroa
+218|Os cinco combos de Juramento em Shardcrown: Warhex, como ativar cada um e o que fazem os vinte e um Fragmentos da Coroa.
+219|Juramentos e Fragmentos da Coroa
+220|Combos e relíquias de Shardcrown
+221|Shardcrown tem <1>cinco Juramentos</1>, ataques combinados de certos heróis, e <2>vinte e um Fragmentos da Coroa</2>, relíquias que você escolhe durante uma campanha.
+222|Uma linha brilhante entre dois heróis no tabuleiro indica que o Juramento deles está pronto. Uma linha vermelha tracejada indica que estão longe demais.
+223|Os cinco Juramentos
+225|<1>Heróis:</1> Brannoc e Lysa. <2>Como ativar:</2> Brannoc usa a habilidade com Lysa a até 2 casas.
+228|<1>Heróis:</1> Kael e Maelis. <2>Como ativar:</2> Maelis usa a habilidade enquanto o Sigilo de Kael está ativo.
+231|<1>Heróis:</1> Vexmora e Morrow, mais fortes com Morvane. <2>Como ativar:</2> Morrow começa com uma Carcaça; Vexmora usa a habilidade com 2 ou mais vivas.
+234|<1>Heróis:</1> Isolde e Oldbark. <2>Como ativar:</2> Isolde usa a habilidade com Oldbark a até 2 casas.
+235|Uma árvore de luz cresce em volta de Oldbark: os aliados dentro dela se curam e sofrem 30% menos dano por 6 segundos, os inimigos ficam presos e queimam.
+237|<1>Heróis:</1> Thrain e Cinderheart, mais fortes com Dagna. <2>Como ativar:</2> Thrain usa a habilidade com Cinderheart a até 3 casas.
+238|Três marteladas reforjam Cinderheart em um Titã Derretido por 8 segundos: enorme, com escudo, e cada soco espirra fogo. Dagna acrescenta uma proteção.
+239|Qual Juramento é o mais fácil?
+240|Barragem dos céus. Brannoc e Lysa custam 2 de ouro juntos, então dá para tê-lo já na primeira rodada. Os outros saem mais caros:
+242|Ouro para os heróis necessários
+243|Quando você escolhe um Fragmento da Coroa
+244|Você escolhe depois das rodadas 1, 3, 5, 8, 10, 13, 15 e 18. A cada vez, vê três fragmentos e fica com um, que vale até o fim da campanha. Você pode trocar uma oferta por outra nova uma vez, por 4 de ouro. O tipo mais forte, as Coroas, só aparece depois dos chefes e da rodada 18.
+246|Fragmento
+247|O que faz
+253|Seus heróis ganham +14% de vida máxima.
+268|Os inimigos ficam resfriados nos primeiros 6 segundos: −35% de velocidade de ataque.
+272|Cada 5º ataque de um herói solta um raio em cadeia por 3 inimigos: 70/110/160/220 de dano mágico.
+274|O primeiro herói seu a cair em cada batalha se levanta com 50% da vida.
+278|Atacantes corpo a corpo sofrem 28/45/65/90 de dano mágico cada vez que acertam seus heróis.
+280|Os heróis da sua fileira da frente começam com um escudo de 35% da vida máxima por 8 segundos.
+285|Seu herói mais valioso luta com +60% de vida, +50% de dano de ataque e +50 de Poder mágico.
+287|Cada vez que um inimigo cai, seus heróis ganham +10% de dano de ataque e +12 de Poder mágico, e curam 6% da vida máxima.
+289|A cada 5 segundos, três estrelas atingem inimigos aleatórios: 160/240/340/470 de dano mágico em um raio de 1 casa.
+291|No início da batalha, a unidade inimiga mais forte fica congelada por 3,5 segundos e seus heróis sofrem 25% menos dano por 8 segundos.
+292|Quando um efeito mostra quatro números, eles valem para os atos de um a quatro.
+293|Qual Fragmento da Coroa ajuda os Juramentos?
+294|Juramento ecoante. Ele faz os Juramentos recarregarem 40% mais rápido e causarem 25% mais dano.
+295|Posso ganhar o mesmo fragmento duas vezes?
+296|Não. Nunca é oferecido um fragmento que você já tem.
+297|Um auto-battler de fantasia grátis para um jogador, sem download. Recrute entre 16 heróis de 4 facções, posicione-os em um tabuleiro hexagonal e lute por 20 rodadas.
+298|Jogar Shardcrown: Warhex
+299|Guia para iniciantes
+300|Como vencer sua primeira campanha em Shardcrown: Warhex. O que comprar primeiro, como funcionam o ouro e os juros, as chances da loja e o que cada chefe faz.
+301|Os 16 heróis
+302|Todos os heróis de Shardcrown: Warhex com custo, classe e habilidade, mais os bônus de facção e classe para montar uma equipe.
+303|Sobre Shardcrown: Warhex
+304|Guia de Shardcrown: ouro, níveis, loja e chefes
+305|Shardcrown: guia para iniciantes
+306|Em resumo: <1>compre primeiro Brannoc e Lysa</1> e coloque os dois a no máximo duas casas um do outro, guarde até 50 de ouro por causa dos juros e gaste em níveis quando a loja parar de oferecer o que você precisa.
+307|Você começa uma campanha com 8 de ouro, 100 de vida e uma equipe de dois. Uma campanha tem vinte rodadas em quatro atos, e cada ato termina com um chefe.
+308|Uma boa primeira rodada
+309|Brannoc e Lysa custam 1 de ouro cada, e juntos têm um Juramento, um ataque combinado chamado Barragem dos céus. Ele funciona quando Brannoc usa a habilidade com Lysa a até duas casas. Coloque Brannoc na frente, porque ele aguenta pancada, e Lysa atrás dele, porque ela atira a até quatro casas de distância.
+310|Se a loja não mostrar os dois, um herói de linha de frente com outro de longo alcance atrás continua sendo um começo seguro.
+311|Como funciona o ouro
+312|Fonte
+313|Ouro por rodada
+314|Renda básica
+315|Juros
+316|+1 a cada 10 de ouro guardados, até +5
+317|Sequência
+318|+1 com duas vitórias ou derrotas seguidas, +2 com quatro, +3 com seis
+319|Vencer a luta
+320|Novas ofertas na loja custam 2 de ouro. Como os juros param de crescer em 50 de ouro, guardar mais que isso não rende nada a mais.
+321|Níveis e tamanho da equipe
+322|Seu nível é o número de heróis que você pode usar. Você ganha 2 de experiência a cada rodada, e 4 de ouro compram mais 4. O nível mais alto é 9.
+323|Para chegar ao nível
+324|Experiência necessária
+325|Chances da loja em cada nível
+326|Níveis mais altos mostram heróis mais caros. Esta é a chance de cada espaço da loja.
+327|Nível
+328|1 de ouro
+329|2 de ouro
+330|3 de ouro
+331|4 de ouro
+332|5 de ouro
+333|Os quatro chefes
+334|Rodada
+336|No que prestar atenção
+338|Pisoteia onde seus heróis estão mais juntos: 150 de dano e 0,9 segundo de atordoamento. Abaixo de metade da vida, ataca e pisoteia mais rápido.
+345|Os chefes marcam as casas que vão atacar, então espalhar a equipe ajuda principalmente contra Grokka, que mira onde seus heróis estão mais juntos.
+346|O que acontece quando você perde uma rodada
+347|Você perde vida: 2, mais 2 para cada inimigo ainda de pé (até oito), mais 1 a cada duas rodadas alcançadas, e outros 5 contra um chefe. Uma luta ruim não acaba com uma campanha saudável. Uma luta que passa de 30 segundos fica mais mortal para os dois lados.
+348|Provações da Coroa
+349|Derrotar o Rei Oco libera versões mais difíceis da campanha, uma de cada vez. As regras se somam, então cada provação também traz as anteriores.
+350|Provação
+351|Regra
+352|I. Inverno rigoroso
+354|II. Dentes mais afiados
+356|III. Guarda real
+358|IV. Velhas feridas
+360|V. O último Juramento
+362|Quanto dura uma campanha?
+363|Vinte rodadas em quatro atos de cinco. A campanha fica salva no navegador, então você pode parar e continuar depois.
+364|É melhor guardar ou gastar o ouro?
+365|Guarde até 50 de ouro enquanto estiver vencendo, porque isso rende 5 a mais por rodada. Gaste quando estiver perdendo vida.
+366|O que comprar primeiro?
+367|Brannoc e Lysa. Custam 1 de ouro cada e podem usar um Juramento juntos.
+368|Heróis de Shardcrown: os 16 com custos, classes e habilidades
+369|Os 16 heróis de Shardcrown
+370|Shardcrown: Warhex tem <1>dezesseis heróis</1> em quatro facções: Dawnmarch, Umbral, Elderglade e Runeholt. Cada um custa de 1 a 5 de ouro e pertence a uma ou duas de seis classes.
+371|Três cópias de um herói se fundem em uma versão de duas estrelas, e três delas formam uma de três estrelas. Quando uma habilidade mostra três números, eles valem para uma, duas e três estrelas.
+373|<1>Dois heróis:</1> Aliados adjacentes a um herói de Dawnmarch ganham +20 de Armadura e Resistência mágica. <2>Quatro heróis:</2> +45 de Armadura e Resistência mágica; heróis de Dawnmarch ganham +15% de velocidade de ataque.
+374|Tamsin Hale, piqueira de Dawnmarch
+376|1 de ouro, Vanguarda. Tanque da linha de frente.
+377|<1>Segurar a linha:</1> Ganha um escudo de 250/375/600 por 4 segundos e provoca os inimigos a até 2 casas por 2,5 segundos.
+378|Kael Duskryn, patrulheiro errante
+380|2 de ouro, Patrulheiro. Atirador.
+381|<1>Marca do caçador:</1> Um tiro perfurante no inimigo mais valioso: 220/330/520 de dano físico. Ele fica marcado por 6 segundos e sofre +20/25/30% de dano.
+382|Ser Isolde Dawnbrand, paladina radiante
+384|3 de ouro, Vanguarda e Místico. Curandeira da linha de frente.
+385|<1>Consagração:</1> Consagra uma área de raio 2 por 4 segundos: aliados curam 40/62/105 por segundo, inimigos sofrem 44/66/115 de dano mágico por segundo.
+386|Maelis, o Cinzento, Arquimago Cinzento
+388|4 de ouro, Arcanista. Conjurador.
+389|<1>Barragem arcana:</1> 6 projéteis arcanos divididos entre os inimigos a até 2 casas do alvo atual: 115/172/460 de dano mágico cada.
+391|<1>Dois heróis:</1> Heróis Umbral se curam em 15% do dano causado. <2>Quatro heróis:</2> 30% de cura; cada inimigo morto ergue uma Carcaça aliada (máx. 3).
+392|Morrow, acólito das tumbas
+394|1 de ouro, Místico. Invocador.
+395|<1>Erguer Carcaça:</1> Ergue uma Carcaça com 400/600/950 de vida ao lado do inimigo mais próximo e cura o aliado mais ferido em 120/180/280.
+396|Grokka Bloodsworn, berserker orc
+398|2 de ouro, Berserker. Brigão.
+399|<1>Fúria de sangue:</1> Por 5 segundos ganha +60/80/120% de velocidade de ataque, e seus ataques atingem todos os inimigos adjacentes ao alvo com 50% do dano.
+400|Vexmora, bruxa das sombras
+402|3 de ouro, Arcanista. Conjuradora.
+403|<1>Sifão de almas:</1> Canaliza por 2 segundos no alvo: 520/780/1300 de dano mágico, curando-se em 50% disso. Um alvo morto pelo sifão se ergue como Carcaça aliada.
+404|Ser Morvane, o Cavaleiro das Sombras
+406|4 de ouro, Berserker e Sombra. Brigão.
+407|<1>Investida do perjuro:</1> Avança através do inimigo mais distante a até 4 casas: 350/525/1300 de dano físico a todos os inimigos na linha; ganha um escudo de 40% do dano causado.
+409|<1>Dois heróis:</1> Heróis de Elderglade parados há 2 segundos regeneram 2% da vida máxima por segundo. <2>Quatro heróis:</2> 4% por segundo, mais +20% de velocidade de ataque enquanto estão enraizados.
+410|Lysa Thornwhisper, arqueira élfica da floresta
+412|1 de ouro, Patrulheiro. Atiradora.
+413|<1>Rajada de espinhos:</1> Dispara uma flecha em cada um dos 3 inimigos mais próximos: 140/210/330 de dano físico.
+414|Oldbark, guardião arbóreo
+416|2 de ouro, Vanguarda. Tanque da linha de frente.
+417|<1>Raízes agarradoras:</1> Prende os inimigos a até 2 casas por 1,5/2/2,5 segundos e se cura em 250/375/600 ao longo de 3 segundos.
+418|Ilyra Moonshade, caçadora da clareira
+420|3 de ouro, Patrulheiro e Sombra. Assassina.
+421|<1>Salto ao luar:</1> Surge ao lado do inimigo com menos vida a até 4 casas e golpeia com 275/300/375% do dano de ataque; se matar, salta de novo na hora.
+422|Mossfang, o Dragão Ancião
+424|5 de ouro, Arcanista. Conjurador lendário.
+425|<1>Vendaval de esporos:</1> Um cone de 3 casas: 550/850/4000 de dano mágico, prende por 1,5 segundo e cura em 200/300/1500 os aliados no cone. Passiva: uma vez, abaixo de 30% da vida, fica invulnerável por 2 segundos e cura 30%.
+427|<1>Dois heróis:</1> Na primeira vez abaixo de 50% da vida: um escudo rúnico de 25% da vida máxima por 4 segundos. <2>Quatro heróis:</2> Escudo de 45%; quando acaba, explode: 150 de dano mágico aos inimigos adjacentes.
+428|Brannoc Stoutaxe, anão das colinas com machado
+430|<1>Golpe do terremoto:</1> Golpeia o chão: 150/225/360 de dano físico aos inimigos adjacentes e +30 de Armadura por 4 segundos.
+431|Dagna Emberbraid, ferreira de runas
+433|2 de ouro, Místico. Suporte.
+434|<1>Runa protetora:</1> Dá aos 2 aliados com menos vida um escudo de 220/330/520 por 4 segundos; quando acaba, cada escudo explode: 100/150/240 de dano mágico aos inimigos adjacentes.
+435|Cinderheart, golem de chamas
+437|4 de ouro, Vanguarda. Tanque da linha de frente.
+438|<1>Núcleo de magma:</1> Entra em erupção: 250/400/1000 de dano mágico a até 2 casas, queimadura de 30/45/120 por segundo por 4 segundos e 25% menos dano sofrido por 4 segundos.
+439|Thrain Deepforge, o Rei da Bigorna
+441|5 de ouro, Vanguarda e Berserker. Brigão lendário.
+442|<1>Veredito das profundezas:</1> Salta para a casa que atinge mais inimigos: 420/650/4000 de dano físico em um raio de 1 casa e 1,75/2/4 segundos de atordoamento.
+443|Bônus de classe
+444|Heróis diferentes da mesma classe contam para o bônus dela. Duas cópias do mesmo herói contam uma vez só.
+445|Classe
+446|Heróis necessários
+447|Bônus
+449|Vanguardas ganham +25 de Armadura e Resistência mágica; +55 de Armadura e Resistência mágica; +100 de Armadura e Resistência mágica
+451|Cada ataque dá +6% de velocidade de ataque (acumula 8 vezes); +12% por ataque
+453|Todos os aliados +15 de Poder mágico, Arcanistas +30; todos os aliados +30 de Poder mágico, Arcanistas +60
+455|Abaixo de 50% da vida: +40% de velocidade de ataque e 10% de cura pelo dano; +80% de velocidade de ataque e 20% de cura
+457|Todos os aliados +15 de Resistência mágica e +2 de mana por segundo; +30 de Resistência mágica e +4 de mana por segundo
+459|No início do combate, as Sombras saltam para a fileira de trás do inimigo e ganham +30% de chance de crítico por 4 segundos
+460|Quais heróis são os mais baratos?
+461|Tamsin Hale, Brannoc Stoutaxe, Lysa Thornwhisper e Morrow custam 1 de ouro cada.
+462|Quais heróis são os mais caros?
+463|Mossfang e Thrain Deepforge custam 5 de ouro. Raramente aparecem na loja antes do nível 8.
+464|Posso recrutar o Rei Oco?
+465|Não. Ele é o chefe final e nunca é vendido na loja.
+466|Shardcrown: Warhex, auto-battler hexagonal grátis no navegador
+467|Estratégia, auto-battler
+468|É um jogo de auto chess?
+469|É da mesma família: você escolhe e posiciona a equipe, e a luta é automática. Você joga sozinho contra o jogo, não contra outras pessoas.
+470|Posso parar e continuar depois?
+471|Sim. Sua campanha fica salva no navegador em que você joga, naquele aparelho.
+472|Há atalhos de teclado?
+473|Espaço começa a luta, D renova a loja, F compra experiência, E vende o herói sob o cursor e S muda a velocidade.
+474|Os heróis de Shardcrown reunidos em volta do Rei Oco
+475|Carrega cerca de 20 MB, então o Wi-Fi é melhor. Funciona no celular e no computador.
+476|Compre heróis na loja e arraste-os para a sua metade do tabuleiro.
+477|Aperte Lutar! A batalha acontece sozinha.
+478|Três cópias de um herói se fundem em um mais forte.
+479|Use dois ou mais heróis da mesma facção ou classe para liberar bônus de traço.
+480|Depois de algumas rodadas e de cada chefe, escolha um de três Fragmentos da Coroa, relíquias que mudam o resto da sua campanha.
+481|Uma campanha tem quatro atos de cinco rodadas, e cada ato termina com um chefe: Grokka, o Devorador de Fragmentos, a Mata Podre, a Forja Desatada e o Rei Oco. São dezesseis heróis em quatro facções. Alguns heróis juraram lealdade uns aos outros, e há cinco desses Juramentos, cada um com seu próprio ataque combinado.
+482|Nada. Shardcrown: Warhex é grátis, roda no navegador e não precisa de conta.
+483|Guias de Shardcrown: Warhex

@@ -1,0 +1,486 @@
+664|“{0}”
+666|Dawnmarch Seferi
+667|Dawnmarch
+668|Umbral Paktı
+669|Umbral
+670|Elderglade
+671|Runeholt Kaleleri
+672|Runeholt
+673|Öncü
+674|Avcı
+675|Arkanist
+676|Berserker
+677|Mistik
+678|Gölge
+680|Dawnmarch mızraklısı
+681|Ön hat tankı
+682|Hattı Koru
+683|4 sn boyunca {shield} kalkan kazanır ve 2 altıgen içindeki düşmanları 2,5 sn üzerine çeker.
+685|Tepe cücesi baltacı
+686|Deprem Yarığı
+687|Yere vurur: bitişik düşmanlara {damage} fiziksel hasar verir ve 4 sn boyunca +30 Zırh kazanır.
+689|Orman elfi okçu
+690|Nişancı
+691|Diken Yaylımı
+692|En yakın 3 düşmanın her birine bir ok atar: {damage} fiziksel hasar.
+694|Mezar rahibi
+695|Çağırıcı
+696|Husk Dirilt
+697|En yakın düşmanın yanında {huskHp} CP’li bir Husk diriltir ve en yaralı dostu {heal} iyileştirir.
+699|Gezgin avcı
+700|Avcının İşareti
+701|En değerli düşmana delici bir atış: {damage} fiziksel hasar. Hedefi 6 sn işaretler; hedef +{amp%} hasar alır.
+703|Ork berserker
+704|Dövüşçü
+705|Kan Öfkesi
+706|5 sn boyunca +{as%} saldırı hızı kazanır ve saldırıları hedefe bitişik tüm düşmanlara %50 hasar verir.
+708|Koruyucu treant
+709|Kavrayan Kökler
+710|2 altıgen içindeki düşmanları {root} sn kökler ve 3 sn içinde kendini {heal} iyileştirir.
+712|Rün ustası
+713|Destek
+714|Koruma Rünü
+715|CP’si en düşük 2 dosta 4 sn boyunca {shield} kalkan verir. Biten her kalkan patlar: bitişik düşmanlara {burst} büyü hasarı.
+717|Işık şövalyesi
+718|Ön hat şifacısı
+719|Kutsama
+720|2 yarıçaplı bir alanı 4 sn kutsar: dostlar saniyede {heal} iyileşir, düşmanlar saniyede {damage} büyü hasarı alır.
+722|Gölge büyücüsü
+723|Büyücü
+724|Ruh Emme
+725|Hedefini 2 sn boyunca emer: {damage} büyü hasarı verir ve bunun %50’si kadar iyileşir. Bununla ölen hedef dost bir Husk olarak dirilir.
+727|Koru avcısı
+728|Suikastçı
+729|Ay Işığı Atılışı
+730|4 altıgen içinde CP’si en düşük düşmanın yanına ışınlanır ve {mult%} saldırı hasarıyla vurur. Öldürürse hemen yeniden atılır.
+731|Gri Maelis
+732|Gri başbüyücü
+733|Arkan Baraj
+734|6 arkan füze, hedefin 2 altıgen çevresindeki düşmanlara dağılır; her biri {damage} büyü hasarı.
+736|Gölge Şövalyesi
+737|Yeminbozan Hücumu
+738|4 altıgen içindeki en uzak düşmanın içinden geçer: yolundaki tüm düşmanlara {damage} fiziksel hasar. Verdiği hasarın %40’ı kadar kalkan kazanır.
+740|Alev golemi
+741|Magma Çekirdeği
+742|Patlar: 2 altıgen içinde {damage} büyü hasarı, 4 sn boyunca saniyede {burn} yanma. 4 sn boyunca %25 daha az hasar alır.
+744|Kadim Ejder
+745|Efsanevi büyücü
+746|Spor Fırtınası
+747|3 altıgenlik bir koni: {damage} büyü hasarı, 1,5 sn kökleme ve konideki dostlara {heal} iyileştirme. Pasif: bir kez, CP’si %30’un altına inince 2 sn yenilmez olur ve %30 iyileşir.
+749|Örs Kralı
+750|Efsanevi dövüşçü
+751|Derinlerin Hükmü
+752|En çok düşmana isabet eden altıgene sıçrar ve çarpar: 1 altıgen yarıçapında {damage} fiziksel hasar ve {stun} sn sersemletme.
+753|Husk
+754|Dirilmiş ölü
+755|Çağrılan
+756|Kof Kral
+757|Shardcrown’un son taşıyıcısı
+758|Son boss
+759|Yaşayanları Yar
+760|2 altıgen içindeki tüm düşmanlara {damage} fiziksel hasar verir ve onları 1 sn dondurur.
+761|Kral
+762|Kalkan Duvarı Öğretisi
+763|Bir Dawnmarch kahramanına bitişik dostlar +20 Zırh ve BD kazanır
+764|+45 Zırh ve BD; Dawnmarch kahramanları +%15 saldırı hızı kazanır
+765|Kanın Bedeli
+766|Umbral kahramanları verdikleri hasarın %15’i kadar iyileşir
+767|%30 iyileşme; ölen her düşman dost bir Husk diriltir (en çok 3)
+768|Köklenmiş
+769|2 sn kıpırdamayan Elderglade kahramanları saniyede azami CP’lerinin %2’sini yeniler
+770|Saniyede %4 ve yerinde dururken +%20 saldırı hızı
+771|Rün Siperi
+772|CP ilk kez %50’nin altına inince: 4 sn boyunca azami CP’nin %25’i kadar rün kalkanı
+773|%45 kalkan; bitince patlar: bitişik düşmanlara 150 büyü hasarı
+774|Öncüler +25 Zırh ve BD kazanır
+775|+55 Zırh ve BD
+776|+100 Zırh ve BD
+777|Her saldırı +%6 saldırı hızı verir (8 kez birikir)
+778|Saldırı başına +%12
+779|Tüm dostlar +15 Büyü Gücü, Arkanistler +30
+780|Tüm dostlar +30 Büyü Gücü, Arkanistler +60
+781|%50 CP’nin altında: +%40 saldırı hızı ve hasarın %10’u kadar iyileşme
+782|+%80 saldırı hızı ve %20 iyileşme
+783|Tüm dostlar +15 BD ve saniyede +2 mana
+784|+30 BD ve saniyede +4 mana
+785|Savaş başında Gölgeler düşmanın arka sırasına atlar ve 4 sn boyunca +%30 kritik şansı kazanır
+786|Gökten Yağan Baraj
+787|başlatan
+788|yük
+789|Brannoc, Lysa’yı düşmanın en kalabalık olduğu yere fırlatır; üç ok dalgası yağar.
+790|Brannoc yeteneğini Lysa 2 altıgen içindeyken kullanır
+791|Kayan Yıldız Mührü
+792|hazırlar
+793|ateşler
+794|Kael’in işareti bir Mühür’e dönüşür; Maelis üstüne altı yıldız çağırır, yıldızlar komşulara sıçrar, sonra Mühür içine çöker.
+795|Maelis yeteneğini Kael’in Mührü dururken kullanır
+796|Kof Ağıt
+797|yakıt
+798|güçlendirici
+799|Husk’ların parçalanır ve ruhları tüm tahtaya yayılır. Ser Morvane hayattaysa dalga %35 daha sert vurur.
+800|Morrow bir Husk ile açar; Vexmora 2 veya daha fazlası hayattayken yeteneğini kullanır
+801|Güneş Kökü Sığınağı
+802|çapa
+803|Oldbark’ın çevresinde ışıktan bir ağaç büyür: 6 sn boyunca içindeki dostlar iyileşir ve %30 daha az hasar alır, düşmanlar köklenir ve yanar.
+804|Isolde yeteneğini Oldbark 2 altıgen içindeyken kullanır
+805|Derinlerin Örsü
+806|kap
+807|Üç çekiç darbesi Cinderheart’ı 8 sn boyunca Erimiş Titan’a dönüştürür: dev gibi, kalkanlı ve her yumruğu ateş saçar. Dagna bir koruma ekler.
+808|Thrain yeteneğini Cinderheart 3 altıgen içindeyken kullanır
+809|Şafak Tapınağı
+810|İlk Parça, Dawnmarch çayırlarına düştü. Yağmacılar oraya senden önce vardı.
+811|Elderglade’in Kalbi
+812|Büyük köklerin altında bir şey ikinci Parça’dan içiyor.
+813|Kor Kalesi
+814|Cüceler bu ocağı, üçüncü Parça hâlâ içinde yanarken mühürledi.
+815|Kof Taht
+816|Son Parça, üç yüz kış önce ölmüş bir kralın tacında duruyor.
+817|Parça Yutan Grokka
+818|Yağmacıların savaş beyi
+819|Bir Parça’yı bütün yuttu. O hâlâ aç.
+820|Kahramanlarının en sık durduğu yere ayağını vurur: 150 hasar ve 0,9 sn sersemletme. Yarı canın altında daha hızlı saldırır ve vurur.
+821|Çürük Orman
+822|Lanetlilerin en yaşlısı
+823|Orman her baltayı hatırlar. O da öyle.
+824|İki kahramanın altından kökler fışkırır: 170 hasar verir, tutar, zehirler ve her birinin yanında bir Husk bırakır. Yarı canın altında üç kahramana uzanır, kalkan kazanır ve bir süre iyileşir.
+825|Zincirsiz Ocak
+826|Efendisiz makine
+827|Onu kimse yakmadı. Kimse söndüremez.
+828|Dört kahramanın üstüne cüruf döker: her birine 330, yanındakilere 140 hasar. Yarı canın altında beş kahramana döker ve 2 altıgen içindeki herkesi yakar.
+829|Diz çök ya da kara karış.
+830|En kalabalık iki sırayı dondurur: 300 hasar, ardından donmuş Husk’lar çağırır. %60 ve %28 canda tacı uyanır: bir ayaz dalgası tüm ordunu vurur ve o hızlanır.
+831|Yürüyüş
+832|Şarkıların anlattığı gibi, Kof Taht’a giden yol.
+833|Sert Kış
+834|Düşmanların canı %10 daha fazla.
+835|Keskin Dişler
+836|Düşmanların saldırı hasarı %8 daha fazla.
+837|Kraliyet Muhafızı
+838|Boss’lar canlarının %20’si kadar kalkanla başlar.
+839|Eski Yaralar
+840|Sefere 80 canla başlarsın.
+841|Son Yemin
+842|Taç Parçası seçimlerinde üç yerine iki parça sunulur ve düşmanlar %8 daha can kazanır.
+843|Kıymık
+844|Kırık
+845|Taç
+846|Kor Bileyi Taşı
+847|Kahramanların +%12 saldırı hasarı verir.
+848|Koruma Taşı Yongası
+849|Kahramanların +18 Zırh ve Büyü Direnci kazanır.
+850|Öz Ağacı Özsuyu
+851|Kahramanların +%14 azami CP kazanır.
+852|Cıva Damarı
+853|Kahramanların +%14 saldırı hızı kazanır.
+854|Tutuşan Zihin
+855|Kahramanların her savaşa +25 mana ile başlar.
+856|Rün Camı Mercek
+857|Kahramanların +25 Büyü Gücü kazanır.
+858|Tüccarın Sikkesi
+859|Her tur başında +2 altın.
+860|Emektarın Öyküsü
+861|Şimdi 6 XP ve her tur +1 XP kazan.
+862|Kızıl Yemin
+863|Kahramanların verdikleri hasarın %12’si kadar iyileşir.
+864|Buz Camı Kalp
+865|Düşmanlar ilk 6 sn üşür: −%35 saldırı hızı.
+866|Yankılanan Yemin
+867|Yemin Bağları %40 daha hızlı dolar ve +%25 hasar verir.
+868|Fırtına Çağıran
+869|Bir kahramanın her 5. saldırısı 3 düşmana sıçrayan bir şimşek çaktırır: {dmg} büyü hasarı.
+870|Anka Koru
+871|Her savaşta ilk düşen kahramanın %50 CP ile yeniden kalkar.
+872|Ejder Hazinesi
+873|Şimdi 14 altın kazan. Azami faiz +2.
+874|Dikenli Zırh
+875|Yakın dövüşçüler kahramanlarına her vurduğunda {thorns} büyü hasarı alır.
+876|Kalkan Duvarı Sancağı
+877|Ön sıradaki kahramanların 8 sn boyunca azami CP’nin %35’i kadar kalkanla başlar.
+878|Kalabalığın Tacı
+879|+1 takım büyüklüğü.
+880|Şampiyonun Tacı
+881|En değerli kahramanın +%60 CP, +%50 saldırı hasarı ve +50 Büyü Gücü ile savaşır.
+882|Açlığın Tacı
+883|Her düşman düştüğünde kahramanların +%10 saldırı hasarı ve +12 Büyü Gücü kazanır, azami CP’lerinin %6’sı kadar iyileşir.
+884|Kayan Yıldızların Tacı
+885|Her 5 sn’de üç yıldız rastgele düşmanlara çarpar: 1 altıgen yarıçapında {dmg} büyü hasarı.
+886|Kışın Tacı
+887|Savaş başında düşmanın en güçlü birimi 3,5 sn donar ve kahramanların 8 sn boyunca %25 daha az hasar alır.
+888|Kırık Taç
+889|Shardcrown, Warhex’in üzerinde paramparça olunca kıymıkları ona yemin etmiş her diyara düştü. Şimdi dört güç, tacın kırıldığı ovaya yürüyor; her biri en çok parçayı elinde tutanın taç giyeceğinden emin. Geri kalan neredeyse her konuda yanılıyorlar, ama bir şeyde anlaşıyorlar: Kararı Warhex verir.
+890|Taç’ı bulmak için doğuya yürüyen ve hiç geri dönmeyen şövalyeler, gözcüler ve bilginlerden oluşan bir sefer. Disiplinli, güneşe yeminli ve sabrı tükenmek üzere.
+891|Büyücülerin, berserker’ların ve daha beterlerinin paktı; tek bir kuralla bağlı: Her şeyin bir bedeli vardır ve onu başkası öder.
+892|Yaşayan ormanın ta kendisi; elflerini ve treant’larını Warhex’e gönderiyor. Geç öfkelenir, daha da geç affeder.
+893|Dağların altındaki cüce kaleleri; orada her kalkana rünler kazınır ve her kin bir deftere yazılır.
+894|Dağ kıpırdamaz. Ben de öyle.
+895|Kof Kış geldiğinde Brannoc, Dokuz Kat Kapı’yı üç gün tuttu; salon ozanları orada kaç trolün düştüğünü hâlâ tartışır. Baltası eski Taç’ın bir kıymığının çevresine dövüldü; onu indirdiğinde bütün altıgen titrer.
+896|Her ok bir tohumdur. Bazıları filizlenir.
+897|Lysa, Elderglade’in ağaç tepelerinde büyüdü; orada sabrı ağaçlar, geri kalan her şeyi dikenler öğretir. Okları yapılmaz, yetiştirilir. Brannoc’un onu ilk fırlatışını hiç affetmedi, ama o günden beri bir kez bile hayır demedi.
+898|Iskalamam. Yalnızca henüz seçmedim.
+899|Bölüğü kayıp ilan edildikten üç mevsim sonra doğu çöllerinden tek başına çıkan bir Dawnmarch gözcüsü. Kael avını hiç solmayan, güneş ışığı dolu bir okla işaretler; Maelis o işaretleri yıldızların düşeceği yerlerin haritası gibi okur.
+900|Acı bir davuldur. Grokka dans eder.
+901|Grokka, kanını Umbral Paktı’na tek bir nedenle adadı: Ona en büyük dövüşleri vadettiler. Öfke onu sardığında yaraları önemini yitirir, koca baltası hedef ayırt etmez olur. Sağ kalanlar aynı orku nadiren aynı şekilde anlatır.
+902|...Hım. Yavaş, küçükler. Önce kökler.
+903|Shardcrown bütünken Oldbark bir fidandı, kırıldığında ise gri bir dev. Az konuşur, daha da az kıpırdar; ama harekete geçmeye karar verdiğinde toprak da onunla karar verir: Kökler tahtadan fışkırıp düşmanlarını tutar, yeni kabuk yaralarını kapatır.
+904|Demiri tavında döv. Çelik için de böyle, insan için de.
+905|Kaleler’in en iyi rün ustası ocağını sırtında, öfkesini yakasında taşır. Koruma rünleri dostlarının çevresinde soğuyan demir gibi sertleşir ve sonunda kırılınca alev alır; onu çatlatan genellikle pişman olur.
+906|Gücün mü? Merak etme. Ona iyi bakarım.
+907|Yanlış sorular sorduğu için Gri Kule’den kovulan Vexmora, hepsini karanlıkta kendi yanıtladı. Kurbanlarını mor bir bağla kurutur ve aldığını geri vermez. İşini bitirdikleri her zaman yerde kalmaz: Bazıları Husk olarak kalkar ve onun için savaşır.
+908|Yıldızlar sabırlıdır. Ben değilim.
+909|Maelis, Dawnmarch’ın başbüyücülüğünü komutanlarının yaşından daha uzun süredir yapıyor. Gökyüzünü bir generalin haritayı incelediği gibi inceler; Kael’in işareti ona hedef olunca koca bir takımyıldızı tek bir düşmanın üstüne indirebilir.
+910|Umbral büyüsünün düşmüş bir savaşçıyla işi bitince geriye kalan şey. Husk’lar acı duymaz, kin tutmaz ve durmaz.
+911|Hattı. Koru. KORU.
+912|Tamsin, yağmacılar teknesini yakana kadar nehirde kayıkçıydı. Dawnmarch ona bir mızrak, bir kule kalkanı ve tek bir ders verdi; istediği de zaten bu kadardı. Savaş alanında hiç geri adım atmadı; acemiler, kaçarlarsa fark edeceğini bildikleri için daha iyi dövüşür.
+913|Dinlenmek bir ayrıcalıktır. Sana göre değil.
+914|Maskeden önce Morrow’un kim olduğunu kimse hatırlamaz. Bu rahip her savaştan sonra yeşil bir fenerle meydanı dolaşır ve düşenlerin her birine alçak sesle aynı soruyu sorar. Çoğu evet der. Fenerde geri kalanlara da yer var.
+915|Işığımda dur, sana hiçbir şey ulaşamaz.
+916|Isolde, ölmek üzere olan bir Güneş Kökü fidanını Lanetli Topraklar’dan kendi miğferinde taşıdı; orman o günden beri dualarını yanıtlıyor. Kutsadığı toprak kutsal kalır: Durduğu yerde, kışın bile taşların arasından ot biter.
+917|Beni duymayacaksın. Beni görmeyeceksin.
+918|Elderglade düşmanlarına ok, emri verenlere ise Ilyra’yı gönderir. Ay ışığı lekeleri arasında aynı evin odalarıymış gibi dolaşır, hep en zayıf olana doğru; ve biriyle yetinmez.
+919|Bir zamanlar şövalyeydim. Şimdi şövalyelerin korktuğu karanlığım.
+920|Ser Morvane, Shardcrown’u canı pahasına korumaya yemin etti ve sözünü tuttu. Sonrasında ayağa kalkan şey zırhı ve süvari huyunu korudu, yeminlerin ise hiçbirini. Kof Kral’ı, kralın bir yüzü varken tanırdı; Warhex’te tacın altında ne olduğunu merak etmeyen tek kişi odur.
+921|*açılan bir ocak kapağının sesi*
+922|Kaleler, Cinderheart’ı cücelere fazla sıcak gelen tünellerde cevher taşısın diye yaptı. İki yüz yıl cevher taşıdı; sonra ocağına Taç’ın bir kıymığı düştü ve fikirleri olmaya başladı. Dagna onunla konuşur. Dinlediğinde ısrar eder.
+923|Bir çağ boyunca uyudum. Beni nazikçe uyandır.
+924|Elderglade’in kuzey tepesi dediği yer Mossfang’in sırtıdır. Kadim Ejder ilk ağaç filizlenmeden önce yattı ve Taç kabalık sayılacak kadar gürültüyle kırılana dek kalkmak için bir neden görmedi. Soluğu polen, spor ve çok eski havalardır.
+925|Örse diz çök ya da üzerinde biçim al.
+926|Thrain Deepforge, Kaleler’in tacını kendisi yaptığı için takar; kraliyet örsünü de hiçbir çekiç ona dayanamadığı için savurur. Shardcrown’u bu kez doğru dürüst, kendi elleriyle yeniden dövmek niyetinde. Asıl işte şimdiden birkaç kusur buldu.
+927|Shardcrown’u bütünken takan son kişiydi ve kırıldığında başındaydı. Yüreği durdu, krallığı dondu, sarayı taht gölünün buzları altında yatıyor; ama miğferine saplanan kıymıklar ölümünü tamamlamasına izin vermiyor. Taşıdığın her Parça bir zamanlar onundu. Her birinin eve döndüğünü hissedebiliyor.
+928|Bir kahramanın üç kopyası birleşip daha güçlü, iki yıldızlı bir kahraman olur.
+929|Brannoc, Lysa’yı yalnızca 2 altıgen içinde duruyorsa fırlatır.
+930|Maelis tahtadaysa Kael’in işareti bir Mühür’e dönüşür. İkisini de hayatta tut.
+931|Biriktirdiğin altın faiz getirir: her 10 altına +1, tur başına en çok +5.
+932|Elderglade kahramanları kıpırdamadan durunca iyileşir. Onları ön hatta dik.
+933|Tahtada dört Runeholt kahramanı varsa rün kalkanları biterken alev alır.
+934|Ruh Emme ile ölen her düşman senin tarafında bir Husk olarak dirilir.
+935|Ön hat savaşçıları düşmana en yakın sırada, okçular ve büyücüler arkada durmalı.
+936|Savaşmak için Boşluk, yenilemek için D, deneyim almak için F tuşuna bas.
+937|Boss savaşında parlayan altıgenler bir sonraki darbenin yerini gösterir.
+938|Her beşinci turu bir boss kapatır. Tahtanın üstündeki kafatası ne kadar kaldığını gösterir.
+939|Taç Parçaları tüm sefer boyunca geçerlidir. Elindeki orduya uyanı seç.
+940|Thrain, Cinderheart’ı Erimiş Titan’a dönüştürebilir. Aralarında en çok 3 altıgen bırak ve koruma için Dagna’yı ekle.
+941|Isolde ve Oldbark birlikte ışıktan bir ağaç büyütür. Çemberinin içinde savaş.
+942|Vexmora ve Morrow, Husk’ları bir ruh dalgasına çevirir. Morvane’i de getir, %35 daha sert vursun.
+943|Kof Kral tahtından ayrılmaz: Ona yenilirsen canın bitene kadar yeniden deneyebilirsin.
+944|Menzilde
+945|{0} {1} altıgen uzakta (en çok {2})
+947|Mesafe sınırı yok
+948|Tahtada 2 Husk varken ateşler
+949|Morvane dalgayı güçlendirir
+950|Dagna, Titan’ı korur
+951|Dawnmarch Akıncıları
+952|Güneş Sancağı Devriyesi
+953|Sefer Öncüleri
+954|Umbral Yağmacıları
+955|Pakt Çetesi
+956|Kof Koro
+957|Elderglade Bekçileri
+958|Dikenli Orman Nöbetçileri
+959|Koru Avcıları
+960|Runeholt Kalkan Birliği
+961|Derin Ocak Bölüğü
+962|Örs Muhafızları
+963|Dirilen Husk’lar
+964|Husk Sürüsü
+965|Dosya listesi okunuyor
+966|Warhex kuruluyor
+967|Kahramanlar boyanıyor
+968|{0}. Savaş’a bas!
+969|{0} faiz
+970|{0} seri
+971|+{0} altın ({1} dahil)
+972|+{0} altın
+973|Kahramanları Warhex’in senin yarına yerleştir
+974|Tahta dolu: {0} sayısını aşmak için seviye atla
+975|{0} satıldı: {1} altın
+976|{0}◉ karşılığında sat
+977|Kalibrasyon ızgarası açık: altıgen merkezlerini Blender plakanla karşılaştır
+978|Kalibrasyon ızgarası kapalı
+979|Başlatılamadı: {0}. Klasörü HTTP üzerinden sun (npm start) ve WebGL destekli bir tarayıcı kullan.
+980|{0} sancağına katıldı
+981|{0} yükseldi: {1}
+982|Seviye {0}: tahtada {0} kahraman
+983|Canın. Bir turu kaybedersen hasar alırsın.
+984|Altın. Faiz: biriken her 10 için +1 (en çok 5).
+985|Galibiyet veya mağlubiyet serisi
+986|Savaş hızı (S)
+987|Savaş hızı: {0}×
+988|Nasıl oynanır (H)
+989|Nasıl oynanır
+990|Ayarlar ve menü (Esc)
+991|Ayarlar ve menü
+992|Özellikler
+993|Yemin Bağları
+994|Özelliklerini uyandırmak için kahramanları Warhex’in senin yarına yerleştir.
+995|{0} yedekte bekliyor
+996|{0} gerekli
+997|Bağlı · {0} altıgen içinde
+998|Bağlı · her mesafede
+999|Taç Parçası
+1000|Yemin Bağı
+1001|Tetikleyici:
+1002|{0} sn bekleme
+1003|Sv
+1004|4 XP al (F)
+1005|XP al
+1006|Yeni teklifler (D)
+1007|Yenile
+1008|Savaşı başlat (Boşluk)
+1009|Savaş!
+1010|<b></b> altına sat
+1011|Yeterli altın yok
+1012|Yedek sıran dolu
+1013|Zaten en yüksek seviyede
+1014|Önce dükkândan bir kahraman al
+1015|Sahip olunan kopya
+1016|Boss
+1017|Bir kahramana, sonra taşımak için bir altıgene dokun ya da sürükle
+1018|Yerleştirmek için sürükle · Satmak için E veya dükkâna bırak
+1019|Perde {0}
+1020|Taç Sınavı {0}
+1021|Tur {0}
+1022|Savaş ganimetleri
+1023|{0} galibiyet
+1024|{0} mağlubiyet
+1025|{0} / {1} XP
+1026|En yüksek
+1027|/ {0} tahtada
+1028|Düştü
+1029|Önce bu savaşı bitir
+1030|Dükkândan kahraman al, onları Warhex’in senin yarına (sana en yakın dört sıraya) sürükle, sonra <b>Savaş!</b> düğmesine bas. Savaş kendiliğinden ilerler. <b>Beşer turluk dört perdeden</b> geç; her biri bir boss ile biter ve kazanmak için Kof Kral’ı yenmen gerekir.
+1031|Bir kahramanın <b>üç kopyası</b> daha güçlü bir ★★ sürümde birleşir; üç ★★ bir ★★★ yapar.
+1032|<b>Özellikler</b>: aynı birlikten veya sınıftan 2+ kahraman sahaya sürmek bonus açar (sol panel).
+1033|<b>Taç Parçaları</b>: bazı turlardan ve her boss’tan sonra üç yadigârdan birini alırsın. Her biri seferin geri kalanını değiştirir.
+1034|<b>Boss’lar</b> vuracakları altıgenleri işaretler. Canları azaldıkça daha tehlikeli olurlar.
+1035|<b>Yemin Bağları</b>: bazı kahramanlar birlikte kombo yapar. Parlak bir çizgi bağın hazır olduğunu, kesik kırmızı çizgi aralarının fazla açık olduğunu gösterir.
+1036|<b>Ekonomi</b>: tur başına +5 altın, biriken her 10 altına +1 (en çok +5), galibiyete +1, seriye daha fazlası.
+1037|<b>Dokunmatik ekranda:</b> seçmek için bir kahramana, taşımak için bir altıgene veya yedek yerine dokun (ya da sürükle). Satın almak için dükkân kartına dokun; ayrıntılar için basılı tut. Bilgi için herhangi bir kahramana, özelliğe, parçaya veya Yemin Bağı’na dokun.
+1038|Boşluk
+1039|Savaş
+1040|İmleçtekini sat
+1041|Hız
+1042|Satın al
+1043|Altıgen ızgarası
+1044|Yardım
+1045|Yemin Bağı gösterisini izle
+1046|Art arda üç hazır ordu. Kayıtlı seferin korunur.
+1047|Boss Devrildi
+1048|Zafer
+1049|Berabere
+1050|Yenilgi
+1051|şampiyon
+1052|O hâlâ tahtında. Toparlan ve yeniden dene.
+1053|Yıkıntıların arasında bir Taç Parçası yatıyor
+1054|<b>{0}</b> can kaybettin
+1055|Devam etmek için dokun
+1056|Devam etmek için tıkla
+1057|Kof Kral devrildi
+1058|{0}. perdede düştü · {1}, tur {2}
+1059|Taç Yeniden Bütün
+1060|Sancağın Düştü
+1061|kazanılan tur
+1062|kalan can
+1063|kullanılan Yemin Bağı
+1064|alınan parça
+1065|Taç Sınavı {0} açıldı: {1}
+1066|Başlangıç ekranından seç.
+1067|Şimdiye kadarki en uzak yürüyüşün
+1068|Yeniden yürü
+1069|Başlangıç ekranı
+1070|{0} altıgen
+1071|Yakın dövüş
+1072|Devam et
+1073|Yeni Sefer
+1074|Dört perde. Dört boss. Bir Taç.
+1075|Daha kolay sınav
+1076|Daha zor sınav
+1077|Gösteri
+1078|Kodeks
+1079|Ayarlar
+1080|Nasıl Oynanır
+1081|İpucu
+1082|Özgün bir otomatik savaş oyunu · Kahramanlar ve savaş alanları Blender’da yapıldı · v2.0
+1083|Sınav {0}
+1084|Tur {0} · {1} can · {2} altın
+1085|Önceki sınavlar da geçerlidir.
+1086|<b>{0}</b> yürüyüş
+1087|<b>{0}</b> yürüyüş
+1088|<b>{0}</b> taç
+1089|<b>{0}</b> taç
+1090|en uzak tur <b>{0}</b>
+1091|Kayıtlı sefer yüklenemedi
+1092|Kayıtlı sefer bırakılsın mı?
+1093|Baştan başlamak için tekrar tıkla
+1094|Tümü
+1095|Taç Parçaları
+1096|Yetenek
+1097|{0} mana
+1098|Yeteneği yok: Husk’lar en yakındakini tırmalar, o kadar.
+1099|altın
+1100|Her perdede güçlenir
+1101|Parçalar {0} ve {1}. turlardan sonra sunulur. Her biri tüm sefer boyunca geçerlidir.
+1102|Ses
+1103|Ana ses
+1104|Savaş
+1105|Arayüz
+1106|Ortam
+1107|Tüm sesleri aç veya kapat
+1108|Grafik
+1109|Kalite
+1110|Düşük: telefonda daha net, daha az parçacık
+1111|Oynanış ve rahatlık
+1112|Kamera sarsıntısı
+1113|Hasar sayıları
+1114|Parlamaları azalt
+1115|Işığa duyarlılar için daha yumuşak ekran parlamaları
+1116|Kaydet ve başlangıca dön
+1117|Başkalarını ara
+1118|Taç pes ediyor
+1119|Tozun içinde bir şey parlıyor
+1120|Bir Taç Parçası al
+1121|Gücü tüm sefer boyunca sürer.
+1122|Düşman Yemin Bağı
+1123|Kartopu savaşı! Bir savaş başlat ve izle.
+1124|Kartopu savaşı bitti
+1135|Kıymıklar
+1136|Kırıklar
+1137|Taçlar
+1138|Gökten Yağan Baraj ve Kayan Yıldız Mührü
+1139|Kof Ağıt ve Erimiş Titan
+1140|Kof Kral’a karşı Güneş Kökü Sığınağı
+1141|Parça onu içten içe yakıyor
+1142|Kabuk yaraları kapatıyor
+1143|Çekirdek açıldı
+1144|Taç uyanıyor
+1145|Son kış
+1146|Can
+1147|Saldırı
+1148|Saldırı hızı
+1149|Menzil
+1150|Zırh
+1151|Büyü direnci
+1152|Mana
+1153|Otomatik
+1154|Yüksek
+1155|Düşük
+1156|Kalkan
+1157|Hasar
+1158|Husk CP
+1159|İyileştirme
+1160|Güçlendirme
+1161|Sal. hızı
+1162|Kökleme
+1163|Patlama
+1164|Çarpan
+1165|Yanma
+1166|Sersemletme
+1167|bekleme
+1168|yürüme
+1169|saldırı
+1170|yetenek
+1171|ölüm
+1172|gök nişanı
+1173|gök fırlatışı
+1174|yıldız çağrısı
+1175|Başlangıç ekranındaki taç aralıkta üşüyor. Birkaç kez dürt.
+1176|Kof Kral’ın bile bir çift yün eldiveni var. Kimse bundan söz etmeye cesaret edemedi.

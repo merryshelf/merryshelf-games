@@ -1,0 +1,482 @@
+664|«~{0}~»
+666|Expédition de Dawnmarch
+668|Pacte d’Umbral
+671|Forteresses de Runeholt
+673|Avant-garde
+674|Rôdeur
+675|Arcaniste
+676|Berserker
+677|Mystique
+678|Ombre
+680|Piquière de Dawnmarch
+681|Tank de première ligne
+682|Tenir la ligne
+683|Gagne un bouclier de {shield} pendant 4 s et provoque les ennemis à 2 cases ou moins pendant 2,5 s.
+685|Guerrier nain des collines
+686|Fendoir sismique
+687|Frappe le sol et inflige {damage} dégâts physiques aux ennemis adjacents~; gagne +30 d’armure pendant 4 s.
+689|Archère elfe des bois
+690|Tireur
+691|Volée d’épines
+692|Décoche une flèche sur chacun des 3 ennemis les plus proches et inflige {damage} dégâts physiques.
+694|Acolyte des tombes
+695|Invocateur
+696|Relever une Dépouille
+697|Relève une Dépouille dotée de {huskHp} PV près de l’ennemi le plus proche et rend {heal} PV à l’allié le plus blessé.
+699|Rôdeur errant
+700|Marque du chasseur
+701|Tir perforant sur l’ennemi le plus précieux~: {damage} dégâts physiques~; le marque pendant 6 s, il subit alors +{amp%} de dégâts.
+703|Orc berserker
+704|Bagarreur
+705|Rage sanguinaire
+706|Pendant 5 s, gagne +{as%} de vitesse d’attaque et ses attaques fauchent tous les ennemis adjacents à la cible pour 50~% des dégâts.
+708|Gardien tréant
+709|Racines agrippantes
+710|Enracine les ennemis à 2 cases ou moins pendant {root} s et récupère {heal} PV en 3 s.
+712|Forgeuse de runes
+713|Soutien
+714|Rune de garde
+715|Donne un bouclier de {shield} pendant 4 s aux 2 alliés qui ont le moins de PV~; à la fin, chaque rune explose et inflige {burst} dégâts magiques aux ennemis adjacents.
+717|Paladine radieuse
+718|Soigneuse de première ligne
+719|Consécration
+720|Consacre une zone de 2 cases de rayon pendant 4 s~: les alliés récupèrent {heal} PV/s, les ennemis subissent {damage} dégâts magiques/s.
+722|Sorcière des ombres
+723|Mage
+724|Siphon d’âme
+725|Canalise pendant 2 s sur sa cible, inflige {damage} dégâts magiques et récupère 50~% de ce total. Une cible tuée par le siphon se relève en Dépouille alliée.
+727|Traqueuse des clairières
+728|Assassin
+729|Bond au clair de lune
+730|Se téléporte près de l’ennemi qui a le moins de PV à 4 cases ou moins et frappe pour {mult%} des dégâts d’attaque~; si elle le tue, elle bondit de nouveau aussitôt.
+731|Maelis le Gris
+732|Archimage gris
+733|Barrage arcanique
+734|6 projectiles arcaniques répartis entre les ennemis à 2 cases ou moins de la cible, {damage} dégâts magiques chacun.
+736|Le chevalier de l’ombre
+737|Charge du parjure
+738|Charge à travers l’ennemi le plus éloigné à 4 cases ou moins et inflige {damage} dégâts physiques à tous les ennemis sur la ligne~; gagne un bouclier égal à 40~% des dégâts infligés.
+740|Golem de flammes
+741|Cœur de magma
+742|Explose et inflige {damage} dégâts magiques à 2 cases à la ronde, brûle pour {burn}/s pendant 4 s et subit 25~% de dégâts en moins pendant 4 s.
+744|le Ver ancestral
+745|Mage légendaire
+746|Bourrasque de spores
+747|Un cône de 3 cases qui inflige {damage} dégâts magiques, enracine pendant 1,5 s et rend {heal} PV aux alliés dans le cône. Passif~: une seule fois, sous 30~% de PV, invulnérable pendant 2 s et récupère 30~%.
+749|le Roi de l’Enclume
+750|Bagarreur légendaire
+751|Verdict des Profondeurs
+752|Bondit sur la case qui touche le plus d’ennemis et inflige {damage} dégâts physiques dans un rayon de 1 case, en étourdissant pendant {stun} s.
+753|Dépouille
+754|Mort relevé
+755|Invocation
+756|Le Roi creux
+757|Dernier porteur de la Shardcrown
+758|Boss final
+759|Pourfendre les vivants
+760|Fauche tous les ennemis à 2 cases ou moins, inflige {damage} dégâts physiques et les gèle pendant 1 s.
+761|Roi creux
+762|Doctrine du mur de boucliers
+763|Les alliés adjacents à un héros de Dawnmarch gagnent +20 d’armure et de RM
+764|+45 d’armure et de RM~; les héros de Dawnmarch gagnent +15~% de vitesse d’attaque
+765|Prix du sang
+766|Les héros d’Umbral récupèrent 15~% des dégâts infligés
+767|30~% de soins~; chaque ennemi mort relève une Dépouille alliée (3 max)
+768|Enracinés
+769|Les héros d’Elderglade immobiles depuis 2 s récupèrent 2~% de leurs PV max par seconde
+770|4~% par seconde, et +20~% de vitesse d’attaque tant qu’ils ne bougent pas
+771|Rempart runique
+772|La première fois sous 50~% de PV~: un bouclier runique de 25~% des PV max pendant 4 s
+773|Bouclier de 45~%~; à la fin, il explose et inflige 150 dégâts magiques aux ennemis adjacents
+774|Les héros d’Avant-garde gagnent +25 d’armure et de RM
+775|+55 d’armure et de RM
+776|+100 d’armure et de RM
+777|Chaque attaque donne +6~% de vitesse d’attaque (cumulable 8 fois)
+778|+12~% par attaque
+779|Tous les alliés +15 de puissance des sorts, les Arcanistes +30
+780|Tous les alliés +30 de puissance des sorts, les Arcanistes +60
+781|Sous 50~% de PV~: +40~% de vitesse d’attaque et 10~% des dégâts rendus en soins
+782|+80~% de vitesse d’attaque et 20~% de soins
+783|Tous les alliés +15 de RM et +2 de mana par seconde
+784|+30 de RM et +4 de mana par seconde
+785|Au début du combat, les Ombres bondissent derrière l’ennemi et gagnent +30~% de chances de coup critique pendant 4 s
+786|Déluge céleste
+787|lance
+788|projectile
+789|Brannoc projette Lysa au-dessus du groupe d’ennemis le plus dense~; trois vagues de flèches s’abattent.
+790|Brannoc lance sa compétence avec Lysa à 2 cases ou moins
+791|Sceau des étoiles filantes
+792|arme
+793|déclenche
+794|La marque de Kael devient un Sceau~; Maelis y fait tomber six étoiles qui rebondissent sur les voisins, puis le Sceau implose.
+795|Maelis lance sa compétence tant que le Sceau de Kael est actif
+796|Requiem creux
+797|carburant
+798|amplifie
+799|Tes Dépouilles sont déchirées et leurs âmes explosent sur tout le plateau. Si Ser Morvane est en vie, la vague frappe 35~% plus fort.
+800|Morrow ouvre avec une Dépouille~; Vexmora lance sa compétence quand 2 ou plus sont en vie
+801|Sanctuaire de Sunroot
+802|ancre
+803|Un arbre de lumière pousse autour d’Oldbark~: les alliés à l’intérieur récupèrent des PV et subissent 30~% de dégâts en moins pendant 6 s, les ennemis sont enracinés et brûlent.
+804|Isolde lance sa compétence avec Oldbark à 2 cases ou moins
+805|Enclume des abysses
+806|réceptacle
+807|Trois coups de marteau reforgent Cinderheart en Titan de lave pendant 8 s~: immense, protégé, et chaque coup de poing éclabousse de feu. Dagna ajoute une rune de garde.
+808|Thrain lance sa compétence avec Cinderheart à 3 cases ou moins
+809|Le sanctuaire de l’Aube
+810|Le premier Éclat est tombé dans les prairies de Dawnmarch. Les pillards y sont arrivés avant toi.
+811|Le cœur d’Elderglade
+812|Sous les grandes racines, quelque chose boit au deuxième Éclat.
+813|La forteresse des Braises
+814|Les nains ont scellé cette forge alors que le troisième Éclat brûlait encore à l’intérieur.
+815|Le Trône creux
+816|Le dernier Éclat est serti dans la couronne d’un roi mort il y a trois cents hivers.
+817|Grokka le Mange-Éclats
+818|Seigneur de guerre des pillards
+819|Il a avalé un Éclat tout entier. L’Éclat a encore faim.
+820|Piétine le sol là où tes héros sont le plus serrés~: 150 dégâts et 0,9 s d’étourdissement. Sous la moitié de sa vie, il attaque et piétine plus vite.
+821|Le Boispourri
+822|Doyen des Flétris
+823|La forêt se souvient de chaque hache. Lui aussi.
+824|Des racines jaillissent sous deux héros pour 170 dégâts, les immobilisent, les empoisonnent et laissent une Dépouille à côté de chacun. Sous la moitié de sa vie, il vise trois héros, gagne un bouclier et se soigne un moment.
+825|La Forge déchaînée
+826|Machine sans maître
+827|Personne ne l’a allumée. Personne ne peut l’éteindre.
+828|Déverse des scories sur quatre héros~: 330 dégâts à chacun, 140 aux héros voisins. Sous la moitié de sa vie, elle en déverse cinq et brûle tout le monde à 2 cases à la ronde.
+829|À genoux, ou rejoins la neige.
+830|Gèle les deux rangées les plus remplies pour 300 dégâts, puis appelle des Dépouilles gelées. À 60~% et 28~% de vie, sa couronne s’éveille~: une vague de givre frappe toute ton armée et il accélère.
+831|La Marche
+832|La route du Trône creux, telle que la racontent les chansons.
+833|Hiver rude
+834|Les ennemis ont 10~% de vie en plus.
+835|Crocs acérés
+836|Les ennemis ont 8~% de dégâts d’attaque en plus.
+837|Garde royale
+838|Les boss commencent avec un bouclier égal à 20~% de leur vie.
+839|Vieilles blessures
+840|Tu commences la partie avec 80 de vie.
+841|Le dernier serment
+842|Les choix d’Éclats de couronne proposent deux éclats au lieu de trois, et les ennemis gagnent encore 8~% de vie.
+843|Écharde
+844|Fragment
+845|Couronne
+846|Pierre à aiguiser de braise
+847|Tes héros infligent +12~% de dégâts d’attaque.
+848|Copeau de pierre de garde
+849|Tes héros gagnent +18 d’armure et de résistance magique.
+850|Sève de bois de cœur
+851|Tes héros gagnent +14~% de PV max.
+852|Veine de vif-argent
+853|Tes héros gagnent +14~% de vitesse d’attaque.
+854|Esprit embrasé
+855|Tes héros commencent chaque combat avec +25 de mana.
+856|Lentille de verre runique
+857|Tes héros gagnent +25 de puissance des sorts.
+858|Pièce du marchand
+859|+2 pièces d’or au début de chaque manche.
+860|Récit du vétéran
+861|Gagne 6 XP maintenant et +1 XP à chaque manche.
+862|Serment écarlate
+863|Tes héros récupèrent 12~% des dégâts qu’ils infligent.
+864|Cœur de verre givré
+865|Les ennemis sont transis pendant les 6 premières s~: −35~% de vitesse d’attaque.
+866|Serment résonnant
+867|Les Serments se rechargent 40~% plus vite et infligent +25~% de dégâts.
+868|Appel-tempête
+869|Toutes les 5 attaques, un héros déclenche un éclair en chaîne sur 3 ennemis, qui inflige {dmg} dégâts magiques.
+870|Braise de phénix
+871|À chaque combat, ton premier héros tombé se relève avec 50~% de ses PV.
+872|Trésor du dragon
+873|Gagne 14 pièces d’or maintenant. Intérêts maximum +2.
+874|Cotte de ronces
+875|Les attaquants au corps à corps subissent {thorns} dégâts magiques chaque fois qu’ils frappent tes héros.
+876|Bannière du mur de boucliers
+877|Les héros de ta première rangée commencent avec un bouclier de 35~% de leurs PV max pendant 8 s.
+878|Couronne du nombre
+879|+1 à la taille de l’équipe.
+880|Couronne du champion
+881|Ton héros le plus précieux combat avec +60~% de PV, +50~% de dégâts d’attaque et +50 de puissance des sorts.
+882|Couronne de la faim
+883|Chaque fois qu’un ennemi tombe, tes héros gagnent +10~% de dégâts d’attaque et +12 de puissance des sorts, et récupèrent 6~% de leurs PV max.
+884|Couronne des étoiles filantes
+885|Toutes les 5 s, trois étoiles frappent des ennemis au hasard et infligent {dmg} dégâts magiques dans un rayon de 1 case.
+886|Couronne de l’hiver
+887|Au début du combat, l’unité ennemie la plus forte est gelée pendant 3,5 s et tes héros subissent 25~% de dégâts en moins pendant 8 s.
+888|La Couronne brisée
+889|Quand la Shardcrown vola en éclats au-dessus du Warhex, ses fragments tombèrent dans tous les pays qui lui avaient prêté serment. Aujourd’hui, quatre puissances marchent sur la plaine où elle s’est brisée, chacune certaine que celui qui détiendra le plus d’éclats sera couronné. Elles se trompent sur presque tout le reste, mais s’accordent sur un point~: c’est le Warhex qui tranche.
+890|Une expédition de chevaliers, d’éclaireurs et d’érudits partie vers l’est à la recherche de la Couronne et qui n’a jamais fait demi-tour. Disciplinée, vouée au soleil et bientôt à bout de patience.
+891|Un pacte de sorciers, de berserkers et de pire encore, lié par une seule règle~: tout a un prix, et c’est quelqu’un d’autre qui le paie.
+892|La forêt vivante elle-même, qui envoie ses elfes et ses tréants au Warhex. Elle est lente à se fâcher, et plus lente encore à pardonner.
+893|Les forteresses naines sous les montagnes, où chaque bouclier est gravé de runes et chaque rancune mise par écrit.
+894|La montagne ne bouge pas. Moi non plus.
+895|Brannoc a tenu la Porte aux neuf plis pendant trois jours quand vint l’Hiver creux, et les chanteurs des halls se disputent encore sur le nombre de trolls tombés là. Sa hache a été forgée autour d’un éclat de l’ancienne Couronne~; quand il l’abat, toute la case tremble.
+896|Chaque flèche est une graine. Certaines poussent.
+897|Lysa a grandi dans la canopée d’Elderglade, où les arbres enseignent la patience et les épines tout le reste. Ses flèches poussent, elles ne se taillent pas. Elle n’a jamais pardonné à Brannoc de l’avoir lancée la première fois, et ne lui a jamais refusé depuis.
+898|Je ne rate jamais. Je n’ai simplement pas encore choisi.
+899|Un éclaireur de Dawnmarch sorti seul des terres désolées de l’est, trois saisons après que sa compagnie eut été déclarée perdue. Kael marque sa proie d’une flèche de soleil qui ne s’éteint jamais, et Maelis lit ces marques comme une carte de l’endroit où doivent tomber les étoiles.
+900|La douleur est un tambour. Grokka danse.
+901|Grokka a juré son sang au Pacte d’Umbral pour une seule raison~: on lui a promis les plus gros combats. Quand la rage le prend, ses blessures ne comptent plus et sa grande hache cesse de choisir ses cibles. Les survivants décrivent rarement deux fois le même orc.
+902|… Hm. Doucement, les petits. Les racines d’abord.
+903|Oldbark était un jeune arbre quand la Shardcrown était entière, et un géant gris quand elle se brisa. Il parle peu et bouge encore moins, mais quand il décide d’agir, la terre décide avec lui~: des racines jaillissent du plateau pour retenir ses ennemis pendant qu’une écorce neuve referme ses plaies.
+904|Frappe tant que ça rougeoie. Ça vaut pour l’acier comme pour les gens.
+905|La meilleure forgeuse de runes des Forteresses porte sa forge sur le dos et son caractère en bandoulière. Ses runes de garde se figent autour de ses alliés comme du fer qui refroidit et s’enflamment quand elles finissent par céder~: qui en brise une le regrette souvent.
+906|Ta force~? Ne t’inquiète pas. J’en prendrai grand soin.
+907|Chassée de la Tour grise pour avoir posé les mauvaises questions, Vexmora y a répondu toute seule, dans le noir. Elle vide ses victimes par un lien violet et garde ce qu’elle prend. Celles qu’elle achève ne restent pas toujours à terre~: certaines se relèvent en Dépouilles et se battent pour elle.
+908|Les étoiles sont patientes. Pas moi.
+909|Maelis est l’archimage de Dawnmarch depuis plus longtemps que n’ont vécu ses capitaines. Il étudie le ciel comme un général étudie une carte, et avec la marque de Kael pour viser, il peut faire tomber une constellation entière sur un seul ennemi.
+910|Ce qui reste d’un guerrier tombé quand la magie d’Umbral en a fini avec lui. Les Dépouilles ne sentent pas la douleur, n’ont pas de rancune et ne s’arrêtent pas.
+911|Tenez. La ligne. TENEZ.
+912|Tamsin était passeuse jusqu’à ce que les pillards brûlent son bac. Dawnmarch lui a donné une pique, un grand bouclier et une seule leçon~: elle n’en demandait pas plus. Elle n’a jamais reculé d’un pas au combat, et les recrues se battent mieux simplement parce qu’elle remarquerait leur fuite.
+913|Le repos est un privilège. Pas le tien.
+914|Personne ne se rappelle qui était Morrow avant le masque. Après chaque bataille, l’acolyte parcourt le champ avec une lanterne verte et pose à chaque mort la même question à voix basse. La plupart disent oui. La lanterne a de la place pour les autres.
+915|Reste dans ma lumière, et rien ne t’atteindra.
+916|Isolde a sorti du Fléau, dans son propre casque, un jeune plant de Sunroot mourant, et la forêt exauce ses prières depuis ce jour. Le sol qu’elle bénit le reste~: l’herbe pousse entre les dalles là où elle s’est tenue, même en hiver.
+917|Tu ne m’entendras pas. Tu ne me verras pas.
+918|Elderglade envoie des flèches à ses ennemis, et Ilyra à ceux qui ont donné les ordres. Elle passe d’une tache de lune à l’autre comme entre les pièces d’une même maison, toujours vers le plus faible, et elle ne s’arrête pas au premier.
+919|J’ai été chevalier. Je suis désormais la nuit que craignent les chevaliers.
+920|Ser Morvane avait juré de garder la Shardcrown au prix de sa vie, et il l’a fait. Ce qui s’est relevé ensuite a gardé l’armure et la fougue du cavalier, mais aucun des vœux. Il a connu le Roi creux quand le roi avait un visage, et il est le seul sur le Warhex à ne pas se demander ce qu’il y a sous la couronne.
+921|*bruit d’une porte de fourneau qui s’ouvre*
+922|Les Forteresses ont construit Cinderheart pour porter le minerai dans des tunnels trop chauds pour les nains. Il l’a fait pendant deux cents ans, puis un éclat de la Couronne est tombé dans son foyer et il s’est mis à avoir des opinions. Dagna lui parle. Elle assure qu’il écoute.
+923|J’ai dormi toute une ère. Réveillez-moi en douceur.
+924|Ce qu’Elderglade appelle sa colline du nord est le dos de Mossfang. Le Ver ancestral s’est couché avant que pousse le premier arbre et n’a vu aucune raison de se lever jusqu’à ce que la Couronne se brise avec un bruit franchement impoli. Son souffle est fait de pollen, de spores et de très vieux orages.
+925|À genoux devant l’enclume, ou forgé dessus.
+926|Thrain Deepforge porte la couronne des Forteresses parce qu’il l’a faite, et brandit l’enclume royale parce qu’aucun marteau ne lui a survécu. Il compte reforger lui-même la Shardcrown, correctement cette fois. Il a déjà relevé plusieurs défauts dans l’ouvrage d’origine.
+927|Il fut le dernier à porter la Shardcrown entière, et il la portait quand elle se brisa. Son cœur s’est arrêté, son royaume a gelé et sa cour gît sous la glace du lac du trône, mais les éclats enfoncés dans son heaume ne le laissent pas finir de mourir. Chaque Éclat que tu portes était à lui. Il les sent tous rentrer à la maison.
+928|Trois exemplaires d’un héros fusionnent en un héros deux étoiles, plus fort.
+929|Brannoc ne lance Lysa que si elle se tient à 2 cases ou moins de lui.
+930|La marque de Kael devient un Sceau quand Maelis est sur le plateau. Garde-les tous les deux en vie.
+931|L’or économisé rapporte des intérêts~: +1 par 10 pièces, jusqu’à +5 par manche.
+932|Les héros d’Elderglade se soignent quand ils ne bougent pas. Plante-les en première ligne.
+933|Avec quatre héros de Runeholt sur le plateau, leurs boucliers runiques s’enflamment quand ils prennent fin.
+934|Chaque ennemi tué par le Siphon d’âme se relève en Dépouille dans ton camp.
+935|Les combattants de première ligne vont dans la rangée la plus proche de l’ennemi~; archers et mages derrière.
+936|Appuie sur Espace pour combattre, D pour renouveler et F pour acheter de l’expérience.
+937|Les cases qui s’illuminent pendant un combat de boss montrent où tombera le prochain coup.
+938|Un boss clôt chaque cinquième manche. Le crâne au-dessus du plateau montre à quelle distance il est.
+939|Les Éclats de couronne durent toute la partie. Prends celui qui va à l’armée que tu as déjà.
+940|Thrain peut forger Cinderheart en Titan de lave. Garde-les à 3 cases ou moins, et ajoute Dagna pour une rune de garde.
+941|Isolde et Oldbark font pousser ensemble un arbre de lumière. Bats-toi dans son cercle.
+942|Vexmora et Morrow changent les Dépouilles en vague d’âmes. Amène Morvane et elle frappe 35~% plus fort.
+943|Le Roi creux ne quitte pas son trône~: si tu perds contre lui, tu peux réessayer tant qu’il te reste de la vie.
+944|À portée
+945|{0} est à {1} cases (max {2})
+947|Pas de limite de distance
+948|Se déclenche avec 2 Dépouilles sur le plateau
+949|Morvane amplifie la vague
+950|Dagna protège le Titan
+951|Cavaliers de Dawnmarch
+952|Patrouille de la Bannière solaire
+953|Avant-garde de l’expédition
+954|Pillards d’Umbral
+955|Bande des liés au Pacte
+956|Chœur creux
+957|Gardiens d’Elderglade
+958|Sentinelles de Bois-d’Épines
+959|Chasseurs du bosquet
+960|Boucliers de Runeholt
+961|Compagnie Deepforge
+962|Garde de l’Enclume
+963|Dépouilles relevées
+964|Nuée de Dépouilles
+965|Lecture de la liste des fichiers
+966|Construction du Warhex
+967|Peinture des héros
+968|{0}. Appuie sur Combat~!
+969|{0} d’intérêts
+970|{0} de série
+971|+{0} pièces d’or (dont {1})
+972|+{0} pièces d’or
+973|Place des héros sur ta moitié du Warhex
+974|Plateau plein~: monte de niveau pour aligner plus de {0} héros
+975|{0} vendu pour {1} pièces d’or
+976|Vendre pour {0}◉
+977|Grille de calibration affichée~: compare les centres des cases avec ton rendu Blender
+978|Grille de calibration masquée
+979|Démarrage impossible~: {0}. Sers le dossier en HTTP (npm start) et utilise un navigateur compatible WebGL.
+980|{0} rejoint ta bannière
+981|{0} passe à {1}
+982|Niveau {0}~: {0} héros sur le plateau
+983|Ta vie. Perds une manche et tu subis des dégâts.
+984|Or. Intérêts~: +1 par 10 en réserve (max 5).
+985|Série de victoires ou de défaites
+986|Vitesse du combat (S)
+987|Vitesse du combat~: ×{0}
+988|Comment jouer (H)
+989|Comment jouer
+990|Réglages et menu (Échap)
+991|Réglages et menu
+992|Traits
+993|Serments
+994|Place des héros sur ta moitié pour éveiller leurs traits.
+995|{0} attend sur le banc
+996|Il manque {0}
+997|Liés · à {0} cases ou moins
+998|Liés · toute distance
+999|Éclat de couronne
+1000|Serment
+1001|Déclencheur~:
+1002|{0} s de recharge
+1003|Niv.
+1004|Acheter 4 XP (F)
+1005|XP
+1006|Nouvelles offres (D)
+1007|Relancer
+1008|Lancer le combat (Espace)
+1009|Combat~!
+1010|Vendre pour <b></b> pièces d’or
+1011|Pas assez d’or
+1012|Ton banc est plein
+1013|Déjà au niveau maximum
+1014|Recrute d’abord un héros à la boutique
+1015|Exemplaires possédés
+1016|Boss
+1017|Touche un héros, puis une case pour le déplacer, ou fais-le glisser
+1018|Glisse pour placer · E ou dépose sur la boutique pour vendre
+1019|Acte {0}
+1020|Épreuve de la couronne {0}
+1021|Manche {0}
+1022|Le butin de guerre
+1023|{0} victoires
+1024|{0} défaites
+1025|{0} / {1} XP
+1026|Niveau max
+1027|/ {0} sur le plateau
+1028|Tombé
+1029|Termine d’abord le combat en cours
+1030|Recrute des héros à la boutique, fais-les glisser sur ta moitié du Warhex (les quatre rangées les plus proches de toi), puis appuie sur <b>Combat~!</b> Le combat est automatique. Traverse <b>quatre actes de cinq manches</b>~; chacun se termine par un boss, et il faut vaincre le Roi creux pour gagner.
+1031|<b>Trois exemplaires</b> d’un héros fusionnent en une version ★★ plus forte~; trois ★★ donnent ★★★.
+1032|<b>Traits</b>~: aligner 2 héros ou plus d’une même faction ou classe débloque des bonus (panneau de gauche).
+1033|<b>Éclats de couronne</b>~: après certaines manches et chaque boss, tu choisis une relique parmi trois. Chacune change le reste de la partie.
+1034|<b>Les boss</b> marquent les cases qu’ils vont frapper. Ils deviennent plus dangereux à mesure que leur vie baisse.
+1035|<b>Serments</b>~: certains héros se battent en duo. Un lien lumineux signifie que le serment est prêt~; un lien rouge en pointillé, qu’ils sont trop éloignés.
+1036|<b>Économie</b>~: +5 pièces d’or par manche, +1 par 10 pièces économisées (max +5), +1 pour une victoire, davantage pour une série.
+1037|<b>Sur écran tactile~:</b> touche un héros pour le sélectionner, puis une case ou une place du banc pour le déplacer (ou fais-le glisser). Touche une carte de la boutique pour acheter~; appuie longuement pour les détails. Touche un héros, un trait, un éclat ou un Serment pour en savoir plus.
+1038|Espace
+1039|Combattre
+1040|Vendre le héros pointé
+1041|Vitesse
+1042|Acheter
+1043|Grille
+1044|Aide
+1045|Voir la démonstration des Serments
+1046|Trois armées toutes prêtes, l’une après l’autre. Ta partie sauvegardée est conservée.
+1047|Boss vaincu
+1048|Victoire
+1049|Égalité
+1050|Défaite
+1051|champion
+1052|Il est toujours sur son trône. Reprends des forces et réessaie.
+1053|Un Éclat de couronne gît dans les ruines
+1054|Tu perds <b>{0}</b> de vie
+1055|Touche pour continuer
+1056|Clique pour continuer
+1057|Le Roi creux est tombé
+1058|Fin à l’acte {0} · {1}, manche {2}
+1059|La Couronne est entière
+1060|Ta bannière tombe
+1061|manches gagnées
+1062|vie restante
+1063|Serments prêtés
+1064|éclats obtenus
+1065|Épreuve de la couronne {0} débloquée~: {1}
+1066|Choisis-la sur l’écran titre.
+1067|Ta plus longue marche
+1068|Repartir en marche
+1069|Écran titre
+1070|{0} cases
+1071|Corps à corps
+1072|Continuer
+1073|Nouvelle partie
+1074|Quatre actes. Quatre boss. Une Couronne.
+1075|Épreuve plus facile
+1076|Épreuve plus difficile
+1077|Démonstration
+1078|Codex
+1079|Réglages
+1080|Comment jouer
+1081|Astuce
+1082|Un auto-battler original · Héros et champs de bataille modélisés dans Blender · v2.0
+1083|Épreuve {0}
+1084|Manche {0} · {1} de vie · {2} pièces d’or
+1085|Les épreuves précédentes s’appliquent aussi.
+1086|<b>{0}</b> marche
+1087|<b>{0}</b> marches
+1088|<b>{0}</b> couronne
+1089|<b>{0}</b> couronnes
+1090|manche la plus lointaine <b>{0}</b>
+1091|Impossible de charger cette partie
+1092|Abandonner la partie sauvegardée~?
+1093|Clique encore pour tout recommencer
+1094|Tous
+1095|Éclats de couronne
+1096|Compétence
+1097|{0} de mana
+1098|Pas de compétence~: les Dépouilles griffent simplement ce qui est le plus près.
+1099|or
+1100|Augmente à chaque acte
+1101|Les éclats sont proposés après les manches {0} et {1}. Chacun dure toute la partie.
+1102|Audio
+1103|Général
+1104|Combat
+1105|Interface
+1106|Ambiance
+1107|Activer ou couper tout le son
+1108|Graphismes
+1109|Qualité
+1110|Basse~: plus net sur téléphone, moins de particules
+1111|Jeu et confort
+1112|Tremblement de caméra
+1113|Chiffres de dégâts
+1114|Réduire les flashs
+1115|Flashs d’écran plus doux pour les yeux sensibles
+1116|Sauvegarder et revenir au titre
+1117|Chercher d’autres offres
+1118|La Couronne cède
+1119|Quelque chose brille dans la poussière
+1120|Prends un Éclat de couronne
+1121|Son pouvoir dure toute la partie.
+1122|Serment ennemi
+1123|Bataille de boules de neige~! Lance un combat et regarde.
+1124|Fin de la bataille de boules de neige
+1135|Échardes
+1136|Fragments
+1137|Couronnes
+1138|Déluge céleste et Sceau des étoiles filantes
+1139|Requiem creux et le Titan de lave
+1140|Sanctuaire de Sunroot contre le Roi creux
+1141|L’Éclat le consume
+1142|L’écorce se referme sur les plaies
+1143|Le cœur est ouvert
+1144|La couronne s’éveille
+1145|Le dernier hiver
+1146|Vie
+1147|Attaque
+1148|Vitesse d’attaque
+1149|Portée
+1150|Armure
+1151|Résistance magique
+1152|Mana
+1153|Auto
+1154|Haute
+1155|Basse
+1156|Bouclier
+1157|Dégâts
+1158|PV de la Dépouille
+1159|Soins
+1160|Amplification
+1161|Vit. d’attaque
+1162|Racines
+1163|Explosion
+1164|Multiplicateur
+1165|Brûlure
+1166|Étourdissement
+1167|repos
+1168|marche
+1169|attaque
+1170|compétence
+1171|mort
+1172|visée céleste
+1173|lancer céleste
+1174|incantation des étoiles
+1175|En décembre, la couronne de l’écran titre a froid. Donne-lui quelques petits coups.
+1176|Même le Roi creux possède une paire de moufles. Personne n’a osé lui en parler.

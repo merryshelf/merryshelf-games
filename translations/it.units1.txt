@@ -1,0 +1,374 @@
+0|Informazioni su Merryshelf: giochi gratuiti e guide
+1|Merryshelf è una piccola raccolta di giochi gratuiti per il browser, ognuno con la sua guida. Senza account e senza niente da installare.
+2|Chi siamo
+3|Informazioni su Merryshelf
+4|Principale
+5|Giochi
+6|Guide
+7|Lingua: Italiano
+8|Merryshelf è una piccola raccolta di giochi gratuiti da giocare nel browser. Non c’è niente da installare e nessun account da creare.
+9|Oggi sullo scaffale ci sono sei giochi: <1>Bus Balena</1>, un gioco di volo per bambini; <2>Il villaggio della piccola luce</2>, un villaggio di Natale innevato da esplorare; <3>Amici di gesso</3>, un rilassante gioco creativo; <4>Shardcrown: Warhex</4>, un auto-battler fantasy; <5>Tiny Wonder Toy Shop</5>, un negozio di giocattoli per imparare l’inglese da piccolissimi; e <6>Serpente dell’isola</6>, una versione rilassata del classico.
+10|Cosa puoi aspettarti
+11|<1>Niente intralci.</1> Premi Gioca e il gioco si apre, senza registrazione.
+12|<1>I tuoi progressi restano con te.</1> Le partite salvate restano nel tuo browser, non sui nostri server.
+13|<1>Attenzione ai bambini.</1> Bus Balena e Tiny Wonder Toy Shop non hanno pubblicità, né chat, né account.
+14|Come scriviamo le guide
+15|I numeri delle nostre guide, come le probabilità del negozio, le abilità degli eroi e i punti, vengono dalle regole dei giochi stessi. Quando un gioco cambia, aggiorniamo la sua guida.
+16|Contatti
+17|Hai trovato un problema o hai un’idea per un gioco? Scrivi a <1>hello@merryshelf.com</1>.
+18|Piè di pagina
+19|Tutti i giochi
+20|Privacy
+21|La piccola luce: un film di Natale disegnato dal vivo nel browser
+22|Un film di Natale animato e gratuito di 75 secondi. Una stella cadente illumina un villaggio innevato, disegnato dal vivo nel browser a tempo di musica.
+24|Un villaggio innevato di notte intorno a un alto albero di Natale illuminato, con una stella splendente in cima
+27|Posizione nel film
+28|Disattiva l’audio
+29|Schermo intero
+30|Questo film è disegnato con JavaScript. Attivalo nel browser per guardarlo.
+31|Un film di Natale di 75 secondi, disegnato dal vivo nel tuo browser. Attiva l’audio.
+33|C’è un lampo di luce intenso, al secondo 36.
+34|Ora entra anche tu
+35|Vola in questo villaggio e guarda tutto quello che contiene.
+36|La storia
+37|Nella notte più lunga dell’anno, una stella cade in un bosco innevato. Scivola fino a un villaggio buio e accende le lampade, una dopo l’altra.
+38|Com’è fatto
+39|Il film è fatto di codice. In questa pagina non c’è nessun video: è il tuo telefono o computer a disegnare ogni albero, lampada e fiocco di neve, a tempo di musica.
+40|La musica
+41|Nuovi arrangiamenti di «Carol of the Bells» di Mykola Leontovych, «We Wish You a Merry Christmas» e «Stille Nacht» di Franz Xaver Gruber. <1>Crediti completi</1>
+42|Se sembra sfocato
+43|Su un dispositivo più lento la pagina disegna un’immagine più morbida, per restare a tempo con la musica. Chiudere altre schede e app può aiutare.
+44|Qualcosa da giocare dopo
+49|Serpente dell’isola: gioco snake 3D gratuito e rilassante
+50|Il classico gioco del serpente su un’isola 3D piena di sole, in versione relax: il serpente si allontana da solo dai muri.
+51|Arcade
+52|Browser web
+53|Il mio record viene salvato?
+54|Resta finché non chiudi o ricarichi la pagina.
+55|È adatto a chi inizia?
+56|Sì. Puoi giocare con calma e lasciare che sia il serpente a schivare.
+57|Un lungo serpente a righe con un cappellino da festa insegue le ciliegie accanto a una spiaggia
+58|Gioca ora
+59|Si carica in un attimo, meno di 1 MB. Funziona su telefono e computer.
+61|Sul telefono, tocca il lato sinistro o destro dello schermo per girare, oppure scorri con il dito.
+62|Sul computer, usa le frecce o i tasti W, A, S e D.
+63|Mangia frutta e dolcetti per fare punti e crescere. I dolcetti più grandi valgono di più.
+64|Il serpente accelera man mano che i punti salgono.
+65|Il gioco
+66|Se stai per sbattere contro il recinto o la tua coda, il serpente schiva per te. Il round finisce solo quando non c’è più dove girare, quindi la sfida è diventare più lunghi possibile prima che l’isola si riempia di serpente.
+67|Domande
+68|Quanto costa
+69|Niente. Serpente dell’isola è gratuito, funziona nel browser e non richiede un account.
+70|Punti per ogni dolcetto
+71|Cibo
+72|Punti
+73|Mela
+74|Arancia
+75|Banana
+76|Ciliegie
+77|Ciambella
+78|Ananas
+79|Cupcake
+80|Anguria
+81|Il serpente cresce dello stesso numero di caselle.
+82|Quanto diventa veloce?
+83|L’isola è di 40 per 40 caselle. Il serpente parte a circa tre caselle al secondo e accelera un po’ ogni sei punti. Raggiunge la velocità massima, circa sei caselle al secondo, a 102 punti.
+84|Altri giochi
+85|Il villaggio della piccola luce: gioco di Natale 3D gratuito
+86|Un gioco di Natale 3D gratuito. Sei la piccola luce in un villaggio buio e innevato. Vola dove vuoi, sveglia lampade e case e guarda tutto da vicino.
+87|Esplorazione, simulazione
+88|Posso perdere?
+89|No. Non c’è un timer, non ci sono punti e non c’è niente da cui scappare.
+90|Il mio villaggio viene salvato?
+91|Sì, nel browser in cui giochi, su quel dispositivo. Dall’elenco puoi spegnere tutte le luci e ricominciare.
+92|È il villaggio del film?
+93|Sì. È il villaggio di La piccola luce, il nostro film di Natale. Puoi giocare anche senza averlo visto prima.
+94|Una strada del villaggio innevata e illuminata dai lampioni, di notte, che porta a un alto albero di Natale acceso con una stella in cima
+95|Si carica in un attimo, circa 1 MB. Funziona su telefono e computer. Con audio.
+96|Sul telefono, spingi la levetta per volare e trascina in qualsiasi altro punto per guardarti intorno. Sul computer, usa W, A, S e D e trascina con il mouse.
+97|Avvicinati a una lampada, a una casa o al treno per svegliarli.
+98|Tocca qualsiasi cosa per raggiungerla: una casa, il pupazzo di neve, un abitante, la torre dell’orologio, la luna. Trascina per girarla e pizzica o scorri per lo zoom.
+99|Entra in una casa e tocca gli oggetti nella stanza per vederli da vicino.
+100|Sveglia 24 luci, poi vola fino al grande albero nella piazza.
+101|Il villaggio ha dieci case, e ognuna ha la sua stanza, dal panificio allo studio di chi guarda le stelle. In ogni stanza è nascosta una stellina, e trovarle tutte e dieci cambia la tua luce. Ci sono 32 cose da svegliare, un treno che gira intorno al villaggio, un laghetto ghiacciato e un mondo fuori dal vetro, perché tutto il villaggio sta dentro una palla di vetro con la neve. Il pulsante con quattro quadrati apre un elenco di tutto, così puoi andare subito a quello che vuoi vedere.
+102|Niente. Il villaggio della piccola luce è gratuito, funziona nel browser e non richiede un account.
+103|Guarda il film
+104|<1>La piccola luce</1> è un film di Natale di 75 secondi ambientato nello stesso villaggio. Anche questo è disegnato dal vivo nel tuo browser.
+105|Amici di gesso: tutti i 12 animali e idee per dipingerli
+106|Scopri i dodici animali di Amici di gesso, quale forma di gesso nasconde quale animale e un’idea per dipingere ciascuno.
+107|Tutti i 12 animali e consigli di pittura
+108|I 12 amici di gesso e come dipingerli
+109|Aggiornato il <1>25 dicembre 2026</1>
+110|In Amici di gesso ci sono <1>dodici animali</1> da trovare: T. rex, cucciolo, porcellino, coniglietto, gattino, orsacchiotto, volpe, pinguino, gufo, elefante, tartaruga e draghetto. I nuovi kit portano prima gli animali che non hai ancora trovato: se liberi ogni kit, li incontrerai tutti e dodici in dodici kit.
+111|Tutti e dodici gli amici, con un’idea per dipingere ciascuno
+112|Statuina dipinta di T. rex
+114|Le righe sulla schiena lo fanno sembrare feroce. Prova i colori Foresta.
+115|Statuina dipinta di un cucciolo
+117|Dipingi un orecchio o una macchia sull’occhio più scuri del resto. La medaglietta sta bene metallizzata.
+118|Statuina dipinta di un porcellino
+120|Un rosa tenue dappertutto, poi un rosa più chiaro sulle guance. Lucido sembra un salvadanaio.
+121|Statuina dipinta di un coniglietto
+123|Marrone chiaro con le zampe bianche, oppure tutto pastello. Riempi di rosa l’interno delle orecchie.
+124|Statuina dipinta di un gattino
+126|Righe sulla schiena e sulla coda, bianco sul petto. Dai al campanellino una finitura metallizzata.
+127|Statuina dipinta di un orsacchiotto
+129|Marrone caldo con il muso più chiaro. Tamponando con la spugna il pelo sembra soffice.
+130|Statuina dipinta di una volpe
+132|Arancione con calzini scuri e la punta della coda bianca. L’arancione giusto è nei colori Fauna selvatica.
+133|Statuina dipinta di un pinguino
+135|Il blu scuro al posto del nero è più morbido. Fai la sciarpa a righe.
+136|Statuina dipinta di un gufo
+138|I puntini sul petto sembrano piume.
+139|Statuina dipinta di un elefante
+141|Grigio-azzurro con l’interno delle orecchie rosa. Le guance rosa sono il tocco finale.
+142|Statuina dipinta di una tartaruga
+144|Riempi le placche del guscio di un colore e gli spazi di uno più chiaro, poi rendi lucido il guscio.
+145|Statuina dipinta di un draghetto
+147|Il classico è verde con la pancia chiara. Prova il colore che si illumina al buio sulla membrana delle ali, poi accendi la luce della sera.
+148|Si può indovinare l’animale dal gesso?
+149|In parte. La forma del blocco è un indizio.
+150|Forma del gesso
+151|Potrebbe essere
+152|Uovo
+153|Pinguino, gufo, draghetto
+154|Masso
+155|T. rex, tartaruga
+156|Mattone
+157|Cucciolo, porcellino, coniglietto, gattino, orsacchiotto, volpe, elefante
+158|Gli strumenti per dipingere
+159|Strumento
+160|A cosa serve
+161|Tasto
+163|Colora un’intera parte in una volta, come un orecchio o una zampa
+165|Pittura libera in tre dimensioni
+167|Colore morbido, tamponato, in tre dimensioni
+169|Stella, cuore, fiore, punto, anello, luna, zampa e scintilla
+171|Toglie il colore
+172|Il colore può essere in tinta unita, sfumato, a macchie, a righe, a puntini o a quadretti. Ci sono cinque finiture: opaca, lucida, metallizzata, glitter e luminosa al buio. Ci sono dieci set da dodici colori ciascuno: Classico, Fauna selvatica, Pastello, Foresta, Oceano, Tramonto, Caramella, Autunno, Gioiello e Galassia.
+173|Consigli per dipingere
+174|Inizia con «Riempi una parte» per le zone grandi, poi aggiungi i dettagli con un pennello piccolo.
+175|«Sorprendimi» ti dà una combinazione completa di colori con un tocco. Usala come punto di partenza e cambia quello che vuoi.
+176|Attiva lo specchio per dipingere entrambi i lati insieme.
+177|Ogni finitura riflette la luce a modo suo: gira il tuo amico prima di decidere.
+178|Per vedere bene il colore luminoso al buio, passa alla luce della sera con il pulsante della lampada.
+179|Scorciatoie da tastiera
+180|Azione
+181|Frecce
+182|Girare l’amico
+183|+ e -
+184|Zoom
+185|Da 1 a 5
+186|Scegliere uno strumento
+187|Virgola e punto
+188|Passare da una parte all’altra
+189|Invio
+190|Dipingere la parte scelta
+191|Ctrl o Cmd + Z
+193|Posso ridipingere un amico finito?
+194|Sì. Apri il tuo scaffale, scegli l’amico e premi «Dipingi ancora».
+195|Posso salvare un’immagine del mio amico?
+196|Sì. Premi «Foto», poi «Salva la foto».
+197|Vuoi giocare?
+198|Un rilassante gioco creativo in 3D per il browser, senza timer. Apri un kit a sorpresa, rompi il gesso, trova l’animaletto all’interno e dipingilo a mano.
+199|Gioca ad Amici di gesso
+200|Informazioni su Amici di gesso
+201|Amici di gesso: gioco gratuito per scavare e dipingere
+202|Simulazione, creatività
+203|Si può perdere?
+204|No. Non ci sono timer né punti. È fatto per rilassarsi.
+205|I miei amici vengono salvati?
+206|Sì, nel browser in cui giochi, su quel dispositivo. Se cancelli i dati del browser, spariscono.
+207|Statuina di un draghetto dipinta a metà su un tavolo da lavoro
+208|Carica circa 2 MB. Funziona su telefono e computer.
+209|Tocca la scatola per aprire il tuo kit.
+210|Tocca il gesso per scheggiarlo finché l’animale non è libero.
+211|Strofina via la polvere, oppure premi «Soffia via la polvere».
+212|Dipingi con pennelli, spugne, timbri e motivi. Il colore può essere lucido, metallizzato, glitterato o luminoso al buio.
+213|Dai un nome al tuo amico e fagli una foto. Poi ti aspetta sullo scaffale, e puoi ridipingerlo quando vuoi.
+214|Ci sono dodici animali da trovare: T. rex, cucciolo, porcellino, coniglietto, gattino, orsacchiotto, volpe, pinguino, gufo, elefante, tartaruga e draghetto. Ogni nuovo kit è una sorpresa, e porta prima gli animali che non hai ancora trovato. Puoi lavorare con la luce del giorno o della lampada.
+215|Niente. Amici di gesso è gratuito, funziona nel browser e non richiede un account.
+216|Guide di Amici di gesso
+217|Combo di Shardcrown: Giuramenti e Frammenti della Corona
+218|Le cinque combo dei Giuramenti in Shardcrown: Warhex, come attivarle una per una e cosa fanno i ventuno Frammenti della Corona.
+219|Giuramenti e Frammenti della Corona
+220|Combo e reliquie di Shardcrown
+221|Shardcrown ha <1>cinque Giuramenti</1>, attacchi combinati di certi eroi, e <2>ventuno Frammenti della Corona</2>, reliquie che scegli durante una partita.
+222|Una linea luminosa tra due eroi sulla scacchiera indica che il loro Giuramento è pronto. Una linea rossa tratteggiata indica che sono troppo lontani.
+223|Tutti e cinque i Giuramenti
+225|<1>Eroi:</1> Brannoc e Lysa. <2>Come attivarlo:</2> Brannoc lancia la sua abilità con Lysa entro 2 caselle.
+228|<1>Eroi:</1> Kael e Maelis. <2>Come attivarlo:</2> Maelis lancia la sua abilità finché il Sigillo di Kael è attivo.
+231|<1>Eroi:</1> Vexmora e Morrow, ancora più forti con Morvane. <2>Come attivarlo:</2> Morrow apre con una Spoglia; Vexmora lancia la sua abilità con 2 o più vive.
+234|<1>Eroi:</1> Isolde e Oldbark. <2>Come attivarlo:</2> Isolde lancia la sua abilità con Oldbark entro 2 caselle.
+235|Un albero di luce cresce intorno a Oldbark: gli alleati all’interno si curano e subiscono il 30% di danni in meno per 6 secondi, i nemici sono immobilizzati e bruciano.
+237|<1>Eroi:</1> Thrain e Cinderheart, ancora più forti con Dagna. <2>Come attivarlo:</2> Thrain lancia la sua abilità con Cinderheart entro 3 caselle.
+238|Tre colpi di martello riforgiano Cinderheart in un Titano Fuso per 8 secondi: enorme, con uno scudo, e ogni pugno schizza fuoco. Dagna aggiunge una protezione.
+239|Qual è il Giuramento più facile?
+240|Raffica dal cielo. Brannoc e Lysa costano 2 oro in tutto, quindi puoi averlo già nel primo round. Gli altri costano di più:
+242|Oro per gli eroi necessari
+243|Quando scegli un Frammento della Corona
+244|Scegli dopo i round 1, 3, 5, 8, 10, 13, 15 e 18. Ogni volta vedi tre frammenti e ne tieni uno, che dura fino alla fine della partita. Una volta puoi cambiare un’offerta con una nuova, per 4 oro. Il tipo più forte, le Corone, appare solo dopo i boss e dopo il round 18.
+246|Frammento
+247|Cosa fa
+253|I tuoi eroi ottengono +14% salute massima.
+268|I nemici sono infreddoliti per i primi 6 secondi: −35% velocità d’attacco.
+272|Ogni 5º attacco di un eroe scatena un fulmine a catena su 3 nemici: 70/110/160/220 danni magici.
+274|Il tuo primo eroe a cadere in ogni battaglia si rialza con il 50% della salute.
+278|Chi attacca in mischia subisce 28/45/65/90 danni magici ogni volta che colpisce i tuoi eroi.
+280|Gli eroi nella tua prima fila iniziano con uno scudo pari al 35% della salute massima per 8 secondi.
+285|Il tuo eroe più prezioso combatte con +60% salute, +50% danni d’attacco e +50 Potere magico.
+287|Ogni volta che cade un nemico, i tuoi eroi ottengono +10% danni d’attacco e +12 Potere magico, e si curano del 6% della salute massima.
+289|Ogni 5 secondi tre stelle colpiscono nemici a caso: 160/240/340/470 danni magici nel raggio di 1 casella.
+291|All’inizio della battaglia l’unità nemica più forte resta congelata per 3,5 secondi e i tuoi eroi subiscono il 25% di danni in meno per 8 secondi.
+292|Quando un effetto mostra quattro numeri, valgono per gli atti da uno a quattro.
+293|Quale Frammento della Corona aiuta i Giuramenti?
+294|Giuramento riecheggiante. Li fa ricaricare il 40% più in fretta e infliggere il 25% di danni in più.
+295|Posso avere due volte lo stesso frammento?
+296|No. Non ti viene mai offerto un frammento che hai già.
+297|Un auto-battler fantasy gratuito per una persona, senza download. Recluta tra 16 eroi di 4 fazioni, schierali su una scacchiera esagonale e affronta 20 round.
+298|Gioca a Shardcrown: Warhex
+299|Guida per chi inizia
+300|Come vincere la tua prima partita a Shardcrown: Warhex. Cosa comprare per primo, come funzionano oro e interessi, probabilità del negozio e cosa fa ogni boss.
+301|Tutti i 16 eroi
+302|Tutti gli eroi di Shardcrown: Warhex con costo, classe e abilità, più i bonus di fazioni e classi per costruire una squadra.
+303|Informazioni su Shardcrown: Warhex
+304|Guida a Shardcrown: oro, livelli, negozio e boss
+305|Shardcrown: guida per chi inizia
+306|In breve: <1>compra per primi Brannoc e Lysa</1> e mettili a non più di due caselle l’uno dall’altra, risparmia fino a 50 oro per gli interessi e spendi in livelli quando il negozio smette di offrirti ciò che ti serve.
+307|Inizi una partita con 8 oro, 100 di salute e una squadra di due. Una partita ha venti round in quattro atti, e ogni atto finisce con un boss.
+308|Un buon primo round
+309|Brannoc e Lysa costano 1 oro ciascuno, e insieme hanno un Giuramento, un attacco combinato chiamato Raffica dal cielo. Funziona quando Brannoc usa la sua abilità con Lysa entro due caselle. Metti Brannoc davanti, perché è fatto per incassare, e Lysa dietro di lui, perché tira fino a quattro caselle di distanza.
+310|Se il negozio non li mostra, un eroe da prima linea con uno a distanza dietro è comunque un inizio sicuro.
+311|Come funziona l’oro
+312|Fonte
+313|Oro a ogni round
+314|Entrata base
+315|Interesse
+316|+1 ogni 10 oro risparmiati, fino a +5
+317|Serie
+318|+1 con due vittorie o sconfitte di fila, +2 con quattro, +3 con sei
+319|Vincere il combattimento
+320|Le nuove offerte del negozio costano 2 oro. Gli interessi smettono di crescere a 50 oro, quindi risparmiare di più non rende nulla.
+321|Livelli e dimensione della squadra
+322|Il tuo livello è il numero di eroi che puoi schierare. Ottieni 2 esperienza a ogni round, e con 4 oro ne compri altri 4. Il livello più alto è 9.
+323|Per arrivare al livello
+324|Esperienza necessaria
+325|Probabilità del negozio per livello
+326|I livelli più alti mostrano eroi più costosi. Questa è la probabilità per ogni posto del negozio.
+327|Livello
+328|1 oro
+329|2 oro
+330|3 oro
+331|4 oro
+332|5 oro
+333|I quattro boss
+334|Round
+336|A cosa fare attenzione
+338|Pesta il terreno dove i tuoi eroi sono più vicini tra loro: 150 danni e 0,9 secondi di stordimento. Sotto metà salute attacca e pesta più in fretta.
+345|I boss segnano le caselle che stanno per colpire, quindi allargare la squadra aiuta soprattutto contro Grokka, che mira dove i tuoi eroi sono più vicini tra loro.
+346|Cosa succede quando perdi un round
+347|Perdi salute: 2, più 2 per ogni nemico ancora in piedi (fino a otto), più 1 ogni due round raggiunti, e altri 5 contro un boss. Un brutto scontro non chiude una partita in salute. Uno scontro che supera i 30 secondi diventa più letale per entrambi.
+348|Prove della Corona
+349|Battere il Re Vuoto sblocca versioni più difficili della partita, una alla volta. Le regole si sommano: ogni prova porta con sé anche le precedenti.
+350|Prova
+351|Regola
+352|I. Inverno duro
+354|II. Denti più affilati
+356|III. Guardia reale
+358|IV. Vecchie ferite
+360|V. L’ultimo Giuramento
+362|Quanto dura una partita?
+363|Venti round in quattro atti da cinque. La partita viene salvata nel browser, così puoi fermarti e continuare più tardi.
+364|Meglio risparmiare o spendere l’oro?
+365|Risparmia fino a 50 oro quando vinci, perché ti rende 5 in più a ogni round. Spendi quando perdi salute.
+366|Cosa compro per primo?
+367|Brannoc e Lysa. Costano 1 oro ciascuno e insieme possono usare un Giuramento.
+368|Eroi di Shardcrown: tutti i 16 con costi, classi e abilità
+369|Tutti i 16 eroi di Shardcrown
+370|Shardcrown: Warhex ha <1>sedici eroi</1> in quattro fazioni: Dawnmarch, Umbral, Elderglade e Runeholt. Ognuno costa da 1 a 5 oro e appartiene a una o due di sei classi.
+371|Tre copie di un eroe si fondono in una versione a due stelle, e tre di quelle ne fanno una a tre stelle. Quando un’abilità mostra tre numeri, valgono per una, due e tre stelle.
+373|<1>Due eroi:</1> Gli alleati adiacenti a un eroe di Dawnmarch ottengono +20 Armatura e Resistenza magica. <2>Quattro eroi:</2> +45 Armatura e Resistenza magica; gli eroi di Dawnmarch ottengono +15% velocità d’attacco.
+374|Tamsin Hale, picchiera di Dawnmarch
+376|1 oro, Avanguardia. Tank in prima linea.
+377|<1>Tenere la linea:</1> Ottiene uno scudo di 250/375/600 per 4 secondi e provoca i nemici entro 2 caselle per 2,5 secondi.
+378|Kael Duskryn, ramingo errante
+380|2 oro, Ramingo. Tiratore.
+381|<1>Marchio del cacciatore:</1> Un colpo perforante al nemico più prezioso: 220/330/520 danni fisici. Lo marchia per 6 secondi, così subisce +20/25/30% danni.
+382|Ser Isolde Dawnbrand, paladina radiosa
+384|3 oro, Avanguardia e Mistico. Guaritrice in prima linea.
+385|<1>Consacrazione:</1> Consacra un’area di raggio 2 per 4 secondi: gli alleati recuperano 40/62/105 al secondo, i nemici subiscono 44/66/115 danni magici al secondo.
+386|Maelis il Grigio, Arcimago Grigio
+388|4 oro, Arcanista. Incantatore.
+389|<1>Sbarramento arcano:</1> 6 dardi arcani divisi tra i nemici entro 2 caselle dal bersaglio attuale: 115/172/460 danni magici ciascuno.
+391|<1>Due eroi:</1> Gli eroi Umbral si curano del 15% dei danni inflitti. <2>Quattro eroi:</2> 30% di cura; ogni nemico ucciso risveglia una Spoglia alleata (max 3).
+392|Morrow, accolito delle tombe
+394|1 oro, Mistico. Evocatore.
+395|<1>Risveglia Spoglia:</1> Risveglia una Spoglia con 400/600/950 di salute accanto al nemico più vicino e cura l’alleato più ferito di 120/180/280.
+396|Grokka Bloodsworn, berserker orco
+398|2 oro, Berserker. Picchiatore.
+399|<1>Furia di sangue:</1> Per 5 secondi ottiene +60/80/120% velocità d’attacco e i suoi attacchi colpiscono tutti i nemici adiacenti al bersaglio per il 50% dei danni.
+400|Vexmora, strega dell’ombra
+402|3 oro, Arcanista. Incantatrice.
+403|<1>Sifone d’anime:</1> Canalizza per 2 secondi sul bersaglio: 520/780/1300 danni magici, e si cura del 50% di essi. Un bersaglio ucciso dal sifone risorge come Spoglia alleata.
+404|Ser Morvane, il Cavaliere d’ombra
+406|4 oro, Berserker e Ombra. Picchiatore.
+407|<1>Carica dello spergiuro:</1> Carica attraverso il nemico più lontano entro 4 caselle: 350/525/1300 danni fisici a tutti i nemici sulla linea; ottiene uno scudo pari al 40% dei danni inflitti.
+409|<1>Due eroi:</1> Gli eroi di Elderglade fermi da 2 secondi recuperano il 2% della salute massima al secondo. <2>Quattro eroi:</2> 4% al secondo, più +20% velocità d’attacco finché restano radicati.
+410|Lysa Thornwhisper, arciera elfa dei boschi
+412|1 oro, Ramingo. Tiratrice.
+413|<1>Raffica di spine:</1> Scocca una freccia a ciascuno dei 3 nemici più vicini: 140/210/330 danni fisici.
+414|Oldbark, guardiano arboreo
+416|2 oro, Avanguardia. Tank in prima linea.
+417|<1>Radici avvolgenti:</1> Immobilizza i nemici entro 2 caselle per 1,5/2/2,5 secondi e si cura di 250/375/600 in 3 secondi.
+418|Ilyra Moonshade, cacciatrice della radura
+420|3 oro, Ramingo e Ombra. Assassina.
+421|<1>Balzo al chiaro di luna:</1> Appare accanto al nemico con meno salute entro 4 caselle e colpisce per 275/300/375% dei danni d’attacco; se lo uccide, balza subito di nuovo.
+422|Mossfang, il Dragone Antico
+424|5 oro, Arcanista. Incantatore leggendario.
+425|<1>Tempesta di spore:</1> Un cono di 3 caselle: 550/850/4000 danni magici, immobilizza per 1,5 secondi e cura di 200/300/1500 gli alleati nel cono. Passiva: una volta sotto il 30% di salute, è invulnerabile per 2 secondi e si cura del 30%.
+427|<1>Due eroi:</1> La prima volta sotto il 50% di salute: uno scudo runico pari al 25% della salute massima per 4 secondi. <2>Quattro eroi:</2> Scudo del 45%; quando finisce esplode: 150 danni magici ai nemici adiacenti.
+428|Brannoc Stoutaxe, nano delle colline con l’ascia
+430|<1>Fendente tellurico:</1> Colpisce il terreno: 150/225/360 danni fisici ai nemici adiacenti e +30 Armatura per 4 secondi.
+431|Dagna Emberbraid, fabbro di rune
+433|2 oro, Mistico. Supporto.
+434|<1>Runa di protezione:</1> Protegge i 2 alleati con meno salute con uno scudo di 220/330/520 per 4 secondi; quando finisce, ogni scudo esplode: 100/150/240 danni magici ai nemici adiacenti.
+435|Cinderheart, golem di fiamma
+437|4 oro, Avanguardia. Tank in prima linea.
+438|<1>Nucleo di magma:</1> Erutta: 250/400/1000 danni magici entro 2 caselle, bruciatura di 30/45/120 al secondo per 4 secondi e 25% di danni subiti in meno per 4 secondi.
+439|Thrain Deepforge, il Re dell’Incudine
+441|5 oro, Avanguardia e Berserker. Picchiatore leggendario.
+442|<1>Verdetto degli abissi:</1> Balza sulla casella che colpisce più nemici: 420/650/4000 danni fisici nel raggio di 1 casella e 1,75/2/4 secondi di stordimento.
+443|Bonus di classe
+444|Eroi diversi della stessa classe contano per il suo bonus. Due copie dello stesso eroe contano una volta sola.
+445|Classe
+446|Eroi necessari
+447|Bonus
+449|Le Avanguardie ottengono +25 Armatura e Resistenza magica; +55 Armatura e Resistenza magica; +100 Armatura e Resistenza magica
+451|Ogni attacco dà +6% velocità d’attacco (si accumula 8 volte); +12% per attacco
+453|Tutti gli alleati +15 Potere magico, gli Arcanisti +30; tutti gli alleati +30 Potere magico, gli Arcanisti +60
+455|Sotto il 50% di salute: +40% velocità d’attacco e 10% di cura dai danni; +80% velocità d’attacco e 20% di cura
+457|Tutti gli alleati +15 Resistenza magica e +2 mana al secondo; +30 Resistenza magica e +4 mana al secondo
+459|All’inizio del combattimento le Ombre balzano nella fila posteriore nemica e ottengono +30% probabilità di critico per 4 secondi
+460|Quali eroi costano meno?
+461|Tamsin Hale, Brannoc Stoutaxe, Lysa Thornwhisper e Morrow costano 1 oro ciascuno.
+462|Quali eroi costano di più?
+463|Mossfang e Thrain Deepforge costano 5 oro. Prima del livello 8 appaiono raramente nel negozio.
+464|Posso reclutare il Re Vuoto?
+465|No. È il boss finale e non viene mai venduto nel negozio.
+466|Shardcrown: Warhex, auto-battler esagonale gratuito nel browser
+467|Strategia, auto-battler
+468|È un gioco di auto chess?
+469|È della stessa famiglia: scegli e disponi la squadra, e il combattimento è automatico. Giochi da solo contro il gioco, non contro altre persone.
+470|Posso fermarmi e continuare più tardi?
+471|Sì. La partita viene salvata nel browser in cui giochi, su quel dispositivo.
+472|Ci sono scorciatoie da tastiera?
+473|Spazio inizia il combattimento, D rinnova il negozio, F compra esperienza, E vende l’eroe sotto il puntatore e S cambia la velocità.
+474|Gli eroi di Shardcrown riuniti intorno al Re Vuoto
+475|Carica circa 20 MB, meglio con il Wi-Fi. Funziona su telefono e computer.
+476|Compra eroi dal negozio e trascinali nella tua metà della scacchiera.
+477|Premi Lotta! La battaglia si svolge da sola.
+478|Tre copie di un eroe si fondono in uno più forte.
+479|Schiera due o più eroi della stessa fazione o classe per sbloccare i bonus dei tratti.
+480|Dopo alcuni round e dopo ogni boss, scegli uno di tre Frammenti della Corona, reliquie che cambiano il resto della partita.
+481|Una partita ha quattro atti da cinque round, e ogni atto finisce con un boss: Grokka il Divoraframmenti, il Boscomarcio, la Forgia Scatenata e il Re Vuoto. Ci sono sedici eroi in quattro fazioni. Alcuni eroi si sono giurati fedeltà, e questi Giuramenti sono cinque, ognuno con il suo attacco combinato.
+482|Niente. Shardcrown: Warhex è gratuito, funziona nel browser e non richiede un account.
+483|Guide di Shardcrown: Warhex

@@ -1,0 +1,9 @@
+İnek;Domuz;Koyun;Ördek;Kedi;Köpek;Kurbağa;Fare;Aslan;Civciv;Tavşan;Salyangoz;Zürafa;Fil;Kaplan;Maymun;Panda;Ayı;Kutup ayısı;Koala;Tembel hayvan;Kapibara;Flamingo;Papağan;Baykuş;Balina;Ahtapot;Kaplumbağa;Penguen;Dinozor;Tek boynuzlu at
+Kimin boynu uzun?;Zürafanın;Kimin kulakları büyük, burnu uzun?;Filin;Kimin sekiz kolu var?;Ahtapotun;Kimin kabuğu sert?;Kaplumbağanın;Kim denizde yaşar?;Balina;Kim uçabilir?;Papağan;Tavşanlar ne yemeyi sever?;Havuç
+Davul;Ksilofon;Piyano;Gitar;Müzik kutusu;Bloklar;Şekil kutusu;Halkalar;İç içe ayılar;Abaküs;Pastel boya;Yerküre;Teleskop;Çaydanlık;Yazarkasa;Bebek;Bebek evi;Ev;Kale;Ahır;Garaj;Dağ;Şövalye;Viking;Büyücü;Robot;Top;Futbol topu;Uçurtma;Kova;Topaç;Zıpzıp tavşan;Sallanan at;Hediye;Sürpriz top;Oyuncak makinesi;Kar küresi;Yıldız;Kavanoz;Havuç;Domates;Çilek;Peynir;Hamburger;Dondurma;Kup dondurma;Donut;Cupcake;Doğum günü pastası
+gürültülü;sessiz;hızlı;yavaş;büyük;küçük;üstünde;altında;lütfen;teşekkür ederim;merhaba;zıplamak;dönmek;uçmak;kazmak;İçinde ne var?;tatlı;soğuk;yuvarlak;nam
+İtfaiye arabası;Tren;Araba robot;Zürafa nerede?;Yeşil kamyon nerede?;Kimin boynu uzun?;Üç ördek!;Çok yaklaştın!
+Araba;Yarış arabası;Polis arabası;Taksi;Kamyon;Cip;Traktör;Kepçe;Motosiklet;Scooter;Üç tekerlekli bisiklet;Vagon;Tekne;Yelkenli;Denizaltı;Helikopter;Uçak;Roket
+kırmızı;turuncu;sarı;yeşil;mavi;mor;pembe;camgöbeği;kahverengi;siyah;beyaz;gri;daire;kare;üçgen;orta;baş;gözler;kulak;burun;kol;bacak;ayak;göbek;kanat;kuyruk
+Sıcak hava balonu;Uçak robot;İtfaiye robotu;Kepçe robot
+Hangisi bip, bip der?;Araba;Hangisi çuf, çuf der?;Tren;Hangisi vın, vın der?;Motosiklet;Neyin iki tekerleği var?;Scooter’ın;Neyin üç tekerleği var?;Üç tekerlekli bisikletin;Neyin dört tekerleği var?;Ne büyük çukurlar kazar?;Kepçe;Ne aya uçar?;Roket

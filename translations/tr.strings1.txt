@@ -1,0 +1,629 @@
+0|Yılın en uzun gecesinde,
+1|gökten küçük bir ışık düştü.
+2|Karanlıkta bekleyen bir köy buldu.
+3|Mutlu/Noeller
+4|Birinin küçük ışığı olman dileğiyle.
+5|Bir saniye…
+6|Bu tarayıcı filmi çizemedi. Lütfen Safari, Chrome, Edge veya Firefox’un en yeni sürümünü dene.
+7|Sahne hazırlanıyor…
+8|Oynat
+9|Duraklat
+10|Tekrar izle
+11|Müzik yükleniyor…
+12|Müzik yüklenemedi. Lütfen bağlantını kontrol et.
+13|Tekrar dene
+14|Küçük Işık
+15|Sana küçük bir Noel filmi
+16|Bağlantı kopyalandı
+17|Bu bağlantıyı kopyala: {0}
+18|Kapat
+19|Aç
+20|Noel sürprizlerini kapat
+21|Noel sürprizlerini aç
+22|Altısını da buldun. Mutlu Noeller!
+23|Bulduğun: {0}/6.
+24|Işık dizisini yakmak için altısını da bul.
+25|Ada Yılanı
+26|Puan
+27|Rekor
+28|Adaya hoş geldin
+29|Dönmek için sola veya sağa dokun. Yılan duvarlardan kendi kaçar.
+30|Oyuna başla
+31|Rahat mod: yılan duvarlardan ve kuyruğundan kendi kaçar.
+32|NAM!
+33|Nam nam nam!
+34|Hap!
+35|Mmm, çok lezzetli!
+36|Biraz daha!
+37|Hıçkırık!
+38|Nefis!
+39|Güm! Çit kazandı.
+40|O çit de nereden çıktı!
+41|Plaj günü bitti. Çite çarptın!
+42|Ah! Çitler can yakar.
+43|Kendi kuyruğunu yemeye kalktın!
+44|Yılan yılana karşı. Yılan kaybetti.
+45|Şey... o senin kuyruğundu.
+46|Kendini yedin. Acemilik işte.
+47|3D kullanılamıyor
+48|Bu cihaz WebGL çalıştıramıyor.
+49|😅 Oh be! Kurtuldun!
+50|😬 Vay, kıl payı!
+51|🙈 Az kalsın!
+52|😎 Ne kıvraklık!
+53|GARK!
+54|{0} puan aldın. Yeni rekor!
+55|{0} puan aldın.
+56|Baştan başla
+57|❄️ Kar tatili!
+58|Kar tatili! Artık bir baston şekersin.
+59|Noel sırrı {0}/{1}
+60|Küçük Işık Köyü
+61|Köy. Etrafa bakmak için sürükle, yakından bakmak için bir şeye dokun.
+62|24 ışıktan 0’ı
+63|ağacı uyandırmak için
+64|Her şeyi gör
+65|Ses kapalı
+66|Oyundan çık
+67|Yakından bak
+68|Yukarı uç
+69|Aşağı uç
+70|İçeri gir
+71|Uçmaya devam
+72|Önceki
+73|Sonraki
+74|Köy karanlık. Onu uyandıran küçük ışık sensin. İstediğin yere uç, her eve gir ve ne istersen ona bak.
+75|Oyna
+76|Bu tarayıcı köyü çizemedi. Lütfen Safari, Chrome, Edge veya Firefox’un en yeni sürümünü dene.
+77|Mutlu Noeller
+78|Gezmeye devam et
+79|Kar küresinin tamamını gör
+80|Birine gönder
+81|Köydeki her şey
+82|Kapat
+83|Oraya gidip bakmak için bir resme dokun.
+84|Baştan başla
+85|Fırın
+86|Her saat başı fırından tatlı bir şey çıkar.
+87|Masada zencefilli kurabiyeden bir ev soğuyor. Fırıncının bir gözü sende.
+88|Oyuncakçının evi
+89|Bu pencerenin ışığı hep en son söner.
+90|Sallanan at kurudu. Ayı bir isim bekliyor.
+91|Müzik evi
+92|Piyanonun sesi meydandan duyulur.
+93|Büyük geceden önce prova. Zor yerleri gramofon biliyor.
+94|Kitap evi
+95|İçerideki her duvar hikâyelerden yapılmış.
+96|İki koltuk, bir şömine ve hiçbir şey okumamış bir kedi.
+97|Uykulu ev
+98|Yavaş uç. Biri rüya görüyor.
+99|İki çocuk uyuyor numarası yapıyor. Çoraplar erkenden asılmış, ne olur ne olmaz.
+100|Büyükannenin evi
+101|Kırmızı yün, yeşil yün ve kapıyı çalan herkese çay.
+102|Atkı neredeyse bitti. Boyu kediyi geçti.
+103|Ressamın evi
+104|Kapı eşiğindeki boyaya bak.
+105|Tam da bu köyün resmi, lambaları şimdiden yanıyor.
+106|Postane
+107|Bütün mektuplar bu gece yola çıkıyor.
+108|Kuzeye gidenler solda. Kuzeyden gelenler çuvalda.
+109|Uzun masa
+110|Misafirlerden bir tane fazla sandalye var.
+111|Yemek hazır. En iyi yerler pudingin yanı.
+112|Yıldız gözlemcisinin evi
+113|Düştüğünü gören kişi burada yaşıyor.
+114|Not almış: küçük bir ışık, bu yöne geliyor.
+115|Büyük ağaç
+116|Bir ışık bekleyen yirmi beş metrelik karanlık dallar.
+117|Etrafında döne döne tepeye çıktın. Köy onu her pencereden görüyor.
+118|Yıldız
+119|Soğuk pirinç, ağacın en tepesinde.
+120|Küçük ışığın yeri işte burası.
+121|Ağacın altındaki hediyeler
+122|Tam yirmi altı tane. Sabaha kadar gizlice bakmak yok.
+123|Sıcak çikolata tezgâhı
+124|Tezgâhta beş sıcak fincan.
+125|Kardan adam
+126|Yaklaşınca el sallar.
+127|Saat kulesi
+128|Onu uyandırınca çanı çalar.
+129|Tamamen uyanık ve tam vaktinde.
+130|Sokak lambası
+131|Köyde on altı tane var.
+132|Geyik ve yavrusu
+133|Yaklaş, başlarını kaldırırlar.
+134|Donmuş gölet
+135|Onu uyandır, patenciler ortaya çıksın.
+136|Patenciler geldi. Bütün gece buradalar.
+137|Gece treni
+138|Köyün çevresini baştan başa dolaşır.
+139|Kızak
+140|Saat kulesinin arkasında duruyor. Büyük ağaç yanınca yola çıkacak.
+141|Dolu bir çuvalla yolda.
+142|Karlı çam
+143|Köyü saran ormandaki ağaçlardan biri.
+144|Ay
+145|Bu gece dolunay.
+146|Kuzey ışıkları
+147|Ağaç yanınca daha da parlarlar.
+148|Kar küresi
+149|Bütün köy, bir pencere pervazındaki cam kürenin içinde yaşıyor.
+150|Mum
+151|Pencere pervazında, kürenin hemen yanında yanıyor.
+152|Pervazdaki hediyeler
+153|Bunlar kürenin dışındaki insanlar için.
+155|Son zencefilli kurabiyeyi sana ayırdı.
+157|Merdiveni o taşıdı. Kimse teşekkür etmedi.
+159|Lambaları saydı. On altı, diyor.
+161|Şapkası yeni. Lütfen şapkasını fark et.
+163|Pazartesiden beri aynı şarkıyı mırıldanıyor.
+164|Felix
+165|Burnunu hissetmiyor.
+167|Pasta yapar. Tarçının kokusu geliyor.
+169|Bir tren diledi. Gerçeğinden.
+170|Ines
+171|Kuzeye çok uzun bir mektup yazdı.
+172|Jonas
+173|Üç kardan adam yaptı. En güzeli bu.
+175|Seni ilk o gördü.
+176|Levi
+177|Üşümüyor. Bunu her dakika söylüyor.
+179|Mavi kutunun içinde ne olduğunu biliyor.
+181|Pazar günleri treni o sürüyor.
+183|İnce sesi o söylüyor.
+185|Kalın sesi o söylüyor.
+187|Bütün kurdeleleri o bağladı.
+189|Panjurları önce yeşile, sonra kırmızıya boyadı.
+191|Sıcak çikolatasını sonraya saklıyor.
+193|Eldiveninin tekini kaybetti. Çitin üstünde.
+195|Saati bir kaşıkla tamir etti.
+197|Yüz bir buçuk yaşında.
+199|Puding için geldi.
+201|Yatma saati geçti, hâlâ ayakta.
+202|Zeno
+203|Herkese yıldızın yanacağını söylüyor.
+205|Arkasında bir kartopu saklıyor.
+207|Tove’nin eldivenini arıyor.
+209|Kızağa binme sırası onda, umarım.
+211|Bütün hafta dansına çalıştı.
+213|Seni ateş böceği sanıyor.
+215|Seni çok küçük bir ay sanıyor.
+217|Fırınları kapattı. Galiba.
+219|Biri hariç bütün Noel şarkılarını biliyor.
+221|El salladı. Sen de salla.
+223|Kimse bakmazken geri geri kayıyor.
+225|Bu gece yalnızca iki kez düştü.
+227|Timo’dan hızlı. İstersen sor.
+229|Çanlarla aynı tempoda kayıyor.
+231|Dansın başlamasını bekliyor.
+233|O yıldızı oraya yıllar önce kendisi taktı.
+234|Minik yıldızı bulabilir misin?
+235|Dışarı çık
+236|Döndürmek için sürükle. Yaklaşmak için bir şeye dokun.
+237|Etrafa bakmak için sürükle. Yakınlaştırmak için iki parmağını aç veya kaydır.
+238|Döndürmek için sürükle. Yakınlaştırmak için iki parmağını aç veya kaydır.
+239|Köydeki bütün ışıklar yanıyor. Teşekkürler.
+240|Büyük ağaç hazır. Ona uç!
+241|İşte böyle. Yakından bakmak için bir şeye dokun.
+242|Yarısı tamam. Köy uyanıyor.
+243|{1} ışıktan {0}
+244|uyanık
+245|Ağaca uç!
+246|10 minik yıldızdan {0}
+247|Noel sırrı {0}/{1}.
+248|Ne parlak bir burun! Artık kimse karda kaybolmaz.
+249|On minik yıldızın hepsi. Artık izin bir gökkuşağı.
+250|Minik bir yıldız! Kaldı {0}.
+251|Büyük ağaca {0} ışık gerek. Sende {1} var.
+252|ağaçtan sonra
+253|karanlık
+254|hâlâ karanlık
+255|Havai fişek atmak için gökyüzüne dokun. Noel Baba birazdan yola çıkıyor.
+256|Minik bir Noel köyünü uyandır
+257|Bütün ışıklar söndürülsün mü?
+258|Tekrar hoş geldin.
+259|Uçmak için kolu it. Yakmak için bir lambaya yaklaş.
+260|W A S D ile uç, bakmak için sürükle. Yakmak için bir lambaya yaklaş.
+261|Devam et
+262|Evler
+263|Meydan
+264|Daha uzaklar
+265|Gökyüzü
+266|Camın dışı
+267|Alçı Dostlar
+268|El işi masası
+269|Adımlar
+270|Kır
+271|Temizle
+272|Boya
+273|Dostlarım ve koleksiyon
+274|Dostlarım
+275|Akşam ışığı
+276|Ses
+277|Yeni kutu
+278|Müzik
+279|Ses efektleri
+280|Yakınlaştır
+281|Uzaklaştır
+282|Renk setleri
+283|Üfleyip temizle
+284|Bana sürpriz yap
+285|Bitti
+286|Araçlar
+287|Renkler
+288|İsim
+289|Başka bir isim
+290|Boyamaya dön
+291|Fotoğraf
+292|Bitirdiğin dostlar seni burada bekleyecek.
+293|Kutular
+294|Yenisine başlansın mı?
+295|Önce Dostlarım’a kaydet
+296|Kaydetmeden başla
+297|Boyamaya devam et
+298|Fotoğrafı kaydet
+299|Yükleniyor
+300|El işi masası hazırlanıyor
+301|Tekrar dene
+302|Beyaz
+303|Siyah
+304|Açık gri
+305|Koyu gri
+306|Gri
+307|Koyu kahverengi
+308|Kahverengi
+309|Krem
+310|Ten rengi
+311|pembe
+312|kırmızı
+313|turuncu
+314|sarı
+315|fıstık yeşili
+316|yeşil
+317|camgöbeği
+318|mavi
+319|mor
+320|Soluk {0}
+321|Açık {0}
+322|Koyu {0}
+323|Alçı
+324|Dostlar
+325|Sürpriz bir dost çıkar
+326|Beni aç
+327|Geri al
+328|Yinele
+329|Desen
+330|Damga
+331|Boyut
+332|Karanlıkta parlar. Lamba ışığında dene
+333|İki yanı da boya
+334|İki yan birden
+335|Her seferinde bir yan
+336|Parçanın içinde kal
+337|Boya, başladığın parçanın içinde kalır
+338|Boya her yere gider
+339|Renk seti: {0}
+340|Kendi rengin
+341|{0} renkleri
+342|T. rex
+343|Reksi
+344|Hapur
+345|Minik
+346|Dük
+347|Köpek yavrusu
+348|Bisküvi
+349|Karamel
+350|Paşa
+351|Turşu
+352|Domuzcuk
+353|Trüf
+354|Mantı
+355|Şeftali
+356|Hamlet
+357|Tavşan
+358|Yonca
+359|Lokum
+360|Pamuk
+361|Kemirik
+362|Kedi yavrusu
+363|Mochi
+364|Biber
+365|Bıyık
+366|Tofu
+367|Oyuncak ayı
+368|Barnabi
+369|Düğme
+370|Akçaağaç
+371|Tilki
+372|Pas
+373|Fındık
+374|Kor
+375|Ardıç
+376|Penguen
+377|Paytak
+378|Çakıl
+379|Zıpzıp
+380|İglo
+381|Baykuş
+382|Huhu
+383|Zeytin
+384|Arçi
+385|Luna
+386|Fil
+387|Fıstık
+388|Elli
+389|Gus
+390|Lale
+391|Kaplumbağa
+392|Şeldon
+393|Yosun
+394|Aheste
+395|Kelp
+396|Yavru ejderha
+397|Kül
+398|Filiz
+399|Duman
+400|Zefir
+401|Devam et
+402|Bir daha
+403|İşte {0}! On ikisini de buldun
+404|İşte {0}!
+405|Tozu yumuşak fırçayla sil
+406|{0}. Boyamak için Enter’a bas
+407|Dostun getiriliyor
+408|Sıradaki kutu getiriliyor
+409|Açmak için kutuya dokun
+410|Kırmak için alçıya dokun
+411|Kırmak için alçıya tıkla
+412|Bir renk seç, sonra boyamak için bir parçaya dokun
+413|Bir renk seç ve boyamaya başla
+414|Döndürmek için dostunun yanından sürükle. Yakınlaştırmak için iki parmağını aç
+415|Dostuna isim ver: {0}
+416|Rafın dolu. Bunu saklamak için bir dostunu kaldır
+417|Artık rafında. Ona dokun: {0}!
+418|Henüz rafında değil: {0}.
+419|Rafın dolu. Yer açmak için bir dostunu kaldır
+420|Bu kutu yüklenemedi. Bağlantını kontrol edip tekrar dene
+421|Henüz bulunmadı
+422|Yeni bir kutu aç: {0}
+423|12’si de bulundu
+424|Bulunan: {0}/{1}
+425|{0}, {1}
+426|Yeniden boyama gelmeden önce boyandı
+427|Kaldır
+428|Tamamen kaldır
+429|Fotoğraf: {0}, {1}
+430|Kaydetmek için resme basılı tut
+431|Kaydetmek için resme sağ tıkla
+432|Fotoğraf kaydedildi
+433|Biraz bekle, sonra tekrar dene
+434|Burada kaydedilemiyor. Bunun yerine resme basılı tut veya sağ tıkla
+435|Lamba yüklenemedi. Tekrar dene
+436|Görüntü kayboldu. Kaldığın yerden sürdürmek için sayfayı yenile
+437|Alçı karıştırılıyor
+438|Fırçalar diziliyor
+439|El işi masası yüklenemedi. Bağlantını kontrol edip tekrar dene.
+440|Bir ren geyiği! Şu burnun parlaklığına bak.
+441|Parça doldur
+442|Fırça
+443|Sünger
+444|Silgi
+445|Doldurmak için bir parçaya dokun
+446|Boyamak için dostunun üzerinde sürükle
+447|Süngerle boyamak için dokun veya sürükle
+448|Damgalamak için dokun
+449|Boyayı silmek için sürükle
+450|Düz
+451|Geçişli
+452|Benekli
+453|Çizgili
+454|Çilli
+455|Kareli
+456|Yıldız
+457|Kalp
+458|Çiçek
+459|Nokta
+460|Halka
+461|Ay
+462|Pati
+463|Işıltı
+464|Kar tanesi
+465|Ağaç
+466|Küçük
+467|Orta
+468|Büyük
+469|Mat
+470|Parlak
+471|Metalik
+472|Simli
+473|Karanlıkta parlayan
+474|Klasik
+475|Yaban
+476|Pastel
+477|Orman
+478|Okyanus
+479|Gün batımı
+480|Şeker
+481|Sonbahar
+482|Mücevher
+483|Galaksi
+484|Noel
+485|Holly
+486|Noel
+487|Blitzen
+488|Dinozor
+489|ayaklar
+490|gövde
+491|kuyruk
+492|baş
+493|kulaklar
+494|patiler
+495|yanaklar
+496|ağız çevresi
+497|dişler
+498|burun
+499|bıyıklar
+500|kanatlar
+501|benekler
+502|dikenler
+503|boynuzlar
+504|pençeler
+505|sırt plakaları
+506|göbek
+507|burun ucu
+508|çene
+509|tırnaklar
+510|hortum
+511|ağız
+512|çoraplar
+513|göğüs
+514|bacaklar
+515|çizgiler
+516|tasma
+517|çan
+518|kütük
+519|tüyler
+520|yüz
+521|gaga
+522|atkı
+523|toynaklar
+524|dil
+525|kollar
+526|kabuk
+527|kabuk plakaları
+528|saç
+529|kulak içleri
+530|kuyruk ucu
+531|kütüğün ucu
+532|atkı çizgileri
+533|hortum halkaları
+534|kanat zarı
+535|kulak püskülleri
+536|pati yastıkları
+537|parmak yastıkları
+538|isimlik
+539|papyon
+540|Balina Otobüs
+541|Gökyüzü. Balinayı yönlendirmek için sürükle, su fışkırtmak için dokun.
+542|10’da 0
+543|dost evinde. Bilet defterini aç
+544|Fışkırt
+545|Balina
+546|Otobüs
+547|Sen bir balinasın. Otobüs de sensin.
+548|Bu tarayıcı gökyüzünü çizemedi. Lütfen Safari, Chrome, Edge veya Firefox’un en yeni sürümünü dene.
+549|Biri duydu.
+550|Güzel söyledin, 52 Numara. İstediğin kadar uçmaya devam edebilirsin.
+551|Uçmaya devam et
+552|Şarkı söyle!
+553|Biletler lütfen!
+554|Eve götürdüğün herkes sana bir hediye verir. Takmak veya çıkarmak için birine dokun.
+555|Evet, en baştan başla
+556|Ses açık
+557|Ses kapalı
+558|10’da {0}
+559|evinde
+560|BALİNA OTOBÜS
+561|Devam et
+562|Anne Ördek
+563|Nokta’mı gördün mü? Çok küçük ve çok sarı.
+564|<b>Yıldızları</b> takip et
+565|Beni bırakır mısın? Durağım: {0}!
+566|Otobüs bu mu? Oh, ne iyi.
+567|Bir bilet lütfen!
+568|<b>Fışkırtmak</b> için büyük düğmeye bas!
+569|Fışkırtmak için <b>Boşluk</b> tuşuna bas!
+570|Bir daha! Bir daha!
+571|Yuppiii!
+572|En güzel otobüs bu.
+573|Teşekkürler, 52 Numara!
+574|Noel Baba’yı eve bıraktın!
+575|Yeni hediyen: {0}
+576|Bütün gökyüzü <b>çiçek açtı!</b>
+577|Benim minik Nokta’m! Teşekkürler, 52 Numara.
+578|Herkes evine varmıştı.
+579|Balina da her gece yaptığı şeyi yaptı.
+580|Şarkı söyledi.
+581|Hiç kimse yanıt vermezdi.
+582|Ama bu gece bir orkestrası vardı.
+583|<b>Yönlendirmek</b> için istediğin yerde sürükle
+584|Yönlendirmek için <b>ok tuşları</b> veya <b>sürükle</b>
+585|Üzerinde: {0}
+586|Tak: {0}
+587|Otobüste, gideceği yer: {0}
+588|Beklediği yer: {0}
+589|Yıldızlarla dolu! <b>Süper fışkırt!</b>
+590|{0} için durak: {1}
+591|{0} burada bekliyor: {1}
+592|B/ir varmış, bir yokmuş,|küçük bir|balina varmış.
+593|Söylemiş de söylemiş,|ama şarkısı öyle inceymiş|ki hiç kimse|yanıt vermemiş.
+594|Balina da otobüs olmuş.|Çünkü otobüste|her zaman konuşacak|biri bulunur.
+595|(Devam edecek)
+596|BİTİŞ
+597|YARIŞ SÜRESİ
+598|3 yıl
+599|2 dakika
+600|KUZEYE DOĞRU
+601|Dondurma Dağı
+602|Bal Tepesi
+603|Fincan Kaplıcası
+604|Masal Köşesi
+605|Çiseleme Adası
+606|Yünlü Tepeler
+607|Bitiş Çizgisi
+608|Balon Koyu
+609|Büyük Yuva
+610|Ay
+611|Kuzey Durağı
+612|çizgili atkı
+613|papatya tacı
+614|portakal
+615|peynir fener
+616|okuma gözlüğü
+617|yağmur şapkası
+618|ponponlu bere
+619|kazanan bayrakları
+620|balonlar
+621|ördekli simit
+622|Noel Baba şapkası
+623|Pip
+624|Eriyorum! Dondurma Dağı’na lütfen!
+625|Buz gibi, harika!
+626|Atkım artık bana gerekmez. Senin olsun!
+627|Karnım Bal Tepesi diyor.
+628|Yapış yapış patiler! En güzel gün!
+629|Papatyadan taç. Yalnızca bir yaprağını yedim.
+630|Yuzu
+631|Banyo vakti. Acelem yok.
+632|Ohhhhhhh.
+633|Bir portakal. Başına konuyor.
+634|Kırıntı
+635|Ay peynirden yapılmış. Gidip bakacağım.
+636|GERÇEKTEN peynirmiş!
+637|Sana bir dilim ayırdım!
+638|Profesör Tüylü
+639|Şşş. Kütüphane kitabım yüz yıl gecikti.
+640|Cezamı sildiler!
+641|Yedek gözlüğüm. Bulutları okumak için.
+642|Çamur
+643|Hava fazla güneşli. Hiç yağmur var mı?
+644|Ne güzel, berbat bir hava!
+645|Yağmur şapkası, güneş çıkarsa diye.
+646|BÜTÜN yünleri istiyorum.
+647|Mırrr-muhteşem!
+648|Bir şapka ördüm. Sonra üstüne oturdum.
+649|Zıp
+650|Üç yıldır bu yarıştayım. Otobüsten kimseye söz etme.
+651|KAZANDIM! KAZANDIM!
+652|Bayraklarım. Sen de hak ettin.
+653|Herkes uçamayacak kadar ağır olduğumu söylüyor.
+654|BANA BAKIIIN!
+655|Balonlar! Sıkı tutun.
+656|Nokta
+657|Gözümü bir kırptım, annem yok.
+658|Anne! BALİNAYA bindim!
+659|Yüzme simidim senin olsun.
+660|Noel Baba
+661|Ho ho… eyvah. Kızak bensiz gitmiş!
+662|Herkese mutlu Noeller!
+663|Benimki gibi bir şapka. Hak ettin.

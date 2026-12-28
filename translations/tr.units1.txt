@@ -1,0 +1,374 @@
+0|Merryshelf hakkında: ücretsiz tarayıcı oyunları ve rehberler
+1|Merryshelf, her oyunun rehberiyle birlikte ücretsiz tarayıcı oyunlarından oluşan küçük bir koleksiyon. Hesap yok, kurulum yok.
+2|Hakkında
+3|Merryshelf hakkında
+4|Ana menü
+5|Oyunlar
+6|Rehberler
+7|Dil: Türkçe
+8|Merryshelf, web tarayıcınızda oynanan ücretsiz oyunlardan oluşan küçük bir koleksiyon. Kurulacak bir şey ve açılacak bir hesap yok.
+9|Bugün rafta altı oyun var: çocuklar için bir uçuş oyunu olan <1>Balina Otobüs</1>; gezilecek karlı bir Noel köyü olan <2>Küçük Işık Köyü</2>; sıcacık bir el işi oyunu olan <3>Alçı Dostlar</3>; fantastik bir otomatik savaş oyunu olan <4>Shardcrown: Warhex</4>; küçük çocuklar için İngilizce öğreten bir oyuncakçı olan <5>Tiny Wonder Toy Shop</5>; ve klasiğin rahat bir yorumu olan <6>Ada Yılanı</6>.
+10|Sizi neler bekliyor
+11|<1>Araya giren bir şey yok.</1> Oyna’ya basın, oyun üyelik istemeden açılır.
+12|<1>İlerlemeniz sizde kalır.</1> Kayıtlı oyunlar bizim sunucularımızda değil, kendi tarayıcınızda tutulur.
+13|<1>Çocuklara özen.</1> Balina Otobüs ve Tiny Wonder Toy Shop’ta reklam, sohbet ve hesap yoktur.
+14|Rehberlerimizi nasıl yazıyoruz
+15|Rehberlerimizdeki dükkân olasılıkları, kahraman yetenekleri ve puanlar gibi sayılar oyunların kendi kurallarından gelir. Bir oyun değişince rehberini de güncelleriz.
+16|İletişim
+17|Bir sorun mu buldunuz ya da bir oyun fikriniz mi var? <1>hello@merryshelf.com</1> adresine yazın.
+18|Alt bilgi
+19|Tüm oyunlar
+20|Gizlilik
+21|Küçük Işık: tarayıcınızda canlı çizilen bir Noel filmi
+22|75 saniyelik ücretsiz bir animasyon Noel filmi. Kayan bir yıldız karlı bir köyü aydınlatır; müzikle aynı anda tarayıcınızda canlı çizilir.
+24|Geceleyin, tepesinde parlayan bir yıldız olan yüksek, ışıklı bir Noel ağacının çevresindeki karlı köy
+27|Filmdeki konum
+28|Sesi kapat
+29|Tam ekran
+30|Bu filmi JavaScript çiziyor. İzlemek için lütfen tarayıcında JavaScript’i aç.
+31|75 saniyelik bir Noel filmi, tarayıcında canlı çizilir. Sesi aç.
+33|36. saniyede tek bir parlak ışık çakması var.
+34|Şimdi içeri gir
+35|Bu köyün içinde kendin uç ve her şeye bak.
+36|Hikâye
+37|Yılın en uzun gecesinde karlı bir ormana bir yıldız düşer. Karanlık bir köye süzülür ve lambaları birer birer yakar.
+38|Nasıl yapıldı
+39|Film koddan yapılmıştır. Bu sayfada video yok: Her ağacı, lambayı ve kar tanesini müzikle birlikte telefonun ya da bilgisayarın kendisi çizer.
+40|Müzik
+41|Mykola Leontovych’in “Carol of the Bells”, “We Wish You a Merry Christmas” ve Franz Xaver Gruber’in “Silent Night” eserlerinin yeni düzenlemeleri. <1>Tüm katkıda bulunanlar</1>
+42|Görüntü yumuşaksa
+43|Yavaş cihazlarda sayfa, müziğe yetişebilmek için daha yumuşak bir görüntü çizer. Diğer sekmeleri ve uygulamaları kapatmak işe yarayabilir.
+44|Sonrasında oynamak için
+49|Ada Yılanı: ücretsiz, rahat 3D yılan oyunu
+50|Klasik yılan oyunu güneşli bir 3D adada, rahat hâliyle: Yılan duvarlardan kendi kendine döner.
+51|Atari
+52|Web tarayıcısı
+53|En iyi puanım kaydediliyor mu?
+54|Sayfayı kapatana ya da yenileyene kadar durur.
+55|Yeni başlayanlara uygun mu?
+56|Evet. Yavaş yavaş oynayıp kaçma işini yılana bırakabilirsin.
+57|Parti şapkalı, uzun, çizgili bir yılan plajın kenarında kirazların peşinde
+58|Hemen oyna
+59|Hemen açılır, 1 MB’tan küçük. Telefonda ve bilgisayarda çalışır.
+61|Telefonda dönmek için ekranın soluna veya sağına dokun ya da parmağını kaydır.
+62|Bilgisayarda ok tuşlarını veya W, A, S ve D tuşlarını kullan.
+63|Puan almak ve büyümek için meyve ve tatlı ye. Büyük olanlar daha çok puan verir.
+64|Puanın arttıkça yılan hızlanır.
+65|Oyun hakkında
+66|Çite ya da kendi kuyruğuna çarpmak üzereysen yılan senin yerine kaçar. Tur ancak dönecek yer kalmayınca biter; yani asıl mesele, ada yılanla dolmadan ne kadar uzayabileceğin.
+67|Sorular
+68|Fiyatı
+69|Bedava. Ada Yılanı ücretsizdir, tarayıcında çalışır ve hesap istemez.
+70|Her lokmanın puanı
+71|Lokma
+72|Puan
+73|Elma
+74|Portakal
+75|Muz
+76|Kiraz
+77|Donut
+78|Ananas
+79|Cupcake
+80|Karpuz
+81|Yılan da aynı sayıda kare uzar.
+82|Ne kadar hızlanıyor?
+83|Ada 40’a 40 karedir. Yılan saniyede yaklaşık üç kareyle başlar ve her altı puanda biraz hızlanır. En yüksek hızına, saniyede yaklaşık altı kareye, 102 puanda ulaşır.
+84|Diğer oyunlar
+85|Küçük Işık Köyü: gezilecek ücretsiz 3D Noel oyunu
+86|Ücretsiz bir 3D Noel oyunu. Karanlık, karlı bir köydeki küçük ışık sensin. İstediğin yere uç, lambaları ve evleri uyandır, her şeye yakından bak.
+87|Keşif, simülasyon
+88|Kaybedebilir miyim?
+89|Hayır. Süre yok, puan yok, kaçılacak bir şey de yok.
+90|Köyüm kaydediliyor mu?
+91|Evet, oynadığın tarayıcıda ve o cihazda. Listeden bütün ışıkları söndürüp baştan başlayabilirsin.
+92|Filmdeki köy mü bu?
+93|Evet. Noel filmimiz Küçük Işık’taki köy. Önce filmi izlemeden de oynayabilirsin.
+94|Geceleyin karlı, lambalarla aydınlanmış bir köy sokağı; sonunda tepesinde yıldız olan yüksek, ışıklı bir Noel ağacı
+95|Hemen açılır, yaklaşık 1 MB. Telefonda ve bilgisayarda çalışır. Seslidir.
+96|Telefonda uçmak için kolu it, etrafa bakmak için başka bir yerde sürükle. Bilgisayarda W, A, S ve D tuşlarını kullan ve fareyle sürükle.
+97|Uyandırmak için bir lambaya, bir eve ya da trene yaklaş.
+98|Yanına gitmek için bir şeye dokun: bir ev, kardan adam, bir köylü, saat kulesi, ay. Döndürmek için sürükle, yakınlaştırmak için iki parmağını aç veya kaydır.
+99|Bir eve gir ve yakından görmek için odadaki eşyalara dokun.
+100|24 ışığı uyandır, sonra meydandaki büyük ağaca uç.
+101|Köyde on ev var ve fırından yıldız gözlemcisinin çalışma odasına kadar her birinin kendi odası var. Her odada minik bir yıldız saklı; onunu da bulmak ışığını değiştirir. Uyandırılacak 32 şey, köyü dolaşan bir tren, donmuş bir gölet ve camın dışında bir dünya var, çünkü bütün köy bir kar küresinin içinde. Dört kareli düğme her şeyin listesini açar; görmek istediğin yere doğrudan gidebilirsin.
+102|Bedava. Küçük Işık Köyü ücretsizdir, tarayıcında çalışır ve hesap istemez.
+103|Filmi izle
+104|<1>Küçük Işık</1>, aynı köyde geçen 75 saniyelik bir Noel filmi. O da tarayıcında canlı çizilir.
+105|Alçı Dostlar: 12 hayvanın hepsi ve boyama fikirleri
+106|Alçı Dostlar’daki on iki hayvanı, hangi alçı şeklinin hangi hayvanı sakladığını ve her biri için bir boyama fikrini gör.
+107|12 hayvanın hepsi ve boyama ipuçları
+108|12 Alçı Dost ve nasıl boyanacakları
+109|Güncelleme: <1>25 Aralık 2026</1>
+110|Alçı Dostlar’da bulunacak <1>on iki hayvan</1> var: T. rex, köpek yavrusu, domuzcuk, tavşan, kedi yavrusu, oyuncak ayı, tilki, penguen, baykuş, fil, kaplumbağa ve yavru ejderha. Yeni kutular önce henüz bulmadığın hayvanları getirir; her kutuyu sonuna kadar kazarsan on iki kutuda on ikisiyle de tanışırsın.
+111|On iki dost ve her biri için bir boyama fikri
+112|Boyanmış T. rex figürü
+114|Sırtındaki çizgiler onu daha sert gösterir. Orman renklerini dene.
+115|Boyanmış köpek yavrusu figürü
+117|Bir kulağını ya da gözünün çevresini daha koyu boya. İsimlik metalik renkte güzel durur.
+118|Boyanmış domuzcuk figürü
+120|Her yeri yumuşak bir pembe, yanakları daha açık bir pembe. Parlak olunca kumbaraya benzer.
+121|Boyanmış tavşan figürü
+123|Beyaz patili açık kahverengi ya da pastel renkler. Kulak içlerini pembeyle doldur.
+124|Boyanmış kedi yavrusu figürü
+126|Sırtına ve kuyruğuna çizgi, göğsüne beyaz. Çanı metalik yap.
+127|Boyanmış oyuncak ayı figürü
+129|Sıcak bir kahverengi ve daha açık bir ağız çevresi. Süngerle dokunuşlar tüyleri yumuşacık gösterir.
+130|Boyanmış tilki figürü
+132|Koyu çoraplı, beyaz kuyruk uçlu turuncu. Doğru turuncu Yaban setinde.
+133|Boyanmış penguen figürü
+135|Siyah yerine koyu mavi daha yumuşak durur. Atkıya çizgi çek.
+136|Boyanmış baykuş figürü
+138|Göğsündeki çiller tüy gibi görünür.
+139|Boyanmış fil figürü
+141|Kulak içleri pembe, mavimsi gri. Pembe yanaklar da çok yakışır.
+142|Boyanmış kaplumbağa figürü
+144|Kabuk plakalarını bir renge, aralarını daha açık bir renge boya, sonra kabuğu parlat.
+145|Boyanmış yavru ejderha figürü
+147|Klasiği, açık renk göbekli yeşildir. Kanat zarında karanlıkta parlayan boyayı dene, sonra akşam ışığını yak.
+148|Alçıya bakıp hayvanı tahmin edebilir misin?
+149|Kısmen. Bloğun şekli bir ipucudur.
+150|Alçı şekli
+151|Çıkabilecekler
+152|Yumurta
+153|Penguen, baykuş, yavru ejderha
+154|Kaya
+155|T. rex, kaplumbağa
+156|Tuğla
+157|Köpek yavrusu, domuzcuk, tavşan, kedi yavrusu, oyuncak ayı, tilki, fil
+158|Boya araçları
+159|Araç
+160|Ne işe yarar
+161|Tuş
+163|Kulak veya pati gibi bir parçayı tek seferde boyar
+165|Üç boyutta serbest boyama
+167|Üç boyutta, yumuşak dokunuşlu renk
+169|Yıldız, kalp, çiçek, nokta, halka, ay, pati ve ışıltı
+171|Boyayı geri siler
+172|Boya düz, geçişli, benekli, çizgili, çilli ya da kareli olabilir. Beş bitiş var: mat, parlak, metalik, simli ve karanlıkta parlayan. On iki renkli on set var: Klasik, Yaban, Pastel, Orman, Okyanus, Gün batımı, Şeker, Sonbahar, Mücevher ve Galaksi.
+173|Boyama ipuçları
+174|Büyük alanlar için “Parça doldur” ile başla, sonra küçük bir fırçayla ayrıntı ekle.
+175|“Bana sürpriz yap” tek dokunuşta tam bir renk düzeni verir. Bunu başlangıç olarak kullan, istediğini değiştir.
+176|İki yanı aynı anda boyamak için aynayı aç.
+177|Bitişler ışığı farklı yansıtır; karar vermeden önce dostunu döndür.
+178|Karanlıkta parlayan boyayı iyi görmek için lamba düğmesiyle akşam ışığına geç.
+179|Klavye kısayolları
+180|İşlem
+181|Ok tuşları
+182|Dostunu döndür
+183|+ ve -
+184|Yakınlaştır, uzaklaştır
+185|1 ile 5 arası
+186|Araç seç
+187|Virgül ve nokta
+188|Parçalar arasında geç
+189|Enter
+190|Seçili parçayı boya
+191|Ctrl veya Cmd + Z
+193|Bitmiş bir dostu yeniden boyayabilir miyim?
+194|Evet. Rafını aç, dostunu seç ve “Boyamaya dön” düğmesine bas.
+195|Dostumun resmini kaydedebilir miyim?
+196|Evet. “Fotoğraf”a, sonra “Fotoğrafı kaydet”e bas.
+197|Oynamaya hazır mısın?
+198|Tarayıcında oynanan, süresiz, sıcacık bir 3D el işi oyunu. Sürpriz bir kutu aç, alçıyı kır, içindeki küçük hayvanı bul ve elinle boya.
+199|Alçı Dostlar’ı oyna
+200|Alçı Dostlar hakkında
+201|Alçı Dostlar: ücretsiz kazma ve boyama oyunu, süresiz
+202|Simülasyon, el işi
+203|Oyunu kaybedebilir miyim?
+204|Hayır. Süre yok, puan yok. Dinlenmek için yapıldı.
+205|Dostlarım kaydediliyor mu?
+206|Evet, oynadığın tarayıcıda ve o cihazda. Tarayıcının verilerini silmek onları da siler.
+207|El işi masasında yarısı boyanmış yavru ejderha figürü
+208|Yaklaşık 2 MB yükler. Telefonda ve bilgisayarda çalışır.
+209|Açmak için kutuya dokun.
+210|Hayvan özgür kalana kadar alçıya dokunup kır.
+211|Tozunu sil ya da “Üfleyip temizle”ye bas.
+212|Fırça, sünger, damga ve desenlerle boya. Boya parlak, metalik, simli veya karanlıkta parlayan olabilir.
+213|Dostuna isim ver ve fotoğrafını çek. Sonra rafında bekler ve onu istediğin zaman yeniden boyayabilirsin.
+214|Bulunacak on iki hayvan var: T. rex, köpek yavrusu, domuzcuk, tavşan, kedi yavrusu, oyuncak ayı, tilki, penguen, baykuş, fil, kaplumbağa ve yavru ejderha. Her yeni kutu bir sürprizdir ve önce henüz bulmadığın hayvanları getirir. Gün ışığında da lamba ışığında da çalışabilirsin.
+215|Bedava. Alçı Dostlar ücretsizdir, tarayıcında çalışır ve hesap istemez.
+216|Alçı Dostlar rehberleri
+217|Shardcrown komboları: tüm Yemin Bağları ve Taç Parçaları
+218|Shardcrown: Warhex’teki beş Yemin Bağı kombosu, her birinin nasıl tetikleneceği ve yirmi bir Taç Parçası’nın etkileri.
+219|Yemin Bağları ve Taç Parçaları
+220|Shardcrown komboları ve yadigârları
+221|Shardcrown’da belirli kahramanların paylaştığı ortak saldırılar olan <1>beş Yemin Bağı</1> ve sefer sırasında seçtiğin yadigârlar olan <2>yirmi bir Taç Parçası</2> var.
+222|Tahtada iki kahraman arasındaki parlak çizgi, Yemin Bağı’nın hazır olduğunu gösterir. Kesik kırmızı çizgi, aralarının fazla açık olduğunu gösterir.
+223|Beş Yemin Bağı’nın hepsi
+225|<1>Kahramanlar:</1> Brannoc ve Lysa. <2>Nasıl tetiklenir:</2> Brannoc yeteneğini Lysa 2 altıgen içindeyken kullanır.
+228|<1>Kahramanlar:</1> Kael ve Maelis. <2>Nasıl tetiklenir:</2> Maelis yeteneğini Kael’in Mührü dururken kullanır.
+231|<1>Kahramanlar:</1> Vexmora ve Morrow, Morvane ile daha güçlü. <2>Nasıl tetiklenir:</2> Morrow bir Husk ile açar; Vexmora 2 veya daha fazlası hayattayken yeteneğini kullanır.
+234|<1>Kahramanlar:</1> Isolde ve Oldbark. <2>Nasıl tetiklenir:</2> Isolde yeteneğini Oldbark 2 altıgen içindeyken kullanır.
+235|Oldbark’ın çevresinde ışıktan bir ağaç büyür: 6 saniye boyunca içindeki dostlar iyileşir ve %30 daha az hasar alır, düşmanlar köklenir ve yanar.
+237|<1>Kahramanlar:</1> Thrain ve Cinderheart, Dagna ile daha güçlü. <2>Nasıl tetiklenir:</2> Thrain yeteneğini Cinderheart 3 altıgen içindeyken kullanır.
+238|Üç çekiç darbesi Cinderheart’ı 8 saniye boyunca Erimiş Titan’a dönüştürür: dev gibi, kalkanlı ve her yumruğu ateş saçar. Dagna bir koruma ekler.
+239|En kolay Yemin Bağı hangisi?
+240|Gökten Yağan Baraj. Brannoc ile Lysa birlikte 2 altın tutar, yani daha ilk turda kurabilirsin. Diğerlerini bir araya getirmek daha pahalıdır:
+242|Gereken kahramanların altın tutarı
+243|Taç Parçası ne zaman seçilir
+244|1, 3, 5, 8, 10, 13, 15 ve 18. turlardan sonra seçersin. Her seferinde üç parça görür, birini alırsın; o da seferin sonuna kadar geçerlidir. Teklifi bir kez, 4 altına yenileyebilirsin. En güçlü tür olan Taçlar yalnızca boss’lardan ve 18. turdan sonra çıkar.
+246|Parça
+247|Etkisi
+253|Kahramanların +%14 azami can kazanır.
+268|Düşmanlar ilk 6 saniye üşür: −%35 saldırı hızı.
+272|Bir kahramanın her 5. saldırısı 3 düşmana sıçrayan bir şimşek çaktırır: 70/110/160/220 büyü hasarı.
+274|Her savaşta ilk düşen kahramanın %50 canla yeniden kalkar.
+278|Yakın dövüşçüler kahramanlarına her vurduğunda 28/45/65/90 büyü hasarı alır.
+280|Ön sıradaki kahramanların 8 saniye boyunca azami canın %35’i kadar kalkanla başlar.
+285|En değerli kahramanın +%60 can, +%50 saldırı hasarı ve +50 Büyü Gücü ile savaşır.
+287|Her düşman düştüğünde kahramanların +%10 saldırı hasarı ve +12 Büyü Gücü kazanır, azami canlarının %6’sı kadar iyileşir.
+289|Her 5 saniyede üç yıldız rastgele düşmanlara çarpar: 1 altıgen yarıçapında 160/240/340/470 büyü hasarı.
+291|Savaş başında düşmanın en güçlü birimi 3,5 saniye donar ve kahramanların 8 saniye boyunca %25 daha az hasar alır.
+292|Bir etkide dört sayı varsa bunlar birinci perdeden dördüncüye kadardır.
+293|Yemin Bağları’na hangi Taç Parçası yardım eder?
+294|Yankılanan Yemin. Bağlar %40 daha hızlı dolar ve %25 daha fazla hasar verir.
+295|Aynı parçayı iki kez alabilir miyim?
+296|Hayır. Elindeki bir parça sana bir daha sunulmaz.
+297|İndirme gerektirmeyen, tek kişilik, ücretsiz bir fantastik otomatik savaş oyunu. 4 birlikteki 16 kahramandan seç, onları altıgen tahtaya diz ve 20 tur boyunca savaş.
+298|Shardcrown: Warhex’i oyna
+299|Başlangıç rehberi
+300|Shardcrown: Warhex’te ilk seferini nasıl kazanırsın? Önce ne alınır, altın ve faiz nasıl işler, her seviyede dükkân olasılıkları ve her boss’un yaptıkları.
+301|16 kahramanın hepsi
+302|Shardcrown: Warhex’teki her kahraman; fiyatı, sınıfı ve yeteneğiyle. Ayrıca takım kurmak için birlik ve sınıf bonusları.
+303|Shardcrown: Warhex hakkında
+304|Shardcrown rehberi: altın, seviye, dükkân ve boss’lar
+305|Shardcrown başlangıç rehberi
+306|Kısacası: <1>önce Brannoc ile Lysa’yı al</1> ve aralarında en çok iki altıgen bırak, faiz için 50 altına kadar biriktir, dükkân ihtiyacın olanı göstermez olunca seviyeye harca.
+307|Sefere 8 altın, 100 can ve iki kişilik bir takımla başlarsın. Bir sefer dört perdede yirmi turdur ve her perde bir boss ile biter.
+308|İyi bir ilk tur
+309|Brannoc ve Lysa’nın her biri 1 altındır ve birlikte Gökten Yağan Baraj adlı ortak saldırıyı, yani bir Yemin Bağı’nı oluştururlar. Brannoc yeteneğini Lysa iki altıgen içindeyken kullanınca çalışır. Brannoc’u öne koy, çünkü darbe almak için yaratılmıştır; Lysa’yı arkasına koy, çünkü dört altıgene kadar uzaktan ateş eder.
+310|Dükkân onları göstermezse önde bir ön hat kahramanı, arkada bir menzilli kahraman da güvenli bir başlangıçtır.
+311|Altın nasıl işler
+312|Kaynak
+313|Tur başına altın
+314|Temel gelir
+315|Faiz
+316|Biriken her 10 altına +1, en çok +5
+317|Seri
+318|Art arda iki galibiyet veya mağlubiyette +1, dörtte +2, altıda +3
+319|Savaşı kazanmak
+320|Yeni dükkân teklifleri 2 altındır. Faiz 50 altında durduğu için daha fazlasını biriktirmek ek kazanç sağlamaz.
+321|Seviye ve takım büyüklüğü
+322|Seviyen, sahaya sürebileceğin kahraman sayısıdır. Her tur 2 deneyim kazanırsın; 4 altın 4 deneyim daha alır. En yüksek seviye 9’dur.
+323|Ulaşılacak seviye
+324|Gereken deneyim
+325|Seviyelere göre dükkân olasılıkları
+326|Yüksek seviyelerde daha pahalı kahramanlar çıkar. Bunlar dükkândaki her bir yerin olasılığıdır.
+327|Seviye
+328|1 altın
+329|2 altın
+330|3 altın
+331|4 altın
+332|5 altın
+333|Dört boss
+334|Tur
+336|Nelere dikkat etmeli
+338|Kahramanlarının en sık durduğu yere ayağını vurur: 150 hasar ve 0,9 saniye sersemletme. Yarı canın altında daha hızlı saldırır ve vurur.
+345|Boss’lar vuracakları altıgenleri işaretler. Bu yüzden takımı yaymak en çok, kahramanların en sık durduğu yeri hedefleyen Grokka’ya karşı işe yarar.
+346|Bir turu kaybedince ne olur
+347|Can kaybedersin: 2, ayakta kalan her düşman için 2 daha (en çok sekiz düşman), ulaştığın her iki tur için 1 ve boss’a karşı 5 daha. Tek bir kötü savaş sağlam bir seferi bitirmez. 30 saniyeyi aşan bir savaş iki taraf için de giderek ölümcülleşir.
+348|Taç Sınavları
+349|Kof Kral’ı yenmek seferin daha zor sürümlerini birer birer açar. Kurallar birikir; her sınav kendinden öncekilerin kurallarını da taşır.
+350|Sınav
+351|Kural
+352|I. Sert Kış
+354|II. Keskin Dişler
+356|III. Kraliyet Muhafızı
+358|IV. Eski Yaralar
+360|V. Son Yemin
+362|Bir sefer ne kadar sürer?
+363|Beşer turluk dört perdede yirmi tur. Seferin tarayıcında kaydedilir; durup sonra devam edebilirsin.
+364|Altını biriktirmeli mi, harcamalı mıyım?
+365|Kazanırken 50 altına doğru biriktir, çünkü her tur 5 altın fazladan getirir. Can kaybediyorsan harca.
+366|Önce ne almalıyım?
+367|Brannoc ve Lysa. Her biri 1 altındır ve birlikte bir Yemin Bağı kullanabilirler.
+368|Shardcrown kahramanları: 16’sı da fiyat, sınıf ve yetenekle
+369|16 Shardcrown kahramanının hepsi
+370|Shardcrown: Warhex’te dört birlikte <1>on altı kahraman</1> var: Dawnmarch, Umbral, Elderglade ve Runeholt. Fiyatları 1 ile 5 altın arasındadır ve her biri altı sınıftan bir veya ikisine aittir.
+371|Bir kahramanın üç kopyası iki yıldızlı sürümde birleşir, onlardan üçü de üç yıldızlı olur. Bir yetenekte üç sayı varsa bunlar bir, iki ve üç yıldız içindir.
+373|<1>İki kahraman:</1> Bir Dawnmarch kahramanına bitişik dostlar +20 Zırh ve Büyü Direnci kazanır. <2>Dört kahraman:</2> +45 Zırh ve Büyü Direnci; Dawnmarch kahramanları +%15 saldırı hızı kazanır.
+374|Tamsin Hale, Dawnmarch Mızraklısı
+376|1 altın, Öncü. Ön hat tankı.
+377|<1>Hattı Koru:</1> 4 saniye boyunca 250/375/600 kalkan kazanır ve 2 altıgen içindeki düşmanları 2,5 saniye üzerine çeker.
+378|Kael Duskryn, Gezgin Avcı
+380|2 altın, Avcı. Nişancı.
+381|<1>Avcının İşareti:</1> En değerli düşmana delici bir atış: 220/330/520 fiziksel hasar. Hedefi 6 saniye işaretler; hedef +%20/25/30 hasar alır.
+382|Ser Isolde Dawnbrand, Işık Şövalyesi
+384|3 altın, Öncü ve Mistik. Ön hat şifacısı.
+385|<1>Kutsama:</1> 2 yarıçaplı bir alanı 4 saniye kutsar: dostlar saniyede 40/62/105 iyileşir, düşmanlar saniyede 44/66/115 büyü hasarı alır.
+386|Gri Maelis, Gri Başbüyücü
+388|4 altın, Arkanist. Büyücü.
+389|<1>Arkan Baraj:</1> 6 arkan füze, hedefin 2 altıgen çevresindeki düşmanlara dağılır; her biri 115/172/460 büyü hasarı.
+391|<1>İki kahraman:</1> Umbral kahramanları verdikleri hasarın %15’i kadar iyileşir. <2>Dört kahraman:</2> %30 iyileşme; ölen her düşman dost bir Husk diriltir (en çok 3).
+392|Morrow, Mezar Rahibi
+394|1 altın, Mistik. Çağırıcı.
+395|<1>Husk Dirilt:</1> En yakın düşmanın yanında 400/600/950 canlı bir Husk diriltir ve en yaralı dostu 120/180/280 iyileştirir.
+396|Grokka Bloodsworn, Ork Berserker
+398|2 altın, Berserker. Dövüşçü.
+399|<1>Kan Öfkesi:</1> 5 saniye boyunca +%60/80/120 saldırı hızı kazanır ve saldırıları hedefe bitişik tüm düşmanlara %50 hasar verir.
+400|Vexmora, Gölge Büyücüsü
+402|3 altın, Arkanist. Büyücü.
+403|<1>Ruh Emme:</1> Hedefini 2 saniye boyunca emer: 520/780/1300 büyü hasarı verir ve bunun %50’si kadar iyileşir. Bununla ölen hedef dost bir Husk olarak dirilir.
+404|Ser Morvane, Gölge Şövalyesi
+406|4 altın, Berserker ve Gölge. Dövüşçü.
+407|<1>Yeminbozan Hücumu:</1> 4 altıgen içindeki en uzak düşmanın içinden geçer: yolundaki tüm düşmanlara 350/525/1300 fiziksel hasar. Verdiği hasarın %40’ı kadar kalkan kazanır.
+409|<1>İki kahraman:</1> 2 saniye kıpırdamayan Elderglade kahramanları saniyede azami canlarının %2’sini yeniler. <2>Dört kahraman:</2> Saniyede %4 ve yerinde dururken +%20 saldırı hızı.
+410|Lysa Thornwhisper, Orman Elfi Okçu
+412|1 altın, Avcı. Nişancı.
+413|<1>Diken Yaylımı:</1> En yakın 3 düşmanın her birine bir ok atar: 140/210/330 fiziksel hasar.
+414|Oldbark, Koruyucu Treant
+416|2 altın, Öncü. Ön hat tankı.
+417|<1>Kavrayan Kökler:</1> 2 altıgen içindeki düşmanları 1,5/2/2,5 saniye kökler ve 3 saniye içinde kendini 250/375/600 iyileştirir.
+418|Ilyra Moonshade, Koru Avcısı
+420|3 altın, Avcı ve Gölge. Suikastçı.
+421|<1>Ay Işığı Atılışı:</1> 4 altıgen içinde canı en düşük düşmanın yanına ışınlanır ve %275/300/375 saldırı hasarıyla vurur. Öldürürse hemen yeniden atılır.
+422|Mossfang, Kadim Ejder
+424|5 altın, Arkanist. Efsanevi büyücü.
+425|<1>Spor Fırtınası:</1> 3 altıgenlik bir koni: 550/850/4000 büyü hasarı, 1,5 saniye kökleme ve konideki dostlara 200/300/1500 iyileştirme. Pasif: bir kez, canı %30’un altına inince 2 saniye yenilmez olur ve %30 iyileşir.
+427|<1>İki kahraman:</1> Can ilk kez %50’nin altına inince: 4 saniye boyunca azami canın %25’i kadar rün kalkanı. <2>Dört kahraman:</2> %45 kalkan; bitince patlar: bitişik düşmanlara 150 büyü hasarı.
+428|Brannoc Stoutaxe, Tepe Cücesi Baltacı
+430|<1>Deprem Yarığı:</1> Yere vurur: bitişik düşmanlara 150/225/360 fiziksel hasar verir ve 4 saniye boyunca +30 Zırh kazanır.
+431|Dagna Emberbraid, Rün Ustası
+433|2 altın, Mistik. Destek.
+434|<1>Koruma Rünü:</1> Canı en düşük 2 dosta 4 saniye boyunca 220/330/520 kalkan verir. Biten her kalkan patlar: bitişik düşmanlara 100/150/240 büyü hasarı.
+435|Cinderheart, Alev Golemi
+437|4 altın, Öncü. Ön hat tankı.
+438|<1>Magma Çekirdeği:</1> Patlar: 2 altıgen içinde 250/400/1000 büyü hasarı, 4 saniye boyunca saniyede 30/45/120 yanma. 4 saniye boyunca %25 daha az hasar alır.
+439|Thrain Deepforge, Örs Kralı
+441|5 altın, Öncü ve Berserker. Efsanevi dövüşçü.
+442|<1>Derinlerin Hükmü:</1> En çok düşmana isabet eden altıgene sıçrar ve çarpar: 1 altıgen yarıçapında 420/650/4000 fiziksel hasar ve 1,75/2/4 saniye sersemletme.
+443|Sınıf bonusları
+444|Aynı sınıftan farklı kahramanlar bonusa sayılır. Aynı kahramanın iki kopyası bir sayılır.
+445|Sınıf
+446|Gereken kahraman
+447|Bonus
+449|Öncüler +25 Zırh ve Büyü Direnci kazanır; +55 Zırh ve Büyü Direnci; +100 Zırh ve Büyü Direnci
+451|Her saldırı +%6 saldırı hızı verir (8 kez birikir); saldırı başına +%12
+453|Tüm dostlar +15 Büyü Gücü, Arkanistler +30; tüm dostlar +30 Büyü Gücü, Arkanistler +60
+455|%50 canın altında: +%40 saldırı hızı ve hasarın %10’u kadar iyileşme; +%80 saldırı hızı ve %20 iyileşme
+457|Tüm dostlar +15 Büyü Direnci ve saniyede +2 mana; +30 Büyü Direnci ve saniyede +4 mana
+459|Savaş başında Gölgeler düşmanın arka sırasına atlar ve 4 saniye boyunca +%30 kritik şansı kazanır
+460|En ucuz kahramanlar hangileri?
+461|Tamsin Hale, Brannoc Stoutaxe, Lysa Thornwhisper ve Morrow’un her biri 1 altındır.
+462|En pahalı kahramanlar hangileri?
+463|Mossfang ve Thrain Deepforge 5 altındır. 8. seviyeden önce dükkânda nadiren çıkarlar.
+464|Kof Kral’ı takıma alabilir miyim?
+465|Hayır. O son boss’tur ve dükkânda hiç satılmaz.
+466|Shardcrown: Warhex, ücretsiz altıgen otomatik savaş oyunu
+467|Strateji, otomatik savaş
+468|Bu bir auto chess oyunu mu?
+469|Aynı aileden: Takımı sen seçer ve yerleştirirsin, savaş kendiliğinden ilerler. Başkalarına karşı değil, tek başına oyuna karşı oynarsın.
+470|Durup sonra devam edebilir miyim?
+471|Evet. Seferin oynadığın tarayıcıda, o cihazda kaydedilir.
+472|Klavye kısayolları var mı?
+473|Boşluk savaşı başlatır, D dükkânı yeniler, F deneyim alır, E imlecin altındaki kahramanı satar, S hızı değiştirir.
+474|Kof Kral’ın çevresinde toplanmış Shardcrown kahramanları
+475|Yaklaşık 20 MB yükler, Wi-Fi en iyisi. Telefonda ve bilgisayarda çalışır.
+476|Dükkândan kahraman al ve tahtanın kendi yarına sürükle.
+477|Savaş’a bas. Savaş kendi kendine oynanır.
+478|Bir kahramanın üç kopyası daha güçlü birinde birleşir.
+479|Özellik bonuslarını açmak için aynı birlikten veya sınıftan iki ya da daha çok kahraman sür.
+480|Bazı turlardan ve her boss’tan sonra üç Taç Parçası’ndan birini seç; bu yadigârlar seferin geri kalanını değiştirir.
+481|Bir sefer beşer turluk dört perdedir ve her perde bir boss ile biter: Parça Yutan Grokka, Çürük Orman, Zincirsiz Ocak ve Kof Kral. Dört birlikte on altı kahraman var. Bazı kahramanlar birbirine yeminlidir; her biri kendi ortak saldırısına sahip beş Yemin Bağı vardır.
+482|Bedava. Shardcrown: Warhex ücretsizdir, tarayıcında çalışır ve hesap istemez.
+483|Shardcrown: Warhex rehberleri
